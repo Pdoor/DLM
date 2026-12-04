@@ -1,74 +1,9 @@
 {
-  "generatedAt": "2026-12-03T04:45:05.301Z",
+  "generatedAt": "2026-12-04T05:48:46.604Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
-    {
-      "displayName": "Chimeras6w6#8598",
-      "membershipId": "4611686018450626006",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Signore del Ferro",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/3af421a09f12b3515fbc785db556c45b.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1796251985000,
-      "lastActivityTimestamp": 1796249700000,
-      "lastActivityText": "La fine di Crota: Standard il 02/12/2026 22:15",
-      "activities": [
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-02T22:15:00Z",
-          "instanceId": "17300291205"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-02T09:20:54Z",
-          "instanceId": "17299783033"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-02T09:01:07Z",
-          "instanceId": "17299763576"
-        },
-        {
-          "name": "Cripta di Pietrafonda",
-          "period": "2026-12-02T08:24:35Z",
-          "instanceId": "17299730424"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-02T08:13:35Z",
-          "instanceId": "17299732864"
-        },
-        {
-          "name": "Cripta di Pietrafonda",
-          "period": "2026-12-02T08:09:18Z",
-          "instanceId": "17299726673"
-        },
-        {
-          "name": "Cripta di Pietrafonda",
-          "period": "2026-12-02T07:38:34Z",
-          "instanceId": "17299709963"
-        },
-        {
-          "name": "Cripta di Pietrafonda",
-          "period": "2026-12-02T07:09:55Z",
-          "instanceId": "17299704201"
-        },
-        {
-          "name": "La Fortezza Scarlatta: Personalizzata",
-          "period": "2026-12-02T07:01:50Z",
-          "instanceId": "17299684772"
-        },
-        {
-          "name": "Promessa del Discepolo: Standard",
-          "period": "2026-12-01T09:24:04Z",
-          "instanceId": "17298688491"
-        }
-      ]
-    },
     {
       "displayName": "UplandArtist602#4553",
       "membershipId": "4611686018500645642",
@@ -77,11 +12,26 @@
       "className": "Titani",
       "title": "Aruspice",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
-      "powerLevel": 516,
-      "lastPlayedTimestamp": 1796248393000,
-      "lastActivityTimestamp": 1796247215000,
-      "lastActivityText": "Partita veloce: maestro: Maestro il 02/12/2026 21:33",
+      "powerLevel": 519,
+      "lastPlayedTimestamp": 1796336013000,
+      "lastActivityTimestamp": 1796335862000,
+      "lastActivityText": "Partita veloce: maestro: Maestro il 03/12/2026 22:11",
       "activities": [
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-03T22:11:02Z",
+          "instanceId": "17301276190"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-03T21:51:58Z",
+          "instanceId": "17301477647"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-03T21:34:58Z",
+          "instanceId": "17301246792"
+        },
         {
           "name": "Partita veloce: maestro: Maestro",
           "period": "2026-12-02T21:33:35Z",
@@ -116,21 +66,266 @@
           "name": "Sfida degli Anziani: Con matchmaking",
           "period": "2026-11-30T14:04:59Z",
           "instanceId": "17297757071"
+        }
+      ]
+    },
+    {
+      "displayName": "LastElm22938910#5181",
+      "membershipId": "4611686018504659403",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "MMXXIII",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796320212000,
+      "lastActivityTimestamp": 1796320079000,
+      "lastActivityText": "Cosmodromo il 03/12/2026 17:47",
+      "activities": [
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-03T17:47:59Z",
+          "instanceId": "17301067197"
         },
         {
-          "name": "Pallido Cuore",
-          "period": "2026-11-28T18:01:50Z",
-          "instanceId": "17295309244"
+          "name": "Labirinto di Veles: Maestro",
+          "period": "2026-12-03T17:40:55Z",
+          "instanceId": "17301049382"
         },
         {
-          "name": "Tronomondo di Savathûn",
-          "period": "2026-11-28T17:59:25Z",
-          "instanceId": "17295292824"
+          "name": "Cosmodromo",
+          "period": "2026-12-03T17:38:11Z",
+          "instanceId": "17301044226"
         },
         {
-          "name": "Metamorfosi: Maestro",
-          "period": "2026-11-28T17:49:39Z",
-          "instanceId": "17295289813"
+          "name": "Labirinto di Veles: Maestro",
+          "period": "2026-12-03T17:31:15Z",
+          "instanceId": "17301042095"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-03T17:28:26Z",
+          "instanceId": "17301037226"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-03T17:22:42Z",
+          "instanceId": "17301034778"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-03T17:20:19Z",
+          "instanceId": "17301030592"
+        },
+        {
+          "name": "Perdizione: Maestro",
+          "period": "2026-12-03T17:16:10Z",
+          "instanceId": "17301029511"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-03T17:04:33Z",
+          "instanceId": "17301025932"
+        },
+        {
+          "name": "Trafficante d'armi: Con matchmaking",
+          "period": "2026-12-03T16:20:25Z",
+          "instanceId": "17301006608"
+        }
+      ]
+    },
+    {
+      "displayName": "luxya__13#5940",
+      "membershipId": "4611686018555449414",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1b2c28a8998818b74ff0509d1d7ed7.jpg",
+      "powerLevel": 540,
+      "lastPlayedTimestamp": 1796317542000,
+      "lastActivityTimestamp": 1796317527000,
+      "lastActivityText": "Neomuna il 03/12/2026 17:05",
+      "activities": [
+        {
+          "name": "Neomuna",
+          "period": "2026-12-03T17:05:27Z",
+          "instanceId": "17301024614"
+        },
+        {
+          "name": "Al limite: Leggendaria",
+          "period": "2026-12-03T16:43:02Z",
+          "instanceId": "17301019316"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-03T16:32:34Z",
+          "instanceId": "17301003892"
+        },
+        {
+          "name": "Rischio: Leggendaria",
+          "period": "2026-12-03T16:04:18Z",
+          "instanceId": "17300995253"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-03T15:57:04Z",
+          "instanceId": "17300978223"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-03T15:47:04Z",
+          "instanceId": "17300970479"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-03T15:36:32Z",
+          "instanceId": "17300964984"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-03T15:28:06Z",
+          "instanceId": "17300960550"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-03T15:20:39Z",
+          "instanceId": "17300955136"
+        },
+        {
+          "name": "Destino diadico",
+          "period": "2026-12-02T19:58:23Z",
+          "instanceId": "17300162755"
+        }
+      ]
+    },
+    {
+      "displayName": "Jhonny#3878",
+      "membershipId": "4611686018489632599",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Titani",
+      "title": "Conquistatrice",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e72ed933bf9cac75953ec02968350982.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796317373000,
+      "lastActivityTimestamp": 1796315106000,
+      "lastActivityText": "La culla del male: Personalizzata il 03/12/2026 16:25",
+      "activities": [
+        {
+          "name": "La culla del male: Personalizzata",
+          "period": "2026-12-03T16:25:06Z",
+          "instanceId": "17301011538"
+        },
+        {
+          "name": "Trafficante d'armi: Personalizzata",
+          "period": "2026-11-19T16:30:28Z",
+          "instanceId": "17284861605"
+        },
+        {
+          "name": "Trafficante d'armi: Personalizzata",
+          "period": "2026-11-19T16:26:24Z",
+          "instanceId": "17284837961"
+        },
+        {
+          "name": "Trafficante d'armi: Personalizzata",
+          "period": "2026-11-19T16:17:51Z",
+          "instanceId": "17284835663"
+        },
+        {
+          "name": "Trafficante d'armi: Personalizzata",
+          "period": "2026-11-19T16:07:04Z",
+          "instanceId": "17284849030"
+        },
+        {
+          "name": "Sfida degli Anziani: Con matchmaking",
+          "period": "2026-11-15T20:34:42Z",
+          "instanceId": "17280550652"
+        },
+        {
+          "name": "Fuoco e ghiaccio: Leggendaria",
+          "period": "2026-11-15T19:55:49Z",
+          "instanceId": "17280501671"
+        },
+        {
+          "name": "Schianto dell'Esodo: Personalizzata",
+          "period": "2026-11-13T19:54:46Z",
+          "instanceId": "17277422424"
+        },
+        {
+          "name": "Supremazia: Metallo Pesante: Con matchmaking",
+          "period": "2026-11-11T18:03:18Z",
+          "instanceId": "17274760240"
+        },
+        {
+          "name": "Supremazia: Metallo Pesante: Con matchmaking",
+          "period": "2026-11-11T17:57:40Z",
+          "instanceId": "17274751210"
+        }
+      ]
+    },
+    {
+      "displayName": "Chimeras6w6#8598",
+      "membershipId": "4611686018450626006",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Signore del Ferro",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/3af421a09f12b3515fbc785db556c45b.jpg",
+      "powerLevel": 538,
+      "lastPlayedTimestamp": 1796337989000,
+      "lastActivityTimestamp": 1796291609000,
+      "lastActivityText": "La fine di Crota: Standard il 03/12/2026 09:53",
+      "activities": [
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-03T09:53:29Z",
+          "instanceId": "17300790540"
+        },
+        {
+          "name": "Cripta di Pietrafonda",
+          "period": "2026-12-03T09:21:36Z",
+          "instanceId": "17300779901"
+        },
+        {
+          "name": "La radice degli incubi: Standard",
+          "period": "2026-12-03T08:33:55Z",
+          "instanceId": "17300761012"
+        },
+        {
+          "name": "Poligono di Tiro",
+          "period": "2026-12-03T08:22:36Z",
+          "instanceId": "17300750591"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-03T06:09:11Z",
+          "instanceId": "17300768466"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-02T22:15:00Z",
+          "instanceId": "17300291205"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-02T09:20:54Z",
+          "instanceId": "17299783033"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-02T09:01:07Z",
+          "instanceId": "17299763576"
+        },
+        {
+          "name": "Cripta di Pietrafonda",
+          "period": "2026-12-02T08:24:35Z",
+          "instanceId": "17299730424"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-02T08:13:35Z",
+          "instanceId": "17299732864"
         }
       ]
     },
@@ -143,7 +338,7 @@
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1796244275000,
+      "lastPlayedTimestamp": 1796317849000,
       "lastActivityTimestamp": 1796241503000,
       "lastActivityText": "Destino diadico il 02/12/2026 19:58",
       "activities": [
@@ -196,136 +391,6 @@
           "name": "Destino diadico",
           "period": "2026-12-01T19:44:23Z",
           "instanceId": "17299099090"
-        }
-      ]
-    },
-    {
-      "displayName": "luxya__13#5940",
-      "membershipId": "4611686018555449414",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1b2c28a8998818b74ff0509d1d7ed7.jpg",
-      "powerLevel": 539,
-      "lastPlayedTimestamp": 1796243522000,
-      "lastActivityTimestamp": 1796241503000,
-      "lastActivityText": "Destino diadico il 02/12/2026 19:58",
-      "activities": [
-        {
-          "name": "Destino diadico",
-          "period": "2026-12-02T19:58:23Z",
-          "instanceId": "17300162755"
-        },
-        {
-          "name": "Caduta: Leggendaria",
-          "period": "2026-12-02T17:30:18Z",
-          "instanceId": "17300053675"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-02T17:26:17Z",
-          "instanceId": "17300017930"
-        },
-        {
-          "name": "Sotto assedio: Leggendaria",
-          "period": "2026-12-02T17:12:58Z",
-          "instanceId": "17300015193"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-02T17:01:46Z",
-          "instanceId": "17300005524"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-02T16:34:28Z",
-          "instanceId": "17299996243"
-        },
-        {
-          "name": "Primo contatto: Leggendaria",
-          "period": "2026-12-02T16:23:12Z",
-          "instanceId": "17299979232"
-        },
-        {
-          "name": "Primo contatto: Leggendaria",
-          "period": "2026-12-02T16:01:49Z",
-          "instanceId": "17299971796"
-        },
-        {
-          "name": "Destino diadico",
-          "period": "2026-12-01T20:17:11Z",
-          "instanceId": "17299138050"
-        },
-        {
-          "name": "Destino diadico",
-          "period": "2026-12-01T19:44:23Z",
-          "instanceId": "17299099090"
-        }
-      ]
-    },
-    {
-      "displayName": "LastElm22938910#5181",
-      "membershipId": "4611686018504659403",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "MMXXIII",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796240382000,
-      "lastActivityTimestamp": 1796239158000,
-      "lastActivityText": "Campo di battaglia Colpo: Marte: Con matchmaking il 02/12/2026 19:19",
-      "activities": [
-        {
-          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
-          "period": "2026-12-02T19:19:18Z",
-          "instanceId": "17300119294"
-        },
-        {
-          "name": "Corte della Vedova: Con matchmaking",
-          "period": "2026-12-02T19:08:38Z",
-          "instanceId": "17300134712"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-02T18:20:05Z",
-          "instanceId": "17300060834"
-        },
-        {
-          "name": "Trafficante d'armi: Con matchmaking",
-          "period": "2026-12-02T17:54:33Z",
-          "instanceId": "17300051058"
-        },
-        {
-          "name": "La culla del male: Personalizzata",
-          "period": "2026-12-02T17:01:13Z",
-          "instanceId": "17300018756"
-        },
-        {
-          "name": "Campi di battaglia: Appiglio: Con matchmaking",
-          "period": "2026-12-02T16:47:43Z",
-          "instanceId": "17299996625"
-        },
-        {
-          "name": "Liminalità: Con matchmaking",
-          "period": "2026-12-02T14:14:28Z",
-          "instanceId": "17299910156"
-        },
-        {
-          "name": "Campi di battaglia: Appiglio: Con matchmaking",
-          "period": "2026-12-02T13:57:38Z",
-          "instanceId": "17299891351"
-        },
-        {
-          "name": "La disonorata: Con matchmaking",
-          "period": "2026-12-02T13:43:02Z",
-          "instanceId": "17299880986"
-        },
-        {
-          "name": "Campi di battaglia: Appiglio: Con matchmaking",
-          "period": "2026-12-02T13:39:43Z",
-          "instanceId": "17299877095"
         }
       ]
     },
@@ -663,7 +728,7 @@
       "title": "Pasticcera stellare",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a89be02f9d262cfb0bb70ea71febf509.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1796232901000,
+      "lastPlayedTimestamp": 1796328147000,
       "lastActivityTimestamp": 1796073415000,
       "lastActivityText": "Comando del Vespro: Normale il 30/11/2026 21:16",
       "activities": [
@@ -781,71 +846,6 @@
           "name": "Conquista modalità estrema: Operazione: Scudo del Serafino: Personalizzata",
           "period": "2026-09-22T14:14:07Z",
           "instanceId": "17188930317"
-        }
-      ]
-    },
-    {
-      "displayName": "Jhonny#3878",
-      "membershipId": "4611686018489632599",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Cacciatori",
-      "title": "Signora del Ferro",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7005a7ab5f9a038c8de4da69187bb16f.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1795985849000,
-      "lastActivityTimestamp": 1795983680000,
-      "lastActivityText": "Ultimo desiderio: Standard il 29/11/2026 20:21",
-      "activities": [
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-29T20:21:20Z",
-          "instanceId": "17296894441"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-29T16:43:22Z",
-          "instanceId": "17296719142"
-        },
-        {
-          "name": "Pandemonio: Con matchmaking",
-          "period": "2026-11-29T16:05:32Z",
-          "instanceId": "17296569024"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T21:13:18Z",
-          "instanceId": "17287271419"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T20:58:49Z",
-          "instanceId": "17287257391"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T20:54:50Z",
-          "instanceId": "17287252258"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T20:40:16Z",
-          "instanceId": "17287236931"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T20:29:14Z",
-          "instanceId": "17287219882"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T17:58:18Z",
-          "instanceId": "17287064048"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T17:42:52Z",
-          "instanceId": "17287047839"
         }
       ]
     },
@@ -1248,7 +1248,7 @@
       "title": "Custode",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/8fff442ea3ccb655437e333a1edf48c8.jpg",
       "powerLevel": 532,
-      "lastPlayedTimestamp": 1795470059000,
+      "lastPlayedTimestamp": 1796336765000,
       "lastActivityTimestamp": 1794774882000,
       "lastActivityText": "Sfida degli Anziani: Con matchmaking il 15/11/2026 20:34",
       "activities": [
