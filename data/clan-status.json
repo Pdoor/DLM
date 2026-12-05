@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-04T22:24:49.258Z",
+  "generatedAt": "2026-12-05T03:46:15.960Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "Chimeras6w6#8598",
+      "membershipId": "4611686018450626006",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Signore del Ferro",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/263b65286de09ca760653bcf59cb4c7d.jpg",
+      "powerLevel": 532,
+      "lastPlayedTimestamp": 1796426470000,
+      "lastActivityTimestamp": 1796423470000,
+      "lastActivityText": "La fine di Crota: Standard il 04/12/2026 22:31",
+      "activities": [
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-04T22:31:10Z",
+          "instanceId": "17302390501"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-04T22:29:27Z",
+          "instanceId": "17302311853"
+        },
+        {
+          "name": "Orlo della Salvezza: Standard",
+          "period": "2026-12-04T08:48:21Z",
+          "instanceId": "17301790054"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-04T08:30:02Z",
+          "instanceId": "17301761560"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-03T09:53:29Z",
+          "instanceId": "17300790540"
+        },
+        {
+          "name": "Cripta di Pietrafonda",
+          "period": "2026-12-03T09:21:36Z",
+          "instanceId": "17300779901"
+        },
+        {
+          "name": "La radice degli incubi: Standard",
+          "period": "2026-12-03T08:33:55Z",
+          "instanceId": "17300761012"
+        },
+        {
+          "name": "Poligono di Tiro",
+          "period": "2026-12-03T08:22:36Z",
+          "instanceId": "17300750591"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-03T06:09:11Z",
+          "instanceId": "17300768466"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-02T22:15:00Z",
+          "instanceId": "17300291205"
+        }
+      ]
+    },
     {
       "displayName": "alexcecenko#951",
       "membershipId": "4611686018463713971",
@@ -391,71 +456,6 @@
           "name": "La culla del male: Personalizzata",
           "period": "2026-09-13T13:57:35Z",
           "instanceId": "17178306176"
-        }
-      ]
-    },
-    {
-      "displayName": "Chimeras6w6#8598",
-      "membershipId": "4611686018450626006",
-      "bungieNetMembershipId": "",
-      "isOnline": true,
-      "className": "Stregoni",
-      "title": "Signore del Ferro",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/263b65286de09ca760653bcf59cb4c7d.jpg",
-      "powerLevel": 537,
-      "lastPlayedTimestamp": 1796422994000,
-      "lastActivityTimestamp": 1796374101000,
-      "lastActivityText": "Orlo della Salvezza: Standard il 04/12/2026 08:48",
-      "activities": [
-        {
-          "name": "Orlo della Salvezza: Standard",
-          "period": "2026-12-04T08:48:21Z",
-          "instanceId": "17301790054"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-04T08:30:02Z",
-          "instanceId": "17301761560"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-03T09:53:29Z",
-          "instanceId": "17300790540"
-        },
-        {
-          "name": "Cripta di Pietrafonda",
-          "period": "2026-12-03T09:21:36Z",
-          "instanceId": "17300779901"
-        },
-        {
-          "name": "La radice degli incubi: Standard",
-          "period": "2026-12-03T08:33:55Z",
-          "instanceId": "17300761012"
-        },
-        {
-          "name": "Poligono di Tiro",
-          "period": "2026-12-03T08:22:36Z",
-          "instanceId": "17300750591"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-03T06:09:11Z",
-          "instanceId": "17300768466"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-02T22:15:00Z",
-          "instanceId": "17300291205"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-02T09:20:54Z",
-          "instanceId": "17299783033"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-02T09:01:07Z",
-          "instanceId": "17299763576"
         }
       ]
     },
