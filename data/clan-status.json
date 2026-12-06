@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-06T02:39:21.934Z",
+  "generatedAt": "2026-12-06T11:37:42.398Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "LastElm22938910#5181",
+      "membershipId": "4611686018504659403",
+      "bungieNetMembershipId": "",
+      "isOnline": true,
+      "className": "Cacciatori",
+      "title": "AUDACE",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796557020000,
+      "lastActivityTimestamp": 1796554812000,
+      "lastActivityText": "La culla del male: Personalizzata il 06/12/2026 11:00",
+      "activities": [
+        {
+          "name": "La culla del male: Personalizzata",
+          "period": "2026-12-06T11:00:12Z",
+          "instanceId": "17304246291"
+        },
+        {
+          "name": "Campo di battaglia Colpo: Luna: Personalizzata",
+          "period": "2026-12-01T16:17:32Z",
+          "instanceId": "17298930547"
+        },
+        {
+          "name": "Campo di battaglia Colpo: Luna: Personalizzata",
+          "period": "2026-12-01T15:50:07Z",
+          "instanceId": "17298914505"
+        },
+        {
+          "name": "La disonorata: Personalizzata",
+          "period": "2026-12-01T15:32:06Z",
+          "instanceId": "17298895695"
+        },
+        {
+          "name": "Caccia all'incubo: follia: Avanzata",
+          "period": "2026-12-01T15:24:28Z",
+          "instanceId": "17298883432"
+        },
+        {
+          "name": "Caccia all'incubo: tormento: Avanzata",
+          "period": "2026-12-01T15:16:47Z",
+          "instanceId": "17298879295"
+        },
+        {
+          "name": "Caccia all'incubo: orgoglio: Maestro",
+          "period": "2026-12-01T15:00:36Z",
+          "instanceId": "17298873226"
+        },
+        {
+          "name": "Vegliante del niente: Personalizzata",
+          "period": "2026-12-01T12:35:03Z",
+          "instanceId": "17298794966"
+        },
+        {
+          "name": "D.A.G.A. caduta: Con matchmaking",
+          "period": "2026-12-01T12:13:57Z",
+          "instanceId": "17298772173"
+        },
+        {
+          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
+          "period": "2026-12-01T07:08:54Z",
+          "instanceId": "17298626908"
+        }
+      ]
+    },
     {
       "displayName": "UplandArtist602#4553",
       "membershipId": "4611686018500645642",
@@ -200,71 +265,6 @@
       ]
     },
     {
-      "displayName": "LastElm22938910#5181",
-      "membershipId": "4611686018504659403",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "MMXXIII",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796497429000,
-      "lastActivityTimestamp": 1796493489000,
-      "lastActivityText": "Pinnacolo dell'Osservatrice: Standard il 05/12/2026 17:58",
-      "activities": [
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-05T17:58:09Z",
-          "instanceId": "17303332254"
-        },
-        {
-          "name": "Lago di ombre: Con matchmaking",
-          "period": "2026-12-05T17:32:06Z",
-          "instanceId": "17303260787"
-        },
-        {
-          "name": "Promessa del Discepolo: Standard",
-          "period": "2026-12-05T10:52:51Z",
-          "instanceId": "17302951991"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-05T10:36:17Z",
-          "instanceId": "17302943383"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-05T10:31:42Z",
-          "instanceId": "17302934464"
-        },
-        {
-          "name": "Trafficante d'armi: Con matchmaking",
-          "period": "2026-12-05T10:08:18Z",
-          "instanceId": "17302931744"
-        },
-        {
-          "name": "Fortezza della Guida: Con matchmaking",
-          "period": "2026-12-04T18:39:22Z",
-          "instanceId": "17302115863"
-        },
-        {
-          "name": "Rovina della Signora della Guerra: Standard",
-          "period": "2026-12-04T18:19:08Z",
-          "instanceId": "17302092618"
-        },
-        {
-          "name": "Rovina della Signora della Guerra: Standard",
-          "period": "2026-12-04T17:44:11Z",
-          "instanceId": "17302084172"
-        },
-        {
-          "name": "La culla del male: Personalizzata",
-          "period": "2026-12-04T17:19:05Z",
-          "instanceId": "17302056262"
-        }
-      ]
-    },
-    {
       "displayName": "Chimeras6w6#8598",
       "membershipId": "4611686018450626006",
       "bungieNetMembershipId": "",
@@ -338,7 +338,7 @@
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1796501164000,
+      "lastPlayedTimestamp": 1796541733000,
       "lastActivityTimestamp": 1796473115000,
       "lastActivityText": "Fuoco e ghiaccio: Leggendaria il 05/12/2026 12:18",
       "activities": [
