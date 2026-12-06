@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-05T21:26:44.461Z",
+  "generatedAt": "2026-12-06T02:39:21.934Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "UplandArtist602#4553",
+      "membershipId": "4611686018500645642",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Titani",
+      "title": "Aruspice",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
+      "powerLevel": 520,
+      "lastPlayedTimestamp": 1796517080000,
+      "lastActivityTimestamp": 1796517009000,
+      "lastActivityText": "Partita veloce: Normale il 06/12/2026 00:30",
+      "activities": [
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-06T00:30:09Z",
+          "instanceId": "17303696339"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-06T00:07:47Z",
+          "instanceId": "17303686360"
+        },
+        {
+          "name": "Vegliante del niente: Personalizzata",
+          "period": "2026-12-05T23:39:58Z",
+          "instanceId": "17303660447"
+        },
+        {
+          "name": "La caduta di un Kell: Personalizzata",
+          "period": "2026-12-05T23:32:58Z",
+          "instanceId": "17303631499"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-03T22:11:02Z",
+          "instanceId": "17301276190"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-03T21:51:58Z",
+          "instanceId": "17301477647"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-03T21:34:58Z",
+          "instanceId": "17301246792"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-02T21:33:35Z",
+          "instanceId": "17300230942"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-01T23:11:47Z",
+          "instanceId": "17299284117"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-01T22:57:46Z",
+          "instanceId": "17299268897"
+        }
+      ]
+    },
     {
       "displayName": "TheAnOnymous166#8849",
       "membershipId": "4611686018528729550",
@@ -521,71 +586,6 @@
           "name": "La culla del male: Personalizzata",
           "period": "2026-09-13T13:57:35Z",
           "instanceId": "17178306176"
-        }
-      ]
-    },
-    {
-      "displayName": "UplandArtist602#4553",
-      "membershipId": "4611686018500645642",
-      "bungieNetMembershipId": "",
-      "isOnline": true,
-      "className": "Titani",
-      "title": "Aruspice",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
-      "powerLevel": 519,
-      "lastPlayedTimestamp": 1796504629000,
-      "lastActivityTimestamp": 1796335862000,
-      "lastActivityText": "Partita veloce: maestro: Maestro il 03/12/2026 22:11",
-      "activities": [
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-03T22:11:02Z",
-          "instanceId": "17301276190"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-03T21:51:58Z",
-          "instanceId": "17301477647"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-03T21:34:58Z",
-          "instanceId": "17301246792"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-02T21:33:35Z",
-          "instanceId": "17300230942"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-01T23:11:47Z",
-          "instanceId": "17299284117"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-01T22:57:46Z",
-          "instanceId": "17299268897"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-01T22:42:02Z",
-          "instanceId": "17299254811"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-01T22:26:43Z",
-          "instanceId": "17299240300"
-        },
-        {
-          "name": "Fuoco e ghiaccio: Leggendaria",
-          "period": "2026-11-30T14:38:41Z",
-          "instanceId": "17297771971"
-        },
-        {
-          "name": "Sfida degli Anziani: Con matchmaking",
-          "period": "2026-11-30T14:04:59Z",
-          "instanceId": "17297757071"
         }
       ]
     },
