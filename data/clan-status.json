@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-07T02:00:55.185Z",
+  "generatedAt": "2026-12-07T11:57:58.895Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "LastElm22938910#5181",
+      "membershipId": "4611686018504659403",
+      "bungieNetMembershipId": "",
+      "isOnline": true,
+      "className": "Cacciatori",
+      "title": "AUDACE",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796644650000,
+      "lastActivityTimestamp": 1796641456000,
+      "lastActivityText": "Equilibrio: Standard il 07/12/2026 11:04",
+      "activities": [
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-07T11:04:16Z",
+          "instanceId": "17305476485"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-07T10:58:54Z",
+          "instanceId": "17305474083"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-07T10:53:32Z",
+          "instanceId": "17305471481"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-07T10:48:23Z",
+          "instanceId": "17305469110"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-07T10:43:13Z",
+          "instanceId": "17305466947"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-07T10:37:54Z",
+          "instanceId": "17305464550"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-07T10:32:24Z",
+          "instanceId": "17305462288"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-07T10:26:32Z",
+          "instanceId": "17305459845"
+        },
+        {
+          "name": "Campi di battaglia: Colosso: Con matchmaking",
+          "period": "2026-12-07T07:57:40Z",
+          "instanceId": "17305395935"
+        },
+        {
+          "name": "Rischio: Normale",
+          "period": "2026-12-07T07:35:32Z",
+          "instanceId": "17305391449"
+        }
+      ]
+    },
     {
       "displayName": "Chimeras6w6#8598",
       "membershipId": "4611686018450626006",
@@ -131,71 +196,6 @@
           "name": "Rovina della Signora della Guerra: Standard",
           "period": "2026-12-04T18:19:08Z",
           "instanceId": "17302092618"
-        }
-      ]
-    },
-    {
-      "displayName": "LastElm22938910#5181",
-      "membershipId": "4611686018504659403",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Cacciatori",
-      "title": "AUDACE",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796583222000,
-      "lastActivityTimestamp": 1796578866000,
-      "lastActivityText": "Pinnacolo dell'Osservatrice: Standard il 06/12/2026 17:41",
-      "activities": [
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-06T17:41:06Z",
-          "instanceId": "17304617348"
-        },
-        {
-          "name": "La Tana dei Diavoli: Personalizzata",
-          "period": "2026-12-06T17:08:50Z",
-          "instanceId": "17304528196"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-06T15:31:41Z",
-          "instanceId": "17304502844"
-        },
-        {
-          "name": "La Guerriera: Con matchmaking",
-          "period": "2026-12-06T15:12:21Z",
-          "instanceId": "17304409852"
-        },
-        {
-          "name": "Morsa della cupidigia: Standard",
-          "period": "2026-12-06T12:09:23Z",
-          "instanceId": "17304305910"
-        },
-        {
-          "name": "La culla del male: Personalizzata",
-          "period": "2026-12-06T11:00:12Z",
-          "instanceId": "17304246291"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Luna: Personalizzata",
-          "period": "2026-12-01T16:17:32Z",
-          "instanceId": "17298930547"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Luna: Personalizzata",
-          "period": "2026-12-01T15:50:07Z",
-          "instanceId": "17298914505"
-        },
-        {
-          "name": "La disonorata: Personalizzata",
-          "period": "2026-12-01T15:32:06Z",
-          "instanceId": "17298895695"
-        },
-        {
-          "name": "Caccia all'incubo: follia: Avanzata",
-          "period": "2026-12-01T15:24:28Z",
-          "instanceId": "17298883432"
         }
       ]
     },
@@ -338,7 +338,7 @@
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1796577828000,
+      "lastPlayedTimestamp": 1796632840000,
       "lastActivityTimestamp": 1796473115000,
       "lastActivityText": "Fuoco e ghiaccio: Leggendaria il 05/12/2026 12:18",
       "activities": [
