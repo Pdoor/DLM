@@ -1,9 +1,204 @@
 {
-  "generatedAt": "2026-12-08T01:49:24.058Z",
+  "generatedAt": "2026-12-08T12:59:14.117Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "LastElm22938910#5181",
+      "membershipId": "4611686018504659403",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Cacciatori",
+      "title": "AUDACE",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796731960000,
+      "lastActivityTimestamp": 1796728987000,
+      "lastActivityText": "Pinnacolo dell'Osservatrice: Maestro il 08/12/2026 11:23",
+      "activities": [
+        {
+          "name": "Pinnacolo dell'Osservatrice: Maestro",
+          "period": "2026-12-08T11:23:07Z",
+          "instanceId": "17306532401"
+        },
+        {
+          "name": "Comando del Vespro: Maestro",
+          "period": "2026-12-08T09:57:54Z",
+          "instanceId": "17306481236"
+        },
+        {
+          "name": "Pinnacolo dell'Osservatrice: Maestro",
+          "period": "2026-12-08T07:38:37Z",
+          "instanceId": "17306411695"
+        },
+        {
+          "name": "Pinnacolo dell'Osservatrice: Standard",
+          "period": "2026-12-08T07:13:01Z",
+          "instanceId": "17306398481"
+        },
+        {
+          "name": "Terreni di Prova: Con matchmaking",
+          "period": "2026-12-07T19:17:49Z",
+          "instanceId": "17305801488"
+        },
+        {
+          "name": "La disonorata: Con matchmaking",
+          "period": "2026-12-07T18:29:53Z",
+          "instanceId": "17305762814"
+        },
+        {
+          "name": "Comando del Vespro: Normale",
+          "period": "2026-12-07T18:20:18Z",
+          "instanceId": "17305741453"
+        },
+        {
+          "name": "Pinnacolo dell'Osservatrice: Standard",
+          "period": "2026-12-07T17:40:14Z",
+          "instanceId": "17305726052"
+        },
+        {
+          "name": "La fine di Crota: Maestro",
+          "period": "2026-12-07T15:13:17Z",
+          "instanceId": "17305734050"
+        },
+        {
+          "name": "Pinnacolo dell'Osservatrice: Standard",
+          "period": "2026-12-07T14:19:24Z",
+          "instanceId": "17305608326"
+        }
+      ]
+    },
+    {
+      "displayName": "Jhonny#3878",
+      "membershipId": "4611686018489632599",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Titani",
+      "title": "Conquistatrice",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e72ed933bf9cac75953ec02968350982.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796721146000,
+      "lastActivityTimestamp": 1796719889000,
+      "lastActivityText": "La culla del male: Personalizzata il 08/12/2026 08:51",
+      "activities": [
+        {
+          "name": "La culla del male: Personalizzata",
+          "period": "2026-12-08T08:51:29Z",
+          "instanceId": "17306444371"
+        },
+        {
+          "name": "La culla del male: Personalizzata",
+          "period": "2026-12-03T16:25:06Z",
+          "instanceId": "17301011538"
+        },
+        {
+          "name": "Trafficante d'armi: Personalizzata",
+          "period": "2026-11-19T16:30:28Z",
+          "instanceId": "17284861605"
+        },
+        {
+          "name": "Trafficante d'armi: Personalizzata",
+          "period": "2026-11-19T16:26:24Z",
+          "instanceId": "17284837961"
+        },
+        {
+          "name": "Trafficante d'armi: Personalizzata",
+          "period": "2026-11-19T16:17:51Z",
+          "instanceId": "17284835663"
+        },
+        {
+          "name": "Trafficante d'armi: Personalizzata",
+          "period": "2026-11-19T16:07:04Z",
+          "instanceId": "17284849030"
+        },
+        {
+          "name": "Sfida degli Anziani: Con matchmaking",
+          "period": "2026-11-15T20:34:42Z",
+          "instanceId": "17280550652"
+        },
+        {
+          "name": "Fuoco e ghiaccio: Leggendaria",
+          "period": "2026-11-15T19:55:49Z",
+          "instanceId": "17280501671"
+        },
+        {
+          "name": "Schianto dell'Esodo: Personalizzata",
+          "period": "2026-11-13T19:54:46Z",
+          "instanceId": "17277422424"
+        },
+        {
+          "name": "Supremazia: Metallo Pesante: Con matchmaking",
+          "period": "2026-11-11T18:03:18Z",
+          "instanceId": "17274760240"
+        }
+      ]
+    },
+    {
+      "displayName": "Ghost of Warlock#5159",
+      "membershipId": "4611686018513286564",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796715115000,
+      "lastActivityTimestamp": 1796715069000,
+      "lastActivityText": "Europa il 08/12/2026 07:31",
+      "activities": [
+        {
+          "name": "Europa",
+          "period": "2026-12-08T07:31:09Z",
+          "instanceId": "17306396713"
+        },
+        {
+          "name": "Vuoto Nascosto: Maestro",
+          "period": "2026-12-08T07:24:00Z",
+          "instanceId": "17306395966"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-08T07:22:21Z",
+          "instanceId": "17306392164"
+        },
+        {
+          "name": "Vuoto Nascosto: Maestro",
+          "period": "2026-12-08T07:19:23Z",
+          "instanceId": "17306390845"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-08T07:16:24Z",
+          "instanceId": "17306389819"
+        },
+        {
+          "name": "Fuoco e ghiaccio: Leggendaria",
+          "period": "2026-12-05T12:18:35Z",
+          "instanceId": "17303011498"
+        },
+        {
+          "name": "Conquista modalità gran maestro: Eliostato: Personalizzata",
+          "period": "2026-12-05T09:43:45Z",
+          "instanceId": "17302915377"
+        },
+        {
+          "name": "Fuoco e ghiaccio: Leggendaria",
+          "period": "2026-12-05T08:57:26Z",
+          "instanceId": "17302900339"
+        },
+        {
+          "name": "Fuoco e ghiaccio: Audace",
+          "period": "2026-12-05T08:53:45Z",
+          "instanceId": "17302879282"
+        },
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-05T08:49:20Z",
+          "instanceId": "17302876579"
+        }
+      ]
+    },
     {
       "displayName": "alexcecenko#951",
       "membershipId": "4611686018463713971",
@@ -66,71 +261,6 @@
           "name": "La fine di Crota: Standard",
           "period": "2026-11-22T13:47:16Z",
           "instanceId": "17288151521"
-        }
-      ]
-    },
-    {
-      "displayName": "LastElm22938910#5181",
-      "membershipId": "4611686018504659403",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Cacciatori",
-      "title": "AUDACE",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796672915000,
-      "lastActivityTimestamp": 1796671069000,
-      "lastActivityText": "Terreni di Prova: Con matchmaking il 07/12/2026 19:17",
-      "activities": [
-        {
-          "name": "Terreni di Prova: Con matchmaking",
-          "period": "2026-12-07T19:17:49Z",
-          "instanceId": "17305801488"
-        },
-        {
-          "name": "La disonorata: Con matchmaking",
-          "period": "2026-12-07T18:29:53Z",
-          "instanceId": "17305762814"
-        },
-        {
-          "name": "Comando del Vespro: Normale",
-          "period": "2026-12-07T18:20:18Z",
-          "instanceId": "17305741453"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-07T17:40:14Z",
-          "instanceId": "17305726052"
-        },
-        {
-          "name": "La fine di Crota: Maestro",
-          "period": "2026-12-07T15:13:17Z",
-          "instanceId": "17305734050"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-07T14:19:24Z",
-          "instanceId": "17305608326"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-07T14:04:16Z",
-          "instanceId": "17305574498"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-07T13:33:44Z",
-          "instanceId": "17305565043"
-        },
-        {
-          "name": "Campi di battaglia: Colosso: Con matchmaking",
-          "period": "2026-12-07T11:50:29Z",
-          "instanceId": "17305502217"
-        },
-        {
-          "name": "Equilibrio: Standard",
-          "period": "2026-12-07T11:04:16Z",
-          "instanceId": "17305476485"
         }
       ]
     },
@@ -208,7 +338,7 @@
       "title": "Aruspice",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
       "powerLevel": 521,
-      "lastPlayedTimestamp": 1796669220000,
+      "lastPlayedTimestamp": 1796731580000,
       "lastActivityTimestamp": 1796667951000,
       "lastActivityText": "Derealizzazione: Personalizzata il 07/12/2026 18:25",
       "activities": [
@@ -395,71 +525,6 @@
       ]
     },
     {
-      "displayName": "Ghost of Warlock#5159",
-      "membershipId": "4611686018513286564",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796664535000,
-      "lastActivityTimestamp": 1796473115000,
-      "lastActivityText": "Fuoco e ghiaccio: Leggendaria il 05/12/2026 12:18",
-      "activities": [
-        {
-          "name": "Fuoco e ghiaccio: Leggendaria",
-          "period": "2026-12-05T12:18:35Z",
-          "instanceId": "17303011498"
-        },
-        {
-          "name": "Conquista modalità gran maestro: Eliostato: Personalizzata",
-          "period": "2026-12-05T09:43:45Z",
-          "instanceId": "17302915377"
-        },
-        {
-          "name": "Fuoco e ghiaccio: Leggendaria",
-          "period": "2026-12-05T08:57:26Z",
-          "instanceId": "17302900339"
-        },
-        {
-          "name": "Fuoco e ghiaccio: Audace",
-          "period": "2026-12-05T08:53:45Z",
-          "instanceId": "17302879282"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-05T08:49:20Z",
-          "instanceId": "17302876579"
-        },
-        {
-          "name": "Regine - Parte I",
-          "period": "2026-12-05T08:31:44Z",
-          "instanceId": "17302875035"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-05T08:13:23Z",
-          "instanceId": "17302864540"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-04T17:50:53Z",
-          "instanceId": "17302064341"
-        },
-        {
-          "name": "Destino diadico",
-          "period": "2026-12-04T17:08:32Z",
-          "instanceId": "17302062440"
-        },
-        {
-          "name": "Destino diadico",
-          "period": "2026-12-02T19:58:23Z",
-          "instanceId": "17300162755"
-        }
-      ]
-    },
-    {
       "displayName": "luxya__13#5940",
       "membershipId": "4611686018555449414",
       "bungieNetMembershipId": "",
@@ -586,71 +651,6 @@
           "name": "La culla del male: Personalizzata",
           "period": "2026-09-13T13:57:35Z",
           "instanceId": "17178306176"
-        }
-      ]
-    },
-    {
-      "displayName": "Jhonny#3878",
-      "membershipId": "4611686018489632599",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Titani",
-      "title": "Conquistatrice",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e72ed933bf9cac75953ec02968350982.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796317373000,
-      "lastActivityTimestamp": 1796315106000,
-      "lastActivityText": "La culla del male: Personalizzata il 03/12/2026 16:25",
-      "activities": [
-        {
-          "name": "La culla del male: Personalizzata",
-          "period": "2026-12-03T16:25:06Z",
-          "instanceId": "17301011538"
-        },
-        {
-          "name": "Trafficante d'armi: Personalizzata",
-          "period": "2026-11-19T16:30:28Z",
-          "instanceId": "17284861605"
-        },
-        {
-          "name": "Trafficante d'armi: Personalizzata",
-          "period": "2026-11-19T16:26:24Z",
-          "instanceId": "17284837961"
-        },
-        {
-          "name": "Trafficante d'armi: Personalizzata",
-          "period": "2026-11-19T16:17:51Z",
-          "instanceId": "17284835663"
-        },
-        {
-          "name": "Trafficante d'armi: Personalizzata",
-          "period": "2026-11-19T16:07:04Z",
-          "instanceId": "17284849030"
-        },
-        {
-          "name": "Sfida degli Anziani: Con matchmaking",
-          "period": "2026-11-15T20:34:42Z",
-          "instanceId": "17280550652"
-        },
-        {
-          "name": "Fuoco e ghiaccio: Leggendaria",
-          "period": "2026-11-15T19:55:49Z",
-          "instanceId": "17280501671"
-        },
-        {
-          "name": "Schianto dell'Esodo: Personalizzata",
-          "period": "2026-11-13T19:54:46Z",
-          "instanceId": "17277422424"
-        },
-        {
-          "name": "Supremazia: Metallo Pesante: Con matchmaking",
-          "period": "2026-11-11T18:03:18Z",
-          "instanceId": "17274760240"
-        },
-        {
-          "name": "Supremazia: Metallo Pesante: Con matchmaking",
-          "period": "2026-11-11T17:57:40Z",
-          "instanceId": "17274751210"
         }
       ]
     },
