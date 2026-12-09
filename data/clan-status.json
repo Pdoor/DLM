@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:00:32.668Z",
+  "generatedAt": "2026-12-09T11:04:35.934Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -8,64 +8,64 @@
       "displayName": "LastElm22938910#5181",
       "membershipId": "4611686018504659403",
       "bungieNetMembershipId": "",
-      "isOnline": false,
+      "isOnline": true,
       "className": "Cacciatori",
       "title": "AUDACE",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
-      "powerLevel": 516,
-      "lastPlayedTimestamp": 1796757777000,
-      "lastActivityTimestamp": 1796757297000,
-      "lastActivityText": "Bis in evidenza: Morgeth: Pantheon il 08/12/2026 19:14",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796814223000,
+      "lastActivityTimestamp": 1796812233000,
+      "lastActivityText": "Bis in evidenza: Morgeth: Pantheon il 09/12/2026 10:30",
       "activities": [
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T10:30:33Z",
+          "instanceId": "17307480961"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T10:14:20Z",
+          "instanceId": "17307476386"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T09:49:23Z",
+          "instanceId": "17307462530"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T09:21:42Z",
+          "instanceId": "17307460609"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T09:17:24Z",
+          "instanceId": "17307449595"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T08:31:08Z",
+          "instanceId": "17307432270"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T07:59:29Z",
+          "instanceId": "17307423680"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T07:44:45Z",
+          "instanceId": "17307412754"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-09T07:40:43Z",
+          "instanceId": "17307406859"
+        },
         {
           "name": "Bis in evidenza: Morgeth: Pantheon",
           "period": "2026-12-08T19:14:57Z",
           "instanceId": "17306801411"
-        },
-        {
-          "name": "Bis in evidenza: Morgeth: Pantheon",
-          "period": "2026-12-08T18:48:06Z",
-          "instanceId": "17306793235"
-        },
-        {
-          "name": "Morsa della cupidigia: Standard",
-          "period": "2026-12-08T16:28:28Z",
-          "instanceId": "17306744661"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Maestro",
-          "period": "2026-12-08T11:23:07Z",
-          "instanceId": "17306532401"
-        },
-        {
-          "name": "Comando del Vespro: Maestro",
-          "period": "2026-12-08T09:57:54Z",
-          "instanceId": "17306481236"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Maestro",
-          "period": "2026-12-08T07:38:37Z",
-          "instanceId": "17306411695"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-08T07:13:01Z",
-          "instanceId": "17306398481"
-        },
-        {
-          "name": "Terreni di Prova: Con matchmaking",
-          "period": "2026-12-07T19:17:49Z",
-          "instanceId": "17305801488"
-        },
-        {
-          "name": "La disonorata: Con matchmaking",
-          "period": "2026-12-07T18:29:53Z",
-          "instanceId": "17305762814"
-        },
-        {
-          "name": "Comando del Vespro: Normale",
-          "period": "2026-12-07T18:20:18Z",
-          "instanceId": "17305741453"
         }
       ]
     },
