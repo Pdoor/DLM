@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:59:14.117Z",
+  "generatedAt": "2026-12-09T00:00:32.668Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -12,11 +12,26 @@
       "className": "Cacciatori",
       "title": "AUDACE",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796731960000,
-      "lastActivityTimestamp": 1796728987000,
-      "lastActivityText": "Pinnacolo dell'Osservatrice: Maestro il 08/12/2026 11:23",
+      "powerLevel": 516,
+      "lastPlayedTimestamp": 1796757777000,
+      "lastActivityTimestamp": 1796757297000,
+      "lastActivityText": "Bis in evidenza: Morgeth: Pantheon il 08/12/2026 19:14",
       "activities": [
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-08T19:14:57Z",
+          "instanceId": "17306801411"
+        },
+        {
+          "name": "Bis in evidenza: Morgeth: Pantheon",
+          "period": "2026-12-08T18:48:06Z",
+          "instanceId": "17306793235"
+        },
+        {
+          "name": "Morsa della cupidigia: Standard",
+          "period": "2026-12-08T16:28:28Z",
+          "instanceId": "17306744661"
+        },
         {
           "name": "Pinnacolo dell'Osservatrice: Maestro",
           "period": "2026-12-08T11:23:07Z",
@@ -51,21 +66,396 @@
           "name": "Comando del Vespro: Normale",
           "period": "2026-12-07T18:20:18Z",
           "instanceId": "17305741453"
+        }
+      ]
+    },
+    {
+      "displayName": "alexcecenko#951",
+      "membershipId": "4611686018463713971",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Titani",
+      "title": "Trascendente",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/55a2f41a0bf4b3383d38fe9398e2911b.jpg",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1796749805000,
+      "lastActivityTimestamp": 1796748828000,
+      "lastActivityText": "Pallido Cuore il 08/12/2026 16:53",
+      "activities": [
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-08T16:53:48Z",
+          "instanceId": "17306689642"
         },
         {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-07T17:40:14Z",
-          "instanceId": "17305726052"
+          "name": "Terminale Intuitivo: Con matchmaking",
+          "period": "2026-12-08T16:41:37Z",
+          "instanceId": "17306685693"
         },
         {
-          "name": "La fine di Crota: Maestro",
-          "period": "2026-12-07T15:13:17Z",
-          "instanceId": "17305734050"
+          "name": "Pallido Cuore",
+          "period": "2026-12-08T16:23:18Z",
+          "instanceId": "17306677654"
         },
         {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-07T14:19:24Z",
-          "instanceId": "17305608326"
+          "name": "Pallido Cuore",
+          "period": "2026-12-08T15:28:55Z",
+          "instanceId": "17306651190"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-08T15:25:14Z",
+          "instanceId": "17306630399"
+        },
+        {
+          "name": "Logistica R1: Maestro",
+          "period": "2026-12-08T15:15:00Z",
+          "instanceId": "17306628297"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-08T15:13:27Z",
+          "instanceId": "17306621765"
+        },
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-07T21:42:01Z",
+          "instanceId": "17305922906"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-07T21:31:55Z",
+          "instanceId": "17305897634"
+        },
+        {
+          "name": "Vuoto Nascosto: Maestro",
+          "period": "2026-12-07T21:21:36Z",
+          "instanceId": "17305897026"
+        }
+      ]
+    },
+    {
+      "displayName": "fabfio60#3756",
+      "membershipId": "4611686018511254779",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1796753627000,
+      "lastActivityTimestamp": 1796747308000,
+      "lastActivityText": "Morsa della cupidigia: Standard il 08/12/2026 16:28",
+      "activities": [
+        {
+          "name": "Morsa della cupidigia: Standard",
+          "period": "2026-12-08T16:28:28Z",
+          "instanceId": "17306744661"
+        },
+        {
+          "name": "La disonorata: Con matchmaking",
+          "period": "2026-12-08T15:39:47Z",
+          "instanceId": "17306650071"
+        },
+        {
+          "name": "Terminale Intuitivo: Con matchmaking",
+          "period": "2026-12-08T15:23:13Z",
+          "instanceId": "17306636802"
+        },
+        {
+          "name": "Nessus, Centauro Instabile",
+          "period": "2026-12-08T15:21:41Z",
+          "instanceId": "17306626765"
+        },
+        {
+          "name": "Confluenza: Esperto",
+          "period": "2026-12-08T15:15:39Z",
+          "instanceId": "17306625782"
+        },
+        {
+          "name": "Nessus, Centauro Instabile",
+          "period": "2026-12-08T15:12:35Z",
+          "instanceId": "17306622463"
+        },
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-08T14:18:09Z",
+          "instanceId": "17306621904"
+        },
+        {
+          "name": "Escissione: Solo gioco",
+          "period": "2026-12-08T13:56:08Z",
+          "instanceId": "17306585691"
+        },
+        {
+          "name": "La disonorata: Con matchmaking",
+          "period": "2026-12-07T18:29:53Z",
+          "instanceId": "17305762814"
+        },
+        {
+          "name": "Comando del Vespro: Normale",
+          "period": "2026-12-07T18:20:18Z",
+          "instanceId": "17305741453"
+        }
+      ]
+    },
+    {
+      "displayName": "The_Big_UaZa#9806",
+      "membershipId": "4611686018448090802",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Occhio di lince",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/955fbe42258e60e268b1cf60e310d05e.jpg",
+      "powerLevel": 533,
+      "lastPlayedTimestamp": 1796754171000,
+      "lastActivityTimestamp": 1796747308000,
+      "lastActivityText": "Morsa della cupidigia: Standard il 08/12/2026 16:28",
+      "activities": [
+        {
+          "name": "Morsa della cupidigia: Standard",
+          "period": "2026-12-08T16:28:28Z",
+          "instanceId": "17306744661"
+        },
+        {
+          "name": "La disonorata: Con matchmaking",
+          "period": "2026-12-08T15:39:47Z",
+          "instanceId": "17306650071"
+        },
+        {
+          "name": "Terminale Intuitivo: Con matchmaking",
+          "period": "2026-12-08T15:23:13Z",
+          "instanceId": "17306636802"
+        },
+        {
+          "name": "Nessus, Centauro Instabile",
+          "period": "2026-12-08T15:21:41Z",
+          "instanceId": "17306626765"
+        },
+        {
+          "name": "Logistica R1: Maestro",
+          "period": "2026-12-08T15:15:00Z",
+          "instanceId": "17306628297"
+        },
+        {
+          "name": "Sotto contraria stella: Personalizzata",
+          "period": "2026-12-02T15:17:25Z",
+          "instanceId": "17299943326"
+        },
+        {
+          "name": "Sotto contraria stella: Personalizzata",
+          "period": "2026-12-02T15:15:02Z",
+          "instanceId": "17299929235"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-01T10:58:50Z",
+          "instanceId": "17298737491"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-01T10:35:22Z",
+          "instanceId": "17298726374"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-11-26T16:01:14Z",
+          "instanceId": "17292762708"
+        }
+      ]
+    },
+    {
+      "displayName": "alex__72#1115",
+      "membershipId": "4611686018443352269",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Cacciatori",
+      "title": "Viandante del Reame",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/40cf702a42a33d6d0050c632808045d3.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796749471000,
+      "lastActivityTimestamp": 1796746980000,
+      "lastActivityText": "Conservazione il 08/12/2026 16:23",
+      "activities": [
+        {
+          "name": "Conservazione",
+          "period": "2026-12-08T16:23:00Z",
+          "instanceId": "17306671443"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-12-01T16:59:48Z",
+          "instanceId": "17298945777"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-12-01T16:53:22Z",
+          "instanceId": "17298945145"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-12-01T16:31:26Z",
+          "instanceId": "17298939455"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-11-17T16:35:13Z",
+          "instanceId": "17282776192"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-11-17T16:26:36Z",
+          "instanceId": "17282748621"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-11-03T17:24:46Z",
+          "instanceId": "17263488286"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-11-03T16:48:09Z",
+          "instanceId": "17263477679"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-10-27T16:51:04Z",
+          "instanceId": "17252431966"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-10-27T16:34:54Z",
+          "instanceId": "17252429461"
+        }
+      ]
+    },
+    {
+      "displayName": "Ghost of Warlock#5159",
+      "membershipId": "4611686018513286564",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796742881000,
+      "lastActivityTimestamp": 1796742801000,
+      "lastActivityText": "Neomuna il 08/12/2026 15:13",
+      "activities": [
+        {
+          "name": "Neomuna",
+          "period": "2026-12-08T15:13:21Z",
+          "instanceId": "17306621982"
+        },
+        {
+          "name": "Adrenalodromo: Maestro",
+          "period": "2026-12-08T15:01:55Z",
+          "instanceId": "17306620940"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-08T14:58:39Z",
+          "instanceId": "17306613863"
+        },
+        {
+          "name": "Nessus, Centauro Instabile",
+          "period": "2026-12-08T14:56:26Z",
+          "instanceId": "17306611875"
+        },
+        {
+          "name": "Confluenza: Maestro",
+          "period": "2026-12-08T14:51:56Z",
+          "instanceId": "17306610573"
+        },
+        {
+          "name": "Nessus, Centauro Instabile",
+          "period": "2026-12-08T14:50:00Z",
+          "instanceId": "17306775254"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-08T07:31:09Z",
+          "instanceId": "17306396713"
+        },
+        {
+          "name": "Vuoto Nascosto: Maestro",
+          "period": "2026-12-08T07:24:00Z",
+          "instanceId": "17306395966"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-08T07:22:21Z",
+          "instanceId": "17306392164"
+        },
+        {
+          "name": "Vuoto Nascosto: Maestro",
+          "period": "2026-12-08T07:19:23Z",
+          "instanceId": "17306390845"
+        }
+      ]
+    },
+    {
+      "displayName": "Chimeras6w6#8598",
+      "membershipId": "4611686018450626006",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Cacciatori",
+      "title": "",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/5ab8eda6fedd55da2f3adf3aea557916.jpg",
+      "powerLevel": 545,
+      "lastPlayedTimestamp": 1796744010000,
+      "lastActivityTimestamp": 1796741307000,
+      "lastActivityText": "La fine di Crota: Standard il 08/12/2026 14:48",
+      "activities": [
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-08T14:48:27Z",
+          "instanceId": "17306667225"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-08T14:36:16Z",
+          "instanceId": "17306601474"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-08T14:34:43Z",
+          "instanceId": "17306598426"
+        },
+        {
+          "name": "Lega Gare di Astori",
+          "period": "2026-12-06T18:25:17Z",
+          "instanceId": "17304594530"
+        },
+        {
+          "name": "Lega Gare di Astori",
+          "period": "2026-12-06T18:18:28Z",
+          "instanceId": "17304587208"
+        },
+        {
+          "name": "Lega Gare di Astori",
+          "period": "2026-12-06T18:12:00Z",
+          "instanceId": "17304579994"
+        },
+        {
+          "name": "Lega Gare di Astori",
+          "period": "2026-12-06T18:01:36Z",
+          "instanceId": "17304570011"
+        },
+        {
+          "name": "Lega Gare di Astori",
+          "period": "2026-12-06T17:52:58Z",
+          "instanceId": "17304560329"
+        },
+        {
+          "name": "Promessa del Discepolo: Standard",
+          "period": "2026-12-01T09:42:07Z",
+          "instanceId": "17298698624"
+        },
+        {
+          "name": "Lega Gare di Astori",
+          "period": "2026-11-25T19:18:22Z",
+          "instanceId": "17291822192"
         }
       ]
     },
@@ -135,201 +525,6 @@
       ]
     },
     {
-      "displayName": "Ghost of Warlock#5159",
-      "membershipId": "4611686018513286564",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796715115000,
-      "lastActivityTimestamp": 1796715069000,
-      "lastActivityText": "Europa il 08/12/2026 07:31",
-      "activities": [
-        {
-          "name": "Europa",
-          "period": "2026-12-08T07:31:09Z",
-          "instanceId": "17306396713"
-        },
-        {
-          "name": "Vuoto Nascosto: Maestro",
-          "period": "2026-12-08T07:24:00Z",
-          "instanceId": "17306395966"
-        },
-        {
-          "name": "Europa",
-          "period": "2026-12-08T07:22:21Z",
-          "instanceId": "17306392164"
-        },
-        {
-          "name": "Vuoto Nascosto: Maestro",
-          "period": "2026-12-08T07:19:23Z",
-          "instanceId": "17306390845"
-        },
-        {
-          "name": "Europa",
-          "period": "2026-12-08T07:16:24Z",
-          "instanceId": "17306389819"
-        },
-        {
-          "name": "Fuoco e ghiaccio: Leggendaria",
-          "period": "2026-12-05T12:18:35Z",
-          "instanceId": "17303011498"
-        },
-        {
-          "name": "Conquista modalità gran maestro: Eliostato: Personalizzata",
-          "period": "2026-12-05T09:43:45Z",
-          "instanceId": "17302915377"
-        },
-        {
-          "name": "Fuoco e ghiaccio: Leggendaria",
-          "period": "2026-12-05T08:57:26Z",
-          "instanceId": "17302900339"
-        },
-        {
-          "name": "Fuoco e ghiaccio: Audace",
-          "period": "2026-12-05T08:53:45Z",
-          "instanceId": "17302879282"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-05T08:49:20Z",
-          "instanceId": "17302876579"
-        }
-      ]
-    },
-    {
-      "displayName": "alexcecenko#951",
-      "membershipId": "4611686018463713971",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Titani",
-      "title": "Trascendente",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/55a2f41a0bf4b3383d38fe9398e2911b.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796681170000,
-      "lastActivityTimestamp": 1796679721000,
-      "lastActivityText": "Pallido Cuore il 07/12/2026 21:42",
-      "activities": [
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-07T21:42:01Z",
-          "instanceId": "17305922906"
-        },
-        {
-          "name": "Europa",
-          "period": "2026-12-07T21:31:55Z",
-          "instanceId": "17305897634"
-        },
-        {
-          "name": "Vuoto Nascosto: Maestro",
-          "period": "2026-12-07T21:21:36Z",
-          "instanceId": "17305897026"
-        },
-        {
-          "name": "Europa",
-          "period": "2026-12-07T21:19:49Z",
-          "instanceId": "17305887726"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-07T21:13:23Z",
-          "instanceId": "17305886246"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-22T22:12:08Z",
-          "instanceId": "17288702612"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-22T21:55:35Z",
-          "instanceId": "17288677911"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-22T21:44:05Z",
-          "instanceId": "17288663482"
-        },
-        {
-          "name": "Promessa del Discepolo: Standard",
-          "period": "2026-11-22T14:03:53Z",
-          "instanceId": "17288159461"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-11-22T13:47:16Z",
-          "instanceId": "17288151521"
-        }
-      ]
-    },
-    {
-      "displayName": "fabfio60#3756",
-      "membershipId": "4611686018511254779",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/9a7244cf43b00b092433cefa606cd590.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1796669661000,
-      "lastActivityTimestamp": 1796668193000,
-      "lastActivityText": "La disonorata: Con matchmaking il 07/12/2026 18:29",
-      "activities": [
-        {
-          "name": "La disonorata: Con matchmaking",
-          "period": "2026-12-07T18:29:53Z",
-          "instanceId": "17305762814"
-        },
-        {
-          "name": "Comando del Vespro: Normale",
-          "period": "2026-12-07T18:20:18Z",
-          "instanceId": "17305741453"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-07T17:40:14Z",
-          "instanceId": "17305726052"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-07T17:20:14Z",
-          "instanceId": "17305700598"
-        },
-        {
-          "name": "Liminalità",
-          "period": "2026-12-07T16:51:54Z",
-          "instanceId": "17305690237"
-        },
-        {
-          "name": "Lago di ombre",
-          "period": "2026-12-07T16:48:10Z",
-          "instanceId": "17305679546"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-06T17:41:06Z",
-          "instanceId": "17304617348"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-06T17:24:56Z",
-          "instanceId": "17304536258"
-        },
-        {
-          "name": "Trafficante d'armi",
-          "period": "2026-12-06T16:53:18Z",
-          "instanceId": "17304509759"
-        },
-        {
-          "name": "Pinnacolo dell'Osservatrice: Standard",
-          "period": "2026-12-05T17:58:09Z",
-          "instanceId": "17303332254"
-        }
-      ]
-    },
-    {
       "displayName": "UplandArtist602#4553",
       "membershipId": "4611686018500645642",
       "bungieNetMembershipId": "",
@@ -391,71 +586,6 @@
           "name": "Partita veloce: maestro: Maestro",
           "period": "2026-12-02T21:33:35Z",
           "instanceId": "17300230942"
-        }
-      ]
-    },
-    {
-      "displayName": "Chimeras6w6#8598",
-      "membershipId": "4611686018450626006",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Signore del Ferro",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/263b65286de09ca760653bcf59cb4c7d.jpg",
-      "powerLevel": 539,
-      "lastPlayedTimestamp": 1796668182000,
-      "lastActivityTimestamp": 1796667042000,
-      "lastActivityText": "La fine di Crota: Standard il 07/12/2026 18:10",
-      "activities": [
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-07T18:10:42Z",
-          "instanceId": "17305805268"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-07T17:27:00Z",
-          "instanceId": "17305729075"
-        },
-        {
-          "name": "Cripta di Pietrafonda",
-          "period": "2026-12-07T17:03:00Z",
-          "instanceId": "17305708751"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-06T17:15:49Z",
-          "instanceId": "17304532004"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-06T16:59:45Z",
-          "instanceId": "17304514518"
-        },
-        {
-          "name": "La fine di Crota: Maestro",
-          "period": "2026-12-05T15:30:25Z",
-          "instanceId": "17303337479"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-05T15:28:04Z",
-          "instanceId": "17303134178"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-05T09:25:36Z",
-          "instanceId": "17302911996"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-04T22:31:10Z",
-          "instanceId": "17302390501"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-04T22:29:27Z",
-          "instanceId": "17302311853"
         }
       ]
     },
@@ -655,71 +785,6 @@
       ]
     },
     {
-      "displayName": "The_Big_UaZa#9806",
-      "membershipId": "4611686018448090802",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Gloriosa",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/955fbe42258e60e268b1cf60e310d05e.jpg",
-      "powerLevel": 530,
-      "lastPlayedTimestamp": 1796226016000,
-      "lastActivityTimestamp": 1796224645000,
-      "lastActivityText": "Sotto contraria stella: Personalizzata il 02/12/2026 15:17",
-      "activities": [
-        {
-          "name": "Sotto contraria stella: Personalizzata",
-          "period": "2026-12-02T15:17:25Z",
-          "instanceId": "17299943326"
-        },
-        {
-          "name": "Sotto contraria stella: Personalizzata",
-          "period": "2026-12-02T15:15:02Z",
-          "instanceId": "17299929235"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-01T10:58:50Z",
-          "instanceId": "17298737491"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-01T10:35:22Z",
-          "instanceId": "17298726374"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-11-26T16:01:14Z",
-          "instanceId": "17292762708"
-        },
-        {
-          "name": "Coro dei dannati",
-          "period": "2026-11-26T15:54:21Z",
-          "instanceId": "17292761543"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-11-26T15:47:03Z",
-          "instanceId": "17292755848"
-        },
-        {
-          "name": "La culla del male: Personalizzata",
-          "period": "2026-11-26T15:17:52Z",
-          "instanceId": "17292746287"
-        },
-        {
-          "name": "Primo contatto: Leggendaria",
-          "period": "2026-11-26T15:05:28Z",
-          "instanceId": "17292726213"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-11-23T15:43:22Z",
-          "instanceId": "17289489781"
-        }
-      ]
-    },
-    {
       "displayName": "Krikka93#463",
       "membershipId": "4611686018504053383",
       "bungieNetMembershipId": "",
@@ -781,71 +846,6 @@
           "name": "Tronomondo di Savathûn",
           "period": "2026-06-27T07:14:09Z",
           "instanceId": "16979235538"
-        }
-      ]
-    },
-    {
-      "displayName": "alex__72#1115",
-      "membershipId": "4611686018443352269",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Cacciatori",
-      "title": "Viandante del Reame",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/40cf702a42a33d6d0050c632808045d3.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1796144448000,
-      "lastActivityTimestamp": 1796144388000,
-      "lastActivityText": "Conservazione il 01/12/2026 16:59",
-      "activities": [
-        {
-          "name": "Conservazione",
-          "period": "2026-12-01T16:59:48Z",
-          "instanceId": "17298945777"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-12-01T16:53:22Z",
-          "instanceId": "17298945145"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-12-01T16:31:26Z",
-          "instanceId": "17298939455"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-11-17T16:35:13Z",
-          "instanceId": "17282776192"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-11-17T16:26:36Z",
-          "instanceId": "17282748621"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-11-03T17:24:46Z",
-          "instanceId": "17263488286"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-11-03T16:48:09Z",
-          "instanceId": "17263477679"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-10-27T16:51:04Z",
-          "instanceId": "17252431966"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-10-27T16:34:54Z",
-          "instanceId": "17252429461"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-10-27T15:47:33Z",
-          "instanceId": "17252412941"
         }
       ]
     },
@@ -923,7 +923,7 @@
       "title": "Conquistatrice",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/648e5e751cf7560c99bcadc9538487de.png",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1795985679000,
+      "lastPlayedTimestamp": 1796757599000,
       "lastActivityTimestamp": 1795983680000,
       "lastActivityText": "Ultimo desiderio: Standard il 29/11/2026 20:21",
       "activities": [
