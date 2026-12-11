@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:38:14.312Z",
+  "generatedAt": "2026-12-11T08:23:41.387Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -12,11 +12,26 @@
       "className": "Cacciatori",
       "title": "AUDACE",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1796917818000,
-      "lastActivityTimestamp": 1796917532000,
-      "lastActivityText": "Campi di battaglia: Condotto: Con matchmaking il 10/12/2026 15:45",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796975157000,
+      "lastActivityTimestamp": 1796974199000,
+      "lastActivityText": "La Fortezza Scarlatta: Con matchmaking il 11/12/2026 07:29",
       "activities": [
+        {
+          "name": "La Fortezza Scarlatta: Con matchmaking",
+          "period": "2026-12-11T07:29:59Z",
+          "instanceId": "17309259133"
+        },
+        {
+          "name": "Spirale invertita: Con matchmaking",
+          "period": "2026-12-11T07:28:15Z",
+          "instanceId": "17309260039"
+        },
+        {
+          "name": "La Fortezza Scarlatta: Con matchmaking",
+          "period": "2026-12-10T17:46:24Z",
+          "instanceId": "17308650737"
+        },
         {
           "name": "Campi di battaglia: Condotto: Con matchmaking",
           "period": "2026-12-10T15:45:32Z",
@@ -51,21 +66,71 @@
           "name": "Campi di battaglia: Condotto: Con matchmaking",
           "period": "2026-12-10T08:14:03Z",
           "instanceId": "17308362825"
+        }
+      ]
+    },
+    {
+      "displayName": "TheAnOnymous166#8849",
+      "membershipId": "4611686018528729550",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Pasticcera stellare",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a89be02f9d262cfb0bb70ea71febf509.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796933958000,
+      "lastActivityTimestamp": 1796931474000,
+      "lastActivityText": "Volta di Vetro: Standard il 10/12/2026 19:37",
+      "activities": [
+        {
+          "name": "Volta di Vetro: Standard",
+          "period": "2026-12-10T19:37:54Z",
+          "instanceId": "17308748409"
         },
         {
-          "name": "Bis in evidenza: Morgeth: Pantheon",
-          "period": "2026-12-10T07:44:59Z",
-          "instanceId": "17308352830"
+          "name": "Spettri del Profondo: Standard",
+          "period": "2026-12-10T09:49:32Z",
+          "instanceId": "17308395682"
         },
         {
-          "name": "Il trono infranto",
-          "period": "2026-12-09T17:04:13Z",
-          "instanceId": "17307732829"
+          "name": "Spettri del Profondo: Standard",
+          "period": "2026-12-10T09:05:02Z",
+          "instanceId": "17308392000"
         },
         {
-          "name": "Il Ponte di Vetro: Personalizzata",
-          "period": "2026-12-09T16:26:23Z",
-          "instanceId": "17307676377"
+          "name": "Volta di Vetro: Standard",
+          "period": "2026-12-09T21:35:47Z",
+          "instanceId": "17307917854"
+        },
+        {
+          "name": "Volta di Vetro: Standard",
+          "period": "2026-12-09T20:38:30Z",
+          "instanceId": "17307883362"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-05T20:02:10Z",
+          "instanceId": "17303417748"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-05T19:55:56Z",
+          "instanceId": "17303392935"
+        },
+        {
+          "name": "Comando del Vespro: Normale",
+          "period": "2026-11-30T21:16:55Z",
+          "instanceId": "17298092582"
+        },
+        {
+          "name": "Comando del Vespro: Normale",
+          "period": "2026-11-30T20:43:49Z",
+          "instanceId": "17298068076"
+        },
+        {
+          "name": "Comando del Vespro: Normale",
+          "period": "2026-11-30T20:10:48Z",
+          "instanceId": "17298035377"
         }
       ]
     },
@@ -77,11 +142,31 @@
       "className": "Stregoni",
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
-      "powerLevel": 547,
-      "lastPlayedTimestamp": 1796910739000,
-      "lastActivityTimestamp": 1796910105000,
-      "lastActivityText": "Profondo Dimenticato: Esperto il 10/12/2026 13:41",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1796929085000,
+      "lastActivityTimestamp": 1796927709000,
+      "lastActivityText": "La lama di Luce: Personalizzata il 10/12/2026 18:35",
       "activities": [
+        {
+          "name": "La lama di Luce: Personalizzata",
+          "period": "2026-12-10T18:35:09Z",
+          "instanceId": "17308687795"
+        },
+        {
+          "name": "Campo di battaglia Resistenza: Z.M.E.: Personalizzata",
+          "period": "2026-12-10T18:22:35Z",
+          "instanceId": "17308671132"
+        },
+        {
+          "name": "La lama di Luce: Personalizzata",
+          "period": "2026-12-10T18:15:29Z",
+          "instanceId": "17308662061"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-10T16:58:02Z",
+          "instanceId": "17308612167"
+        },
         {
           "name": "Profondo Dimenticato: Esperto",
           "period": "2026-12-10T13:41:45Z",
@@ -111,26 +196,71 @@
           "name": "Partita veloce: maestro: Maestro",
           "period": "2026-12-09T15:50:11Z",
           "instanceId": "17307649688"
+        }
+      ]
+    },
+    {
+      "displayName": "Ghost of Warlock#5159",
+      "membershipId": "4611686018513286564",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1796924315000,
+      "lastActivityTimestamp": 1796923822000,
+      "lastActivityText": "Tronomondo di Savathûn il 10/12/2026 17:30",
+      "activities": [
+        {
+          "name": "Tronomondo di Savathûn",
+          "period": "2026-12-10T17:30:22Z",
+          "instanceId": "17308631980"
         },
         {
-          "name": "Lega Gare di Astori",
-          "period": "2026-12-09T15:42:54Z",
-          "instanceId": "17307637290"
+          "name": "Metamorfosi: Maestro",
+          "period": "2026-12-10T17:23:26Z",
+          "instanceId": "17308626821"
         },
         {
-          "name": "Lega Gare di Astori",
-          "period": "2026-12-09T15:34:38Z",
-          "instanceId": "17307633478"
+          "name": "Tronomondo di Savathûn",
+          "period": "2026-12-10T17:19:04Z",
+          "instanceId": "17308622159"
         },
         {
-          "name": "Lega Gare di Astori",
-          "period": "2026-12-09T15:28:00Z",
-          "instanceId": "17307628474"
+          "name": "Metamorfosi: Maestro",
+          "period": "2026-12-10T17:12:23Z",
+          "instanceId": "17308619187"
         },
         {
-          "name": "Pallido Cuore",
-          "period": "2026-12-09T14:44:53Z",
-          "instanceId": "17307619465"
+          "name": "Tronomondo di Savathûn",
+          "period": "2026-12-10T17:05:08Z",
+          "instanceId": "17308615157"
+        },
+        {
+          "name": "Tronomondo di Savathûn",
+          "period": "2026-12-09T18:13:17Z",
+          "instanceId": "17307734377"
+        },
+        {
+          "name": "Estrazione: Maestro",
+          "period": "2026-12-09T18:03:22Z",
+          "instanceId": "17307730896"
+        },
+        {
+          "name": "Tronomondo di Savathûn",
+          "period": "2026-12-09T18:00:50Z",
+          "instanceId": "17307724320"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-09T17:56:59Z",
+          "instanceId": "17307722365"
+        },
+        {
+          "name": "Covo dei Saccheggiatori: Maestro",
+          "period": "2026-12-09T17:50:20Z",
+          "instanceId": "17307719865"
         }
       ]
     },
@@ -200,71 +330,6 @@
       ]
     },
     {
-      "displayName": "TheAnOnymous166#8849",
-      "membershipId": "4611686018528729550",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Pasticcera stellare",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a89be02f9d262cfb0bb70ea71febf509.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796896536000,
-      "lastActivityTimestamp": 1796896172000,
-      "lastActivityText": "Spettri del Profondo: Standard il 10/12/2026 09:49",
-      "activities": [
-        {
-          "name": "Spettri del Profondo: Standard",
-          "period": "2026-12-10T09:49:32Z",
-          "instanceId": "17308395682"
-        },
-        {
-          "name": "Spettri del Profondo: Standard",
-          "period": "2026-12-10T09:05:02Z",
-          "instanceId": "17308392000"
-        },
-        {
-          "name": "Volta di Vetro: Standard",
-          "period": "2026-12-09T21:35:47Z",
-          "instanceId": "17307917854"
-        },
-        {
-          "name": "Volta di Vetro: Standard",
-          "period": "2026-12-09T20:38:30Z",
-          "instanceId": "17307883362"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-05T20:02:10Z",
-          "instanceId": "17303417748"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-12-05T19:55:56Z",
-          "instanceId": "17303392935"
-        },
-        {
-          "name": "Comando del Vespro: Normale",
-          "period": "2026-11-30T21:16:55Z",
-          "instanceId": "17298092582"
-        },
-        {
-          "name": "Comando del Vespro: Normale",
-          "period": "2026-11-30T20:43:49Z",
-          "instanceId": "17298068076"
-        },
-        {
-          "name": "Comando del Vespro: Normale",
-          "period": "2026-11-30T20:10:48Z",
-          "instanceId": "17298035377"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-29T20:21:20Z",
-          "instanceId": "17296894441"
-        }
-      ]
-    },
-    {
       "displayName": "alexcecenko#951",
       "membershipId": "4611686018463713971",
       "bungieNetMembershipId": "",
@@ -326,71 +391,6 @@
           "name": "Luna",
           "period": "2026-12-08T15:25:14Z",
           "instanceId": "17306630399"
-        }
-      ]
-    },
-    {
-      "displayName": "Ghost of Warlock#5159",
-      "membershipId": "4611686018513286564",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1796840274000,
-      "lastActivityTimestamp": 1796839997000,
-      "lastActivityText": "Tronomondo di Savathûn il 09/12/2026 18:13",
-      "activities": [
-        {
-          "name": "Tronomondo di Savathûn",
-          "period": "2026-12-09T18:13:17Z",
-          "instanceId": "17307734377"
-        },
-        {
-          "name": "Estrazione: Maestro",
-          "period": "2026-12-09T18:03:22Z",
-          "instanceId": "17307730896"
-        },
-        {
-          "name": "Tronomondo di Savathûn",
-          "period": "2026-12-09T18:00:50Z",
-          "instanceId": "17307724320"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-09T17:56:59Z",
-          "instanceId": "17307722365"
-        },
-        {
-          "name": "Covo dei Saccheggiatori: Maestro",
-          "period": "2026-12-09T17:50:20Z",
-          "instanceId": "17307719865"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-09T17:47:37Z",
-          "instanceId": "17307715249"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-08T15:13:21Z",
-          "instanceId": "17306621982"
-        },
-        {
-          "name": "Adrenalodromo: Maestro",
-          "period": "2026-12-08T15:01:55Z",
-          "instanceId": "17306620940"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-08T14:58:39Z",
-          "instanceId": "17306613863"
-        },
-        {
-          "name": "Nessus, Centauro Instabile",
-          "period": "2026-12-08T14:50:00Z",
-          "instanceId": "17306775254"
         }
       ]
     },
