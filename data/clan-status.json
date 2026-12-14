@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:44:00.370Z",
+  "generatedAt": "2026-12-14T10:35:24.551Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -8,15 +8,40 @@
       "displayName": "LastElm22938910#5181",
       "membershipId": "4611686018504659403",
       "bungieNetMembershipId": "",
-      "isOnline": false,
+      "isOnline": true,
       "className": "Stregoni",
       "title": "MMXXIII",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797189393000,
-      "lastActivityTimestamp": 1797188606000,
-      "lastActivityText": "Terreni di Prova: Con matchmaking il 13/12/2026 19:03",
+      "lastPlayedTimestamp": 1797244462000,
+      "lastActivityTimestamp": 1797243381000,
+      "lastActivityText": "Il Ponte di Vetro: Con matchmaking il 14/12/2026 10:16",
       "activities": [
+        {
+          "name": "Il Ponte di Vetro: Con matchmaking",
+          "period": "2026-12-14T10:16:21Z",
+          "instanceId": "17312643274"
+        },
+        {
+          "name": "Terreni di Prova: Con matchmaking",
+          "period": "2026-12-14T09:40:00Z",
+          "instanceId": "17312628814"
+        },
+        {
+          "name": "Il Ponte di Vetro: Con matchmaking",
+          "period": "2026-12-14T08:37:37Z",
+          "instanceId": "17312604235"
+        },
+        {
+          "name": "Campo di battaglia Colpo: Luna: Personalizzata",
+          "period": "2026-12-14T08:17:44Z",
+          "instanceId": "17312597574"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-14T07:06:31Z",
+          "instanceId": "17312590091"
+        },
         {
           "name": "Terreni di Prova: Con matchmaking",
           "period": "2026-12-13T19:03:26Z",
@@ -38,34 +63,74 @@
           "instanceId": "17311588514"
         },
         {
-          "name": "Campi di battaglia: Colosso: Con matchmaking",
-          "period": "2026-12-13T11:58:38Z",
-          "instanceId": "17311563640"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
-          "period": "2026-12-13T11:27:27Z",
-          "instanceId": "17311551523"
-        },
-        {
-          "name": "Cella Senza Sole: Con matchmaking",
-          "period": "2026-12-13T11:11:30Z",
-          "instanceId": "17311536213"
-        },
-        {
-          "name": "I sussurri: Personalizzata",
-          "period": "2026-12-13T09:30:20Z",
-          "instanceId": "17311510005"
-        },
-        {
           "name": "Cella Senza Sole: Con matchmaking",
           "period": "2026-12-13T08:27:36Z",
           "instanceId": "17311582156"
+        }
+      ]
+    },
+    {
+      "displayName": "Chimeras6w6#8598",
+      "membershipId": "4611686018450626006",
+      "bungieNetMembershipId": "",
+      "isOnline": true,
+      "className": "Stregoni",
+      "title": "Signore del Ferro",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/263b65286de09ca760653bcf59cb4c7d.jpg",
+      "powerLevel": 549,
+      "lastPlayedTimestamp": 1797244461000,
+      "lastActivityTimestamp": 1797241078000,
+      "lastActivityText": "Partita veloce: Normale il 14/12/2026 09:37",
+      "activities": [
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-14T09:37:58Z",
+          "instanceId": "17312627972"
         },
         {
-          "name": "Campi di battaglia: Colosso: Con matchmaking",
-          "period": "2026-12-13T07:54:17Z",
-          "instanceId": "17311432432"
+          "name": "Fortezza di Hellas, Marte: Sabotaggio: Con matchmaking",
+          "period": "2026-12-13T15:57:00Z",
+          "instanceId": "17311756966"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-13T15:00:40Z",
+          "instanceId": "17311702869"
+        },
+        {
+          "name": "Nessus, Centauro Instabile",
+          "period": "2026-12-13T14:25:30Z",
+          "instanceId": "17311680616"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-13T14:21:17Z",
+          "instanceId": "17311652507"
+        },
+        {
+          "name": "Promessa del Discepolo: Standard",
+          "period": "2026-12-13T14:16:10Z",
+          "instanceId": "17311649277"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-11T15:10:57Z",
+          "instanceId": "17309472173"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-11T14:18:13Z",
+          "instanceId": "17309457815"
+        },
+        {
+          "name": "Adamantide, Europa: Caccia alle taglie: Con matchmaking",
+          "period": "2026-12-11T13:52:53Z",
+          "instanceId": "17309426837"
+        },
+        {
+          "name": "Adamantide, Europa: Caccia alle taglie: Con matchmaking",
+          "period": "2026-12-11T13:23:27Z",
+          "instanceId": "17309415725"
         }
       ]
     },
@@ -131,71 +196,6 @@
           "name": "Pallido Cuore",
           "period": "2026-12-12T15:47:24Z",
           "instanceId": "17310539575"
-        }
-      ]
-    },
-    {
-      "displayName": "Chimeras6w6#8598",
-      "membershipId": "4611686018450626006",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Signore del Ferro",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/263b65286de09ca760653bcf59cb4c7d.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1797179223000,
-      "lastActivityTimestamp": 1797177420000,
-      "lastActivityText": "Fortezza di Hellas, Marte: Sabotaggio: Con matchmaking il 13/12/2026 15:57",
-      "activities": [
-        {
-          "name": "Fortezza di Hellas, Marte: Sabotaggio: Con matchmaking",
-          "period": "2026-12-13T15:57:00Z",
-          "instanceId": "17311756966"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-13T15:00:40Z",
-          "instanceId": "17311702869"
-        },
-        {
-          "name": "Nessus, Centauro Instabile",
-          "period": "2026-12-13T14:25:30Z",
-          "instanceId": "17311680616"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-13T14:21:17Z",
-          "instanceId": "17311652507"
-        },
-        {
-          "name": "Promessa del Discepolo: Standard",
-          "period": "2026-12-13T14:16:10Z",
-          "instanceId": "17311649277"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-11T15:10:57Z",
-          "instanceId": "17309472173"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-11T14:18:13Z",
-          "instanceId": "17309457815"
-        },
-        {
-          "name": "Adamantide, Europa: Caccia alle taglie: Con matchmaking",
-          "period": "2026-12-11T13:52:53Z",
-          "instanceId": "17309426837"
-        },
-        {
-          "name": "Adamantide, Europa: Caccia alle taglie: Con matchmaking",
-          "period": "2026-12-11T13:23:27Z",
-          "instanceId": "17309415725"
-        },
-        {
-          "name": "Nessus, Centauro Instabile",
-          "period": "2026-12-10T13:18:37Z",
-          "instanceId": "17308498202"
         }
       ]
     },
