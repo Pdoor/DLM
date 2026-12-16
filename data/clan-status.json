@@ -1,87 +1,27 @@
 {
-  "generatedAt": "2026-12-16T03:53:37.514Z",
+  "generatedAt": "2026-12-16T15:13:12.824Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
     {
-      "displayName": "Chimeras6w6#8598",
-      "membershipId": "4611686018450626006",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Signore del Ferro",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/263b65286de09ca760653bcf59cb4c7d.jpg",
-      "powerLevel": 549,
-      "lastPlayedTimestamp": 1797374223000,
-      "lastActivityTimestamp": 1797370072000,
-      "lastActivityText": "Spettri del Profondo: Standard il 15/12/2026 21:27",
-      "activities": [
-        {
-          "name": "Spettri del Profondo: Standard",
-          "period": "2026-12-15T21:27:52Z",
-          "instanceId": "17314059767"
-        },
-        {
-          "name": "Spettri del Profondo: Standard",
-          "period": "2026-12-15T10:22:57Z",
-          "instanceId": "17313599669"
-        },
-        {
-          "name": "La radice degli incubi: Standard",
-          "period": "2026-12-14T22:40:19Z",
-          "instanceId": "17313121089"
-        },
-        {
-          "name": "Tronomondo di Savathûn",
-          "period": "2026-12-14T22:07:15Z",
-          "instanceId": "17313105547"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-12-14T09:52:17Z",
-          "instanceId": "17312651573"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-14T09:37:58Z",
-          "instanceId": "17312627972"
-        },
-        {
-          "name": "Fortezza di Hellas, Marte: Sabotaggio: Con matchmaking",
-          "period": "2026-12-13T15:57:00Z",
-          "instanceId": "17311756966"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-13T15:00:40Z",
-          "instanceId": "17311702869"
-        },
-        {
-          "name": "Nessus, Centauro Instabile",
-          "period": "2026-12-13T14:25:30Z",
-          "instanceId": "17311680616"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-13T14:21:17Z",
-          "instanceId": "17311652507"
-        }
-      ]
-    },
-    {
       "displayName": "fabfio60#3756",
       "membershipId": "4611686018511254779",
       "bungieNetMembershipId": "",
-      "isOnline": false,
+      "isOnline": true,
       "className": "Stregoni",
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
       "powerLevel": 547,
-      "lastPlayedTimestamp": 1797359205000,
-      "lastActivityTimestamp": 1797358943000,
-      "lastActivityText": "Cosmodromo il 15/12/2026 18:22",
+      "lastPlayedTimestamp": 1797433979000,
+      "lastActivityTimestamp": 1797431795000,
+      "lastActivityText": "Pallido Cuore il 16/12/2026 14:36",
       "activities": [
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-16T14:36:35Z",
+          "instanceId": "17314603860"
+        },
         {
           "name": "Cosmodromo",
           "period": "2026-12-15T18:22:23Z",
@@ -126,11 +66,71 @@
           "name": "Ora zero: Personalizzata",
           "period": "2026-12-14T18:04:25Z",
           "instanceId": "17312935969"
+        }
+      ]
+    },
+    {
+      "displayName": "Chimeras6w6#8598",
+      "membershipId": "4611686018450626006",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Signore del Ferro",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a4437899b5ee912806968c88d8274fbc.jpg",
+      "powerLevel": 535,
+      "lastPlayedTimestamp": 1797411023000,
+      "lastActivityTimestamp": 1797410072000,
+      "lastActivityText": "Controllo: Con matchmaking il 16/12/2026 08:34",
+      "activities": [
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-16T08:34:32Z",
+          "instanceId": "17314455151"
         },
         {
-          "name": "Oblazione: Lignaggio",
-          "period": "2026-12-14T17:20:22Z",
-          "instanceId": "17312877215"
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-16T08:07:43Z",
+          "instanceId": "17314444376"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-16T07:54:55Z",
+          "instanceId": "17314438959"
+        },
+        {
+          "name": "Spettri del Profondo: Standard",
+          "period": "2026-12-15T21:27:52Z",
+          "instanceId": "17314059767"
+        },
+        {
+          "name": "Spettri del Profondo: Standard",
+          "period": "2026-12-15T10:22:57Z",
+          "instanceId": "17313599669"
+        },
+        {
+          "name": "La radice degli incubi: Standard",
+          "period": "2026-12-14T22:40:19Z",
+          "instanceId": "17313121089"
+        },
+        {
+          "name": "Tronomondo di Savathûn",
+          "period": "2026-12-14T22:07:15Z",
+          "instanceId": "17313105547"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-14T09:52:17Z",
+          "instanceId": "17312651573"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-14T09:37:58Z",
+          "instanceId": "17312627972"
+        },
+        {
+          "name": "Fortezza di Hellas, Marte: Sabotaggio: Con matchmaking",
+          "period": "2026-12-13T15:57:00Z",
+          "instanceId": "17311756966"
         }
       ]
     },
@@ -143,10 +143,15 @@
       "title": "MMXXIII",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797359378000,
-      "lastActivityTimestamp": 1797355044000,
-      "lastActivityText": "Oblazione il 15/12/2026 17:17",
+      "lastPlayedTimestamp": 1797412590000,
+      "lastActivityTimestamp": 1797408105000,
+      "lastActivityText": "Oblazione il 16/12/2026 08:01",
       "activities": [
+        {
+          "name": "Oblazione",
+          "period": "2026-12-16T08:01:45Z",
+          "instanceId": "17314466580"
+        },
         {
           "name": "Oblazione",
           "period": "2026-12-15T17:17:24Z",
@@ -186,11 +191,6 @@
           "name": "Ora zero: Personalizzata",
           "period": "2026-12-14T18:04:25Z",
           "instanceId": "17312935969"
-        },
-        {
-          "name": "Oblazione: Lignaggio",
-          "period": "2026-12-14T17:20:22Z",
-          "instanceId": "17312877215"
         },
         {
           "name": "La culla del male: Personalizzata",
