@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:50:13.514Z",
+  "generatedAt": "2026-12-17T21:00:55.120Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -12,11 +12,21 @@
       "className": "Stregoni",
       "title": "Signore del Ferro",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a4437899b5ee912806968c88d8274fbc.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1797510927000,
-      "lastActivityTimestamp": 1797509325000,
-      "lastActivityText": "Luna il 17/12/2026 12:08",
+      "powerLevel": 473,
+      "lastPlayedTimestamp": 1797541054000,
+      "lastActivityTimestamp": 1797539712000,
+      "lastActivityText": "Neomuna il 17/12/2026 20:35",
       "activities": [
+        {
+          "name": "Neomuna",
+          "period": "2026-12-17T20:35:12Z",
+          "instanceId": "17315703577"
+        },
+        {
+          "name": "Tronomondo di Savathûn",
+          "period": "2026-12-17T20:03:48Z",
+          "instanceId": "17315686555"
+        },
         {
           "name": "Luna",
           "period": "2026-12-17T12:08:45Z",
@@ -56,16 +66,6 @@
           "name": "Controllo: Con matchmaking",
           "period": "2026-12-16T08:07:43Z",
           "instanceId": "17314444376"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-16T07:54:55Z",
-          "instanceId": "17314438959"
-        },
-        {
-          "name": "Spettri del Profondo: Standard",
-          "period": "2026-12-15T21:27:52Z",
-          "instanceId": "17314059767"
         }
       ]
     },
@@ -78,10 +78,25 @@
       "title": "MMXXIII",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797524208000,
-      "lastActivityTimestamp": 1797502613000,
-      "lastActivityText": "Rovina della Signora della Guerra: Standard il 17/12/2026 10:16",
+      "lastPlayedTimestamp": 1797534560000,
+      "lastActivityTimestamp": 1797534057000,
+      "lastActivityText": "Luna il 17/12/2026 19:00",
       "activities": [
+        {
+          "name": "Luna",
+          "period": "2026-12-17T19:00:57Z",
+          "instanceId": "17315628782"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-17T18:07:52Z",
+          "instanceId": "17315595282"
+        },
+        {
+          "name": "Fossa dell'Eresia: Standard",
+          "period": "2026-12-17T15:42:07Z",
+          "instanceId": "17315538340"
+        },
         {
           "name": "Rovina della Signora della Guerra: Standard",
           "period": "2026-12-17T10:16:53Z",
@@ -116,21 +131,71 @@
           "name": "Conservazione",
           "period": "2026-12-15T16:48:11Z",
           "instanceId": "17313797348"
+        }
+      ]
+    },
+    {
+      "displayName": "fabfio60#3756",
+      "membershipId": "4611686018511254779",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1797531434000,
+      "lastActivityTimestamp": 1797530872000,
+      "lastActivityText": "Partita veloce: Normale il 17/12/2026 18:07",
+      "activities": [
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-17T18:07:52Z",
+          "instanceId": "17315595282"
         },
         {
-          "name": "Oblazione: Lignaggio",
-          "period": "2026-12-15T16:19:42Z",
-          "instanceId": "17313771311"
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-17T17:04:01Z",
+          "instanceId": "17315552883"
         },
         {
-          "name": "Luna",
-          "period": "2026-12-15T16:17:15Z",
-          "instanceId": "17313770773"
+          "name": "Fossa dell'Eresia: Standard",
+          "period": "2026-12-17T15:42:07Z",
+          "instanceId": "17315538340"
         },
         {
-          "name": "Volta di Vetro: Standard",
-          "period": "2026-12-15T15:23:06Z",
-          "instanceId": "17313768856"
+          "name": "Oblazione",
+          "period": "2026-12-16T18:04:18Z",
+          "instanceId": "17314757460"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-16T17:35:30Z",
+          "instanceId": "17314706644"
+        },
+        {
+          "name": "Campo di battaglia Colpo: Luna: Personalizzata",
+          "period": "2026-12-16T17:02:10Z",
+          "instanceId": "17314700937"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-16T16:28:25Z",
+          "instanceId": "17314665554"
+        },
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-16T14:53:29Z",
+          "instanceId": "17314642156"
+        },
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-16T14:36:35Z",
+          "instanceId": "17314603860"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-15T18:22:23Z",
+          "instanceId": "17313851946"
         }
       ]
     },
@@ -261,71 +326,6 @@
           "name": "Partita veloce: maestro: Maestro",
           "period": "2026-12-03T21:51:58Z",
           "instanceId": "17301477647"
-        }
-      ]
-    },
-    {
-      "displayName": "fabfio60#3756",
-      "membershipId": "4611686018511254779",
-      "bungieNetMembershipId": "",
-      "isOnline": true,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1797526191000,
-      "lastActivityTimestamp": 1797444258000,
-      "lastActivityText": "Oblazione il 16/12/2026 18:04",
-      "activities": [
-        {
-          "name": "Oblazione",
-          "period": "2026-12-16T18:04:18Z",
-          "instanceId": "17314757460"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-16T17:35:30Z",
-          "instanceId": "17314706644"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Luna: Personalizzata",
-          "period": "2026-12-16T17:02:10Z",
-          "instanceId": "17314700937"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-16T16:28:25Z",
-          "instanceId": "17314665554"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-16T14:53:29Z",
-          "instanceId": "17314642156"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-16T14:36:35Z",
-          "instanceId": "17314603860"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-15T18:22:23Z",
-          "instanceId": "17313851946"
-        },
-        {
-          "name": "Volta di Vetro: Standard",
-          "period": "2026-12-15T15:23:06Z",
-          "instanceId": "17313768856"
-        },
-        {
-          "name": "Ora zero: Personalizzata",
-          "period": "2026-12-15T14:24:08Z",
-          "instanceId": "17313736419"
-        },
-        {
-          "name": "Cella Senza Sole: Con matchmaking",
-          "period": "2026-12-15T12:52:18Z",
-          "instanceId": "17313802749"
         }
       ]
     },
@@ -598,7 +598,7 @@
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797440754000,
+      "lastPlayedTimestamp": 1797526839000,
       "lastActivityTimestamp": 1797009961000,
       "lastActivityText": "Luna il 11/12/2026 17:26",
       "activities": [
