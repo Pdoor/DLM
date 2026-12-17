@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-17T03:07:19.782Z",
+  "generatedAt": "2026-12-17T10:23:01.138Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "LastElm22938910#5181",
+      "membershipId": "4611686018504659403",
+      "bungieNetMembershipId": "",
+      "isOnline": true,
+      "className": "Stregoni",
+      "title": "MMXXIII",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1797502863000,
+      "lastActivityTimestamp": 1797500106000,
+      "lastActivityText": "Fossa dell'Eresia: Standard il 17/12/2026 09:35",
+      "activities": [
+        {
+          "name": "Fossa dell'Eresia: Standard",
+          "period": "2026-12-17T09:35:06Z",
+          "instanceId": "17315353079"
+        },
+        {
+          "name": "Campo di battaglia Resistenza: Z.M.E.: Con matchmaking",
+          "period": "2026-12-17T09:16:51Z",
+          "instanceId": "17315339827"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-16T18:04:18Z",
+          "instanceId": "17314757460"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-16T08:01:45Z",
+          "instanceId": "17314466580"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-15T17:17:24Z",
+          "instanceId": "17313853611"
+        },
+        {
+          "name": "Conservazione",
+          "period": "2026-12-15T16:48:11Z",
+          "instanceId": "17313797348"
+        },
+        {
+          "name": "Oblazione: Lignaggio",
+          "period": "2026-12-15T16:19:42Z",
+          "instanceId": "17313771311"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-15T16:17:15Z",
+          "instanceId": "17313770773"
+        },
+        {
+          "name": "Volta di Vetro: Standard",
+          "period": "2026-12-15T15:23:06Z",
+          "instanceId": "17313768856"
+        },
+        {
+          "name": "Ora zero: Personalizzata",
+          "period": "2026-12-15T14:24:08Z",
+          "instanceId": "17313736419"
+        }
+      ]
+    },
     {
       "displayName": "alexcecenko#951",
       "membershipId": "4611686018463713971",
@@ -196,71 +261,6 @@
           "name": "Cella Senza Sole: Con matchmaking",
           "period": "2026-12-15T12:52:18Z",
           "instanceId": "17313802749"
-        }
-      ]
-    },
-    {
-      "displayName": "LastElm22938910#5181",
-      "membershipId": "4611686018504659403",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "MMXXIII",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1797449613000,
-      "lastActivityTimestamp": 1797444258000,
-      "lastActivityText": "Oblazione il 16/12/2026 18:04",
-      "activities": [
-        {
-          "name": "Oblazione",
-          "period": "2026-12-16T18:04:18Z",
-          "instanceId": "17314757460"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-16T08:01:45Z",
-          "instanceId": "17314466580"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-15T17:17:24Z",
-          "instanceId": "17313853611"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-12-15T16:48:11Z",
-          "instanceId": "17313797348"
-        },
-        {
-          "name": "Oblazione: Lignaggio",
-          "period": "2026-12-15T16:19:42Z",
-          "instanceId": "17313771311"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-12-15T16:17:15Z",
-          "instanceId": "17313770773"
-        },
-        {
-          "name": "Volta di Vetro: Standard",
-          "period": "2026-12-15T15:23:06Z",
-          "instanceId": "17313768856"
-        },
-        {
-          "name": "Ora zero: Personalizzata",
-          "period": "2026-12-15T14:24:08Z",
-          "instanceId": "17313736419"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-15T07:25:19Z",
-          "instanceId": "17313612272"
-        },
-        {
-          "name": "La culla del male: Personalizzata",
-          "period": "2026-12-14T15:23:09Z",
-          "instanceId": "17312958822"
         }
       ]
     },
