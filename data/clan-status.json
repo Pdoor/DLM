@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:47:47.156Z",
+  "generatedAt": "2026-12-18T12:19:22.696Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -13,10 +13,20 @@
       "title": "Signore del Ferro",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a4437899b5ee912806968c88d8274fbc.jpg",
       "powerLevel": 473,
-      "lastPlayedTimestamp": 1797541054000,
-      "lastActivityTimestamp": 1797539712000,
-      "lastActivityText": "Neomuna il 17/12/2026 20:35",
+      "lastPlayedTimestamp": 1797585331000,
+      "lastActivityTimestamp": 1797584505000,
+      "lastActivityText": "La Città Sognante il 18/12/2026 09:01",
       "activities": [
+        {
+          "name": "La Città Sognante",
+          "period": "2026-12-18T09:01:45Z",
+          "instanceId": "17316194550"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-18T08:48:08Z",
+          "instanceId": "17316189412"
+        },
         {
           "name": "Neomuna",
           "period": "2026-12-17T20:35:12Z",
@@ -56,16 +66,6 @@
           "name": "Controllo: Con matchmaking",
           "period": "2026-12-17T10:51:18Z",
           "instanceId": "17315370611"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-16T08:34:32Z",
-          "instanceId": "17314455151"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-16T08:07:43Z",
-          "instanceId": "17314444376"
         }
       ]
     },
@@ -78,10 +78,20 @@
       "title": "MMXXIII",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797534560000,
-      "lastActivityTimestamp": 1797534057000,
-      "lastActivityText": "Luna il 17/12/2026 19:00",
+      "lastPlayedTimestamp": 1797582622000,
+      "lastActivityTimestamp": 1797580820000,
+      "lastActivityText": "Terminale Intuitivo: Con matchmaking il 18/12/2026 08:00",
       "activities": [
+        {
+          "name": "Terminale Intuitivo: Con matchmaking",
+          "period": "2026-12-18T08:00:20Z",
+          "instanceId": "17316170154"
+        },
+        {
+          "name": "Terreni di Prova: Con matchmaking",
+          "period": "2026-12-18T06:59:09Z",
+          "instanceId": "17316145414"
+        },
         {
           "name": "Luna",
           "period": "2026-12-17T19:00:57Z",
@@ -121,16 +131,6 @@
           "name": "Oblazione",
           "period": "2026-12-16T18:04:18Z",
           "instanceId": "17314757460"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-16T08:01:45Z",
-          "instanceId": "17314466580"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-15T17:17:24Z",
-          "instanceId": "17313853611"
         }
       ]
     },
