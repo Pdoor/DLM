@@ -1,136 +1,71 @@
 {
-  "generatedAt": "2026-12-19T17:49:15.474Z",
+  "generatedAt": "2026-12-19T21:03:18.647Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
     {
-      "displayName": "fabfio60#3756",
-      "membershipId": "4611686018511254779",
+      "displayName": "UplandArtist602#4553",
+      "membershipId": "4611686018500645642",
       "bungieNetMembershipId": "",
       "isOnline": true,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1797702531000,
-      "lastActivityTimestamp": 1797700034000,
-      "lastActivityText": "Oblazione il 19/12/2026 17:07",
+      "className": "Titani",
+      "title": "Aruspice",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
+      "powerLevel": 522,
+      "lastPlayedTimestamp": 1797714079000,
+      "lastActivityTimestamp": 1797713485000,
+      "lastActivityText": "Partita veloce: Normale il 19/12/2026 20:51",
       "activities": [
         {
-          "name": "Oblazione",
-          "period": "2026-12-19T17:07:14Z",
-          "instanceId": "17317486053"
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-19T20:51:25Z",
+          "instanceId": "17317669719"
         },
         {
-          "name": "Luna",
-          "period": "2026-12-19T17:01:35Z",
-          "instanceId": "17317460357"
-        },
-        {
-          "name": "I sussurri: Personalizzata",
-          "period": "2026-12-19T16:08:27Z",
-          "instanceId": "17317442932"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-18T18:44:30Z",
-          "instanceId": "17316520177"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-12-18T18:35:06Z",
-          "instanceId": "17316490699"
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-16T20:36:57Z",
+          "instanceId": "17314829010"
         },
         {
           "name": "Partita veloce: Normale",
-          "period": "2026-12-17T18:07:52Z",
-          "instanceId": "17315595282"
+          "period": "2026-12-14T21:16:22Z",
+          "instanceId": "17313043094"
         },
         {
-          "name": "Equilibrio: Standard",
-          "period": "2026-12-17T17:04:01Z",
-          "instanceId": "17315552883"
+          "name": "Centro Città: Con matchmaking",
+          "period": "2026-12-12T21:46:06Z",
+          "instanceId": "17310894988"
         },
         {
-          "name": "Fossa dell'Eresia: Standard",
-          "period": "2026-12-17T15:42:07Z",
-          "instanceId": "17315538340"
+          "name": "Derealizzazione: Personalizzata",
+          "period": "2026-12-07T18:25:51Z",
+          "instanceId": "17305761771"
         },
         {
-          "name": "Oblazione",
-          "period": "2026-12-16T18:04:18Z",
-          "instanceId": "17314757460"
+          "name": "Fuoco e ghiaccio: Leggendaria",
+          "period": "2026-12-07T15:57:08Z",
+          "instanceId": "17305710179"
         },
         {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-16T17:35:30Z",
-          "instanceId": "17314706644"
-        }
-      ]
-    },
-    {
-      "displayName": "LastElm22938910#5181",
-      "membershipId": "4611686018504659403",
-      "bungieNetMembershipId": "",
-      "isOnline": true,
-      "className": "Stregoni",
-      "title": "MMXXIII",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1797702435000,
-      "lastActivityTimestamp": 1797700034000,
-      "lastActivityText": "Oblazione il 19/12/2026 17:07",
-      "activities": [
-        {
-          "name": "Oblazione",
-          "period": "2026-12-19T17:07:14Z",
-          "instanceId": "17317486053"
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-06T00:30:09Z",
+          "instanceId": "17303696339"
         },
         {
-          "name": "Luna",
-          "period": "2026-12-19T17:01:35Z",
-          "instanceId": "17317460357"
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-06T00:07:47Z",
+          "instanceId": "17303686360"
         },
         {
-          "name": "La disonorata: Personalizzata",
-          "period": "2026-12-18T16:58:28Z",
-          "instanceId": "17316426081"
+          "name": "Vegliante del niente: Personalizzata",
+          "period": "2026-12-05T23:39:58Z",
+          "instanceId": "17303660447"
         },
         {
-          "name": "Il Ponte di Vetro: Personalizzata",
-          "period": "2026-12-18T16:36:29Z",
-          "instanceId": "17316416824"
-        },
-        {
-          "name": "Europa",
-          "period": "2026-12-18T16:22:15Z",
-          "instanceId": "17316400643"
-        },
-        {
-          "name": "Bunker E15: Maestro",
-          "period": "2026-12-18T16:12:29Z",
-          "instanceId": "17316394242"
-        },
-        {
-          "name": "Europa",
-          "period": "2026-12-18T16:02:32Z",
-          "instanceId": "17316387894"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-12-18T15:57:35Z",
-          "instanceId": "17316381933"
-        },
-        {
-          "name": "Fossa dell'Eresia: Standard",
-          "period": "2026-12-18T15:38:04Z",
-          "instanceId": "17316378511"
-        },
-        {
-          "name": "Terminale Intuitivo: Con matchmaking",
-          "period": "2026-12-18T08:00:20Z",
-          "instanceId": "17316170154"
+          "name": "La caduta di un Kell: Personalizzata",
+          "period": "2026-12-05T23:32:58Z",
+          "instanceId": "17303631499"
         }
       ]
     },
@@ -142,11 +77,16 @@
       "className": "Stregoni",
       "title": "",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1b2c28a8998818b74ff0509d1d7ed7.jpg",
-      "powerLevel": 542,
-      "lastPlayedTimestamp": 1797692869000,
-      "lastActivityTimestamp": 1797691283000,
-      "lastActivityText": "Esegesi: Normale il 19/12/2026 14:41",
+      "powerLevel": 541,
+      "lastPlayedTimestamp": 1797713089000,
+      "lastActivityTimestamp": 1797712571000,
+      "lastActivityText": "Miniere di Sale: Personalizzata il 19/12/2026 20:36",
       "activities": [
+        {
+          "name": "Miniere di Sale: Personalizzata",
+          "period": "2026-12-19T20:36:11Z",
+          "instanceId": "17317653659"
+        },
         {
           "name": "Esegesi: Normale",
           "period": "2026-12-19T14:41:23Z",
@@ -191,11 +131,136 @@
           "name": "Neomuna",
           "period": "2026-12-19T10:55:21Z",
           "instanceId": "17317216187"
+        }
+      ]
+    },
+    {
+      "displayName": "LastElm22938910#5181",
+      "membershipId": "4611686018504659403",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "MMXXIII",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1797708684000,
+      "lastActivityTimestamp": 1797707199000,
+      "lastActivityText": "Cella Senza Sole: Personalizzata il 19/12/2026 19:06",
+      "activities": [
+        {
+          "name": "Cella Senza Sole: Personalizzata",
+          "period": "2026-12-19T19:06:39Z",
+          "instanceId": "17317585497"
         },
         {
-          "name": "Corrente dell'iper-rete: Normale",
-          "period": "2026-12-19T10:39:46Z",
-          "instanceId": "17317213711"
+          "name": "Campi di battaglia: Appiglio: Personalizzata",
+          "period": "2026-12-19T18:35:39Z",
+          "instanceId": "17317570611"
+        },
+        {
+          "name": "Campi di battaglia: Condotto: Con matchmaking",
+          "period": "2026-12-19T18:00:49Z",
+          "instanceId": "17317529309"
+        },
+        {
+          "name": "Terminale Intuitivo: Con matchmaking",
+          "period": "2026-12-19T17:39:12Z",
+          "instanceId": "17317502175"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-19T17:07:14Z",
+          "instanceId": "17317486053"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-19T17:01:35Z",
+          "instanceId": "17317460357"
+        },
+        {
+          "name": "La disonorata: Personalizzata",
+          "period": "2026-12-18T16:58:28Z",
+          "instanceId": "17316426081"
+        },
+        {
+          "name": "Il Ponte di Vetro: Personalizzata",
+          "period": "2026-12-18T16:36:29Z",
+          "instanceId": "17316416824"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-18T16:22:15Z",
+          "instanceId": "17316400643"
+        },
+        {
+          "name": "Bunker E15: Maestro",
+          "period": "2026-12-18T16:12:29Z",
+          "instanceId": "17316394242"
+        }
+      ]
+    },
+    {
+      "displayName": "fabfio60#3756",
+      "membershipId": "4611686018511254779",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1797704906000,
+      "lastActivityTimestamp": 1797703249000,
+      "lastActivityText": "Campi di battaglia: Condotto: Con matchmaking il 19/12/2026 18:00",
+      "activities": [
+        {
+          "name": "Campi di battaglia: Condotto: Con matchmaking",
+          "period": "2026-12-19T18:00:49Z",
+          "instanceId": "17317529309"
+        },
+        {
+          "name": "Terminale Intuitivo: Con matchmaking",
+          "period": "2026-12-19T17:39:12Z",
+          "instanceId": "17317502175"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-19T17:07:14Z",
+          "instanceId": "17317486053"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-19T17:01:35Z",
+          "instanceId": "17317460357"
+        },
+        {
+          "name": "I sussurri: Personalizzata",
+          "period": "2026-12-19T16:08:27Z",
+          "instanceId": "17317442932"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-18T18:44:30Z",
+          "instanceId": "17316520177"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-18T18:35:06Z",
+          "instanceId": "17316490699"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-17T18:07:52Z",
+          "instanceId": "17315595282"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-17T17:04:01Z",
+          "instanceId": "17315552883"
+        },
+        {
+          "name": "Fossa dell'Eresia: Standard",
+          "period": "2026-12-17T15:42:07Z",
+          "instanceId": "17315538340"
         }
       ]
     },
@@ -395,71 +460,6 @@
       ]
     },
     {
-      "displayName": "UplandArtist602#4553",
-      "membershipId": "4611686018500645642",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Titani",
-      "title": "Aruspice",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
-      "powerLevel": 394,
-      "lastPlayedTimestamp": 1797454273000,
-      "lastActivityTimestamp": 1797453417000,
-      "lastActivityText": "Controllo: Con matchmaking il 16/12/2026 20:36",
-      "activities": [
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-16T20:36:57Z",
-          "instanceId": "17314829010"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-14T21:16:22Z",
-          "instanceId": "17313043094"
-        },
-        {
-          "name": "Centro Città: Con matchmaking",
-          "period": "2026-12-12T21:46:06Z",
-          "instanceId": "17310894988"
-        },
-        {
-          "name": "Derealizzazione: Personalizzata",
-          "period": "2026-12-07T18:25:51Z",
-          "instanceId": "17305761771"
-        },
-        {
-          "name": "Fuoco e ghiaccio: Leggendaria",
-          "period": "2026-12-07T15:57:08Z",
-          "instanceId": "17305710179"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-06T00:30:09Z",
-          "instanceId": "17303696339"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-06T00:07:47Z",
-          "instanceId": "17303686360"
-        },
-        {
-          "name": "Vegliante del niente: Personalizzata",
-          "period": "2026-12-05T23:39:58Z",
-          "instanceId": "17303660447"
-        },
-        {
-          "name": "La caduta di un Kell: Personalizzata",
-          "period": "2026-12-05T23:32:58Z",
-          "instanceId": "17303631499"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-03T21:51:58Z",
-          "instanceId": "17301477647"
-        }
-      ]
-    },
-    {
       "displayName": "alex__72#1115",
       "membershipId": "4611686018443352269",
       "bungieNetMembershipId": "",
@@ -533,7 +533,7 @@
       "title": "Pasticcera stellare",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a89be02f9d262cfb0bb70ea71febf509.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797160081000,
+      "lastPlayedTimestamp": 1797707944000,
       "lastActivityTimestamp": 1797159261000,
       "lastActivityText": "Partita veloce: maestro: Maestro il 13/12/2026 10:54",
       "activities": [
