@@ -1,14 +1,79 @@
 {
-  "generatedAt": "2026-12-19T21:03:18.647Z",
+  "generatedAt": "2026-12-19T23:58:32.351Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
     {
+      "displayName": "luxya__13#5940",
+      "membershipId": "4611686018555449414",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1b2c28a8998818b74ff0509d1d7ed7.jpg",
+      "powerLevel": 542,
+      "lastPlayedTimestamp": 1797719564000,
+      "lastActivityTimestamp": 1797718119000,
+      "lastActivityText": "Requiem: Normale il 19/12/2026 22:08",
+      "activities": [
+        {
+          "name": "Requiem: Normale",
+          "period": "2026-12-19T22:08:39Z",
+          "instanceId": "17317750185"
+        },
+        {
+          "name": "Miniere di Sale: Personalizzata",
+          "period": "2026-12-19T20:36:11Z",
+          "instanceId": "17317653659"
+        },
+        {
+          "name": "Esegesi: Normale",
+          "period": "2026-12-19T14:41:23Z",
+          "instanceId": "17317364537"
+        },
+        {
+          "name": "Tentazione: Normale",
+          "period": "2026-12-19T14:15:54Z",
+          "instanceId": "17317340226"
+        },
+        {
+          "name": "Trasmigrazione: Normale",
+          "period": "2026-12-19T13:36:10Z",
+          "instanceId": "17317319907"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-19T13:19:09Z",
+          "instanceId": "17317298598"
+        },
+        {
+          "name": "Misure disperate: Leggendaria",
+          "period": "2026-12-19T11:39:36Z",
+          "instanceId": "17317282758"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-19T11:36:49Z",
+          "instanceId": "17317236004"
+        },
+        {
+          "name": "A testa bassa: Leggendaria",
+          "period": "2026-12-19T11:18:11Z",
+          "instanceId": "17317234681"
+        },
+        {
+          "name": "A testa bassa: Leggendaria",
+          "period": "2026-12-19T11:00:47Z",
+          "instanceId": "17317224949"
+        }
+      ]
+    },
+    {
       "displayName": "UplandArtist602#4553",
       "membershipId": "4611686018500645642",
       "bungieNetMembershipId": "",
-      "isOnline": true,
+      "isOnline": false,
       "className": "Titani",
       "title": "Aruspice",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
@@ -66,71 +131,6 @@
           "name": "La caduta di un Kell: Personalizzata",
           "period": "2026-12-05T23:32:58Z",
           "instanceId": "17303631499"
-        }
-      ]
-    },
-    {
-      "displayName": "luxya__13#5940",
-      "membershipId": "4611686018555449414",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1b2c28a8998818b74ff0509d1d7ed7.jpg",
-      "powerLevel": 541,
-      "lastPlayedTimestamp": 1797713089000,
-      "lastActivityTimestamp": 1797712571000,
-      "lastActivityText": "Miniere di Sale: Personalizzata il 19/12/2026 20:36",
-      "activities": [
-        {
-          "name": "Miniere di Sale: Personalizzata",
-          "period": "2026-12-19T20:36:11Z",
-          "instanceId": "17317653659"
-        },
-        {
-          "name": "Esegesi: Normale",
-          "period": "2026-12-19T14:41:23Z",
-          "instanceId": "17317364537"
-        },
-        {
-          "name": "Tentazione: Normale",
-          "period": "2026-12-19T14:15:54Z",
-          "instanceId": "17317340226"
-        },
-        {
-          "name": "Trasmigrazione: Normale",
-          "period": "2026-12-19T13:36:10Z",
-          "instanceId": "17317319907"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-19T13:19:09Z",
-          "instanceId": "17317298598"
-        },
-        {
-          "name": "Misure disperate: Leggendaria",
-          "period": "2026-12-19T11:39:36Z",
-          "instanceId": "17317282758"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-19T11:36:49Z",
-          "instanceId": "17317236004"
-        },
-        {
-          "name": "A testa bassa: Leggendaria",
-          "period": "2026-12-19T11:18:11Z",
-          "instanceId": "17317234681"
-        },
-        {
-          "name": "A testa bassa: Leggendaria",
-          "period": "2026-12-19T11:00:47Z",
-          "instanceId": "17317224949"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-19T10:55:21Z",
-          "instanceId": "17317216187"
         }
       ]
     },
