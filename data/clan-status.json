@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-20T19:58:04.904Z",
+  "generatedAt": "2026-12-20T23:21:43.967Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "UplandArtist602#4553",
+      "membershipId": "4611686018500645642",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Titani",
+      "title": "Aruspice",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
+      "powerLevel": 523,
+      "lastPlayedTimestamp": 1797803560000,
+      "lastActivityTimestamp": 1797801947000,
+      "lastActivityText": "Lago di ombre: Personalizzata il 20/12/2026 21:25",
+      "activities": [
+        {
+          "name": "Lago di ombre: Personalizzata",
+          "period": "2026-12-20T21:25:47Z",
+          "instanceId": "17318856532"
+        },
+        {
+          "name": "Sfida degli Anziani: Personalizzata",
+          "period": "2026-12-20T14:40:31Z",
+          "instanceId": "17318490058"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-20T14:16:14Z",
+          "instanceId": "17318445891"
+        },
+        {
+          "name": "Terminale Intuitivo: Personalizzata",
+          "period": "2026-12-20T13:25:44Z",
+          "instanceId": "17318417918"
+        },
+        {
+          "name": "La caduta di un Kell: Personalizzata",
+          "period": "2026-12-20T12:19:41Z",
+          "instanceId": "17318363772"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-20T12:03:06Z",
+          "instanceId": "17318359578"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-19T20:51:25Z",
+          "instanceId": "17317669719"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-16T20:36:57Z",
+          "instanceId": "17314829010"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-14T21:16:22Z",
+          "instanceId": "17313043094"
+        },
+        {
+          "name": "Centro Città: Con matchmaking",
+          "period": "2026-12-12T21:46:06Z",
+          "instanceId": "17310894988"
+        }
+      ]
+    },
     {
       "displayName": "LastElm22938910#5181",
       "membershipId": "4611686018504659403",
@@ -196,71 +261,6 @@
           "name": "Terminale Intuitivo: Con matchmaking",
           "period": "2026-12-08T15:23:13Z",
           "instanceId": "17306636802"
-        }
-      ]
-    },
-    {
-      "displayName": "UplandArtist602#4553",
-      "membershipId": "4611686018500645642",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Titani",
-      "title": "Aruspice",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
-      "powerLevel": 523,
-      "lastPlayedTimestamp": 1797780734000,
-      "lastActivityTimestamp": 1797777631000,
-      "lastActivityText": "Sfida degli Anziani: Personalizzata il 20/12/2026 14:40",
-      "activities": [
-        {
-          "name": "Sfida degli Anziani: Personalizzata",
-          "period": "2026-12-20T14:40:31Z",
-          "instanceId": "17318490058"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-20T14:16:14Z",
-          "instanceId": "17318445891"
-        },
-        {
-          "name": "Terminale Intuitivo: Personalizzata",
-          "period": "2026-12-20T13:25:44Z",
-          "instanceId": "17318417918"
-        },
-        {
-          "name": "La caduta di un Kell: Personalizzata",
-          "period": "2026-12-20T12:19:41Z",
-          "instanceId": "17318363772"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-20T12:03:06Z",
-          "instanceId": "17318359578"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-19T20:51:25Z",
-          "instanceId": "17317669719"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-16T20:36:57Z",
-          "instanceId": "17314829010"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-14T21:16:22Z",
-          "instanceId": "17313043094"
-        },
-        {
-          "name": "Centro Città: Con matchmaking",
-          "period": "2026-12-12T21:46:06Z",
-          "instanceId": "17310894988"
-        },
-        {
-          "name": "Derealizzazione: Personalizzata",
-          "period": "2026-12-07T18:25:51Z",
-          "instanceId": "17305761771"
         }
       ]
     },
