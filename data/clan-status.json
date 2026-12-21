@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-21T02:30:38.560Z",
+  "generatedAt": "2026-12-21T09:34:38.710Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "LastElm22938910#5181",
+      "membershipId": "4611686018504659403",
+      "bungieNetMembershipId": "",
+      "isOnline": true,
+      "className": "Cacciatori",
+      "title": "AUDACE",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1797845534000,
+      "lastActivityTimestamp": 1797841752000,
+      "lastActivityText": "Campi di battaglia: Discesa: Con matchmaking il 21/12/2026 08:29",
+      "activities": [
+        {
+          "name": "Campi di battaglia: Discesa: Con matchmaking",
+          "period": "2026-12-21T08:29:12Z",
+          "instanceId": "17319375059"
+        },
+        {
+          "name": "D.A.G.A. caduta: Con matchmaking",
+          "period": "2026-12-20T19:23:32Z",
+          "instanceId": "17318714637"
+        },
+        {
+          "name": "I sussurri: Personalizzata",
+          "period": "2026-12-19T16:08:27Z",
+          "instanceId": "17317442932"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-19T13:38:41Z",
+          "instanceId": "17317609371"
+        },
+        {
+          "name": "Luna",
+          "period": "2026-12-19T13:31:55Z",
+          "instanceId": "17317303673"
+        },
+        {
+          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
+          "period": "2026-12-19T11:11:39Z",
+          "instanceId": "17317233661"
+        },
+        {
+          "name": "Campo di battaglia Resistenza: Z.M.E.: Con matchmaking",
+          "period": "2026-12-19T10:34:57Z",
+          "instanceId": "17317211752"
+        },
+        {
+          "name": "Corrente dell'iper-rete: Con matchmaking",
+          "period": "2026-12-19T09:55:52Z",
+          "instanceId": "17317195591"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-18T18:44:30Z",
+          "instanceId": "17316520177"
+        },
+        {
+          "name": "Campi di battaglia: Appiglio: Personalizzata",
+          "period": "2026-12-18T18:03:08Z",
+          "instanceId": "17316621979"
+        }
+      ]
+    },
     {
       "displayName": "UplandArtist602#4553",
       "membershipId": "4611686018500645642",
@@ -66,71 +131,6 @@
           "name": "Centro Città: Con matchmaking",
           "period": "2026-12-12T21:46:06Z",
           "instanceId": "17310894988"
-        }
-      ]
-    },
-    {
-      "displayName": "LastElm22938910#5181",
-      "membershipId": "4611686018504659403",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Cacciatori",
-      "title": "AUDACE",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1797794920000,
-      "lastActivityTimestamp": 1797794612000,
-      "lastActivityText": "D.A.G.A. caduta: Con matchmaking il 20/12/2026 19:23",
-      "activities": [
-        {
-          "name": "D.A.G.A. caduta: Con matchmaking",
-          "period": "2026-12-20T19:23:32Z",
-          "instanceId": "17318714637"
-        },
-        {
-          "name": "I sussurri: Personalizzata",
-          "period": "2026-12-19T16:08:27Z",
-          "instanceId": "17317442932"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-19T13:38:41Z",
-          "instanceId": "17317609371"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-12-19T13:31:55Z",
-          "instanceId": "17317303673"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
-          "period": "2026-12-19T11:11:39Z",
-          "instanceId": "17317233661"
-        },
-        {
-          "name": "Campo di battaglia Resistenza: Z.M.E.: Con matchmaking",
-          "period": "2026-12-19T10:34:57Z",
-          "instanceId": "17317211752"
-        },
-        {
-          "name": "Corrente dell'iper-rete: Con matchmaking",
-          "period": "2026-12-19T09:55:52Z",
-          "instanceId": "17317195591"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-18T18:44:30Z",
-          "instanceId": "17316520177"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-12-18T18:35:06Z",
-          "instanceId": "17316490699"
-        },
-        {
-          "name": "Campi di battaglia: Appiglio: Personalizzata",
-          "period": "2026-12-18T18:03:08Z",
-          "instanceId": "17316621979"
         }
       ]
     },
