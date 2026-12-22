@@ -1,22 +1,102 @@
 {
-  "generatedAt": "2026-12-22T17:07:22.823Z",
+  "generatedAt": "2026-12-22T22:20:14.044Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
     {
+      "displayName": "LastElm22938910#5181",
+      "membershipId": "4611686018504659403",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "MMXXIII",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1797967618000,
+      "lastActivityTimestamp": 1797965990000,
+      "lastActivityText": "La Tana dei Diavoli: Personalizzata il 22/12/2026 18:59",
+      "activities": [
+        {
+          "name": "La Tana dei Diavoli: Personalizzata",
+          "period": "2026-12-22T18:59:50Z",
+          "instanceId": "17320736612"
+        },
+        {
+          "name": "Il Ponte di Vetro: Con matchmaking",
+          "period": "2026-12-22T18:43:39Z",
+          "instanceId": "17320712099"
+        },
+        {
+          "name": "La Tana dei Diavoli: Con matchmaking",
+          "period": "2026-12-22T07:54:52Z",
+          "instanceId": "17320358848"
+        },
+        {
+          "name": "La lama di Luce: Con matchmaking",
+          "period": "2026-12-22T07:40:34Z",
+          "instanceId": "17320351155"
+        },
+        {
+          "name": "La Tana dei Diavoli: Con matchmaking",
+          "period": "2026-12-21T18:53:43Z",
+          "instanceId": "17319736615"
+        },
+        {
+          "name": "Ultimo desiderio: Standard",
+          "period": "2026-12-21T18:32:03Z",
+          "instanceId": "17319719084"
+        },
+        {
+          "name": "Ultimo desiderio: Standard",
+          "period": "2026-12-21T18:27:54Z",
+          "instanceId": "17319701761"
+        },
+        {
+          "name": "La Tana dei Diavoli: Con matchmaking",
+          "period": "2026-12-21T18:09:01Z",
+          "instanceId": "17319697398"
+        },
+        {
+          "name": "La lama di Luce: Con matchmaking",
+          "period": "2026-12-21T17:51:21Z",
+          "instanceId": "17319682664"
+        },
+        {
+          "name": "Campi di battaglia: Discesa: Con matchmaking",
+          "period": "2026-12-20T18:37:45Z",
+          "instanceId": "17318676987"
+        }
+      ]
+    },
+    {
       "displayName": "fabfio60#3756",
       "membershipId": "4611686018511254779",
       "bungieNetMembershipId": "",
-      "isOnline": true,
+      "isOnline": false,
       "className": "Stregoni",
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1797958638000,
-      "lastActivityTimestamp": 1797956755000,
-      "lastActivityText": "Terreni di Prova il 22/12/2026 16:25",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1797963735000,
+      "lastActivityTimestamp": 1797961814000,
+      "lastActivityText": "Equilibrio: Standard il 22/12/2026 17:50",
       "activities": [
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-22T17:50:14Z",
+          "instanceId": "17320777266"
+        },
+        {
+          "name": "Trafficante d'armi",
+          "period": "2026-12-22T17:21:22Z",
+          "instanceId": "17320646459"
+        },
+        {
+          "name": "Conquista modalità estrema: La lama di Luce: Personalizzata",
+          "period": "2026-12-22T16:49:14Z",
+          "instanceId": "17320625527"
+        },
         {
           "name": "Terreni di Prova",
           "period": "2026-12-22T16:25:55Z",
@@ -51,86 +131,6 @@
           "name": "La culla del male: Personalizzata",
           "period": "2026-12-21T17:29:50Z",
           "instanceId": "17319666564"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Marte: Personalizzata",
-          "period": "2026-12-21T17:04:29Z",
-          "instanceId": "17319651694"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Marte: Personalizzata",
-          "period": "2026-12-21T16:53:46Z",
-          "instanceId": "17319635365"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Marte: Personalizzata",
-          "period": "2026-12-21T16:46:09Z",
-          "instanceId": "17319628560"
-        }
-      ]
-    },
-    {
-      "displayName": "LastElm22938910#5181",
-      "membershipId": "4611686018504659403",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Cacciatori",
-      "title": "AUDACE",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/28897ceb9bc382ebd54324473dbe33a5.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1797956540000,
-      "lastActivityTimestamp": 1797955911000,
-      "lastActivityText": "Campi di battaglia: Discesa: Personalizzata il 22/12/2026 16:11",
-      "activities": [
-        {
-          "name": "Campi di battaglia: Discesa: Personalizzata",
-          "period": "2026-12-22T16:11:51Z",
-          "instanceId": "17320590266"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-22T16:02:49Z",
-          "instanceId": "17320581425"
-        },
-        {
-          "name": "Campi di battaglia: Oracolo: Con matchmaking",
-          "period": "2026-12-22T08:50:48Z",
-          "instanceId": "17320386256"
-        },
-        {
-          "name": "Campi di battaglia: Discesa: Con matchmaking",
-          "period": "2026-12-21T15:37:11Z",
-          "instanceId": "17319592115"
-        },
-        {
-          "name": "D.A.G.A. caduta: Con matchmaking",
-          "period": "2026-12-21T15:17:24Z",
-          "instanceId": "17319572954"
-        },
-        {
-          "name": "Cella Senza Sole: Personalizzata",
-          "period": "2026-12-21T09:02:36Z",
-          "instanceId": "17319397188"
-        },
-        {
-          "name": "Campi di battaglia: Discesa: Con matchmaking",
-          "period": "2026-12-21T08:29:12Z",
-          "instanceId": "17319375059"
-        },
-        {
-          "name": "D.A.G.A. caduta: Con matchmaking",
-          "period": "2026-12-20T19:23:32Z",
-          "instanceId": "17318714637"
-        },
-        {
-          "name": "I sussurri: Personalizzata",
-          "period": "2026-12-19T16:08:27Z",
-          "instanceId": "17317442932"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-19T13:38:41Z",
-          "instanceId": "17317609371"
         }
       ]
     },
@@ -284,6 +284,11 @@
         },
         {
           "name": "Conservazione",
+          "period": "2026-12-22T13:17:23Z",
+          "instanceId": "17320653037"
+        },
+        {
+          "name": "Conservazione",
           "period": "2026-12-15T16:48:11Z",
           "instanceId": "17313797348"
         },
@@ -321,11 +326,6 @@
           "name": "Conservazione",
           "period": "2026-11-03T17:24:46Z",
           "instanceId": "17263488286"
-        },
-        {
-          "name": "Conservazione",
-          "period": "2026-11-03T16:48:09Z",
-          "instanceId": "17263477679"
         }
       ]
     },
@@ -338,7 +338,7 @@
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797873474000,
+      "lastPlayedTimestamp": 1797961153000,
       "lastActivityTimestamp": 1797871642000,
       "lastActivityText": "Neomuna il 21/12/2026 16:47",
       "activities": [
@@ -663,7 +663,7 @@
       "title": "Pasticcera stellare",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a89be02f9d262cfb0bb70ea71febf509.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797707944000,
+      "lastPlayedTimestamp": 1797969081000,
       "lastActivityTimestamp": 1797159261000,
       "lastActivityText": "Partita veloce: maestro: Maestro il 13/12/2026 10:54",
       "activities": [
