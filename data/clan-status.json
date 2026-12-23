@@ -1,9 +1,204 @@
 {
-  "generatedAt": "2026-12-23T17:08:32.018Z",
+  "generatedAt": "2026-12-23T22:05:12.958Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "UplandArtist602#4553",
+      "membershipId": "4611686018500645642",
+      "bungieNetMembershipId": "",
+      "isOnline": true,
+      "className": "Titani",
+      "title": "Aruspice",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
+      "powerLevel": 520,
+      "lastPlayedTimestamp": 1798063472000,
+      "lastActivityTimestamp": 1798061852000,
+      "lastActivityText": "Sfide dell'Eternità: Standard il 23/12/2026 21:37",
+      "activities": [
+        {
+          "name": "Sfide dell'Eternità: Standard",
+          "period": "2026-12-23T21:37:32Z",
+          "instanceId": "17321935563"
+        },
+        {
+          "name": "Sfide dell'Eternità: Esperto",
+          "period": "2026-12-23T21:34:02Z",
+          "instanceId": "17321918459"
+        },
+        {
+          "name": "Lago di ombre: Personalizzata",
+          "period": "2026-12-20T21:25:47Z",
+          "instanceId": "17318856532"
+        },
+        {
+          "name": "Sfida degli Anziani: Personalizzata",
+          "period": "2026-12-20T14:40:31Z",
+          "instanceId": "17318490058"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-20T14:16:14Z",
+          "instanceId": "17318445891"
+        },
+        {
+          "name": "Terminale Intuitivo: Personalizzata",
+          "period": "2026-12-20T13:25:44Z",
+          "instanceId": "17318417918"
+        },
+        {
+          "name": "La caduta di un Kell: Personalizzata",
+          "period": "2026-12-20T12:19:41Z",
+          "instanceId": "17318363772"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-20T12:03:06Z",
+          "instanceId": "17318359578"
+        },
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-19T20:51:25Z",
+          "instanceId": "17317669719"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-16T20:36:57Z",
+          "instanceId": "17314829010"
+        }
+      ]
+    },
+    {
+      "displayName": "Chimeras6w6#8598",
+      "membershipId": "4611686018450626006",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Signore del Ferro",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a4437899b5ee912806968c88d8274fbc.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1798050842000,
+      "lastActivityTimestamp": 1798050579000,
+      "lastActivityText": "Schianto dell'Esodo: Personalizzata il 23/12/2026 18:29",
+      "activities": [
+        {
+          "name": "Schianto dell'Esodo: Personalizzata",
+          "period": "2026-12-23T18:29:39Z",
+          "instanceId": "17321754900"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-22T16:07:29Z",
+          "instanceId": "17320586858"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-22T15:28:38Z",
+          "instanceId": "17320567429"
+        },
+        {
+          "name": "Nessus, Centauro Instabile",
+          "period": "2026-12-22T15:08:09Z",
+          "instanceId": "17320552294"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-22T14:52:09Z",
+          "instanceId": "17320545335"
+        },
+        {
+          "name": "Deserto perpetuo: Standard",
+          "period": "2026-12-22T14:47:08Z",
+          "instanceId": "17320536100"
+        },
+        {
+          "name": "Soglia dell'Oscurità",
+          "period": "2026-12-22T14:41:50Z",
+          "instanceId": "17320532509"
+        },
+        {
+          "name": "Europa",
+          "period": "2026-12-22T14:34:10Z",
+          "instanceId": "17320531619"
+        },
+        {
+          "name": "La fine di Crota: Standard",
+          "period": "2026-12-19T12:28:34Z",
+          "instanceId": "17317269199"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-19T12:13:00Z",
+          "instanceId": "17317262117"
+        }
+      ]
+    },
+    {
+      "displayName": "fabfio60#3756",
+      "membershipId": "4611686018511254779",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1798046227000,
+      "lastActivityTimestamp": 1798044760000,
+      "lastActivityText": "Campo di battaglia Colpo: Marte: Personalizzata il 23/12/2026 16:52",
+      "activities": [
+        {
+          "name": "Campo di battaglia Colpo: Marte: Personalizzata",
+          "period": "2026-12-23T16:52:40Z",
+          "instanceId": "17321693064"
+        },
+        {
+          "name": "Morsa della cupidigia: Standard",
+          "period": "2026-12-23T13:57:35Z",
+          "instanceId": "17321613179"
+        },
+        {
+          "name": "Equilibrio: Standard",
+          "period": "2026-12-22T17:50:14Z",
+          "instanceId": "17320777266"
+        },
+        {
+          "name": "Trafficante d'armi",
+          "period": "2026-12-22T17:21:22Z",
+          "instanceId": "17320646459"
+        },
+        {
+          "name": "Conquista modalità estrema: La lama di Luce: Personalizzata",
+          "period": "2026-12-22T16:49:14Z",
+          "instanceId": "17320625527"
+        },
+        {
+          "name": "Terreni di Prova",
+          "period": "2026-12-22T16:25:55Z",
+          "instanceId": "17320605298"
+        },
+        {
+          "name": "Campi di battaglia: Discesa: Personalizzata",
+          "period": "2026-12-22T16:11:51Z",
+          "instanceId": "17320590266"
+        },
+        {
+          "name": "Oblazione",
+          "period": "2026-12-22T16:02:49Z",
+          "instanceId": "17320581425"
+        },
+        {
+          "name": "La Tana dei Diavoli: Con matchmaking",
+          "period": "2026-12-21T18:53:43Z",
+          "instanceId": "17319736615"
+        },
+        {
+          "name": "Ultimo desiderio: Standard",
+          "period": "2026-12-21T18:32:03Z",
+          "instanceId": "17319719084"
+        }
+      ]
+    },
     {
       "displayName": "LastElm22938910#5181",
       "membershipId": "4611686018504659403",
@@ -66,136 +261,6 @@
           "name": "La Tana dei Diavoli: Con matchmaking",
           "period": "2026-12-21T18:09:01Z",
           "instanceId": "17319697398"
-        }
-      ]
-    },
-    {
-      "displayName": "fabfio60#3756",
-      "membershipId": "4611686018511254779",
-      "bungieNetMembershipId": "",
-      "isOnline": true,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1798045683000,
-      "lastActivityTimestamp": 1798034255000,
-      "lastActivityText": "Morsa della cupidigia: Standard il 23/12/2026 13:57",
-      "activities": [
-        {
-          "name": "Morsa della cupidigia: Standard",
-          "period": "2026-12-23T13:57:35Z",
-          "instanceId": "17321613179"
-        },
-        {
-          "name": "Equilibrio: Standard",
-          "period": "2026-12-22T17:50:14Z",
-          "instanceId": "17320777266"
-        },
-        {
-          "name": "Trafficante d'armi",
-          "period": "2026-12-22T17:21:22Z",
-          "instanceId": "17320646459"
-        },
-        {
-          "name": "Conquista modalità estrema: La lama di Luce: Personalizzata",
-          "period": "2026-12-22T16:49:14Z",
-          "instanceId": "17320625527"
-        },
-        {
-          "name": "Terreni di Prova",
-          "period": "2026-12-22T16:25:55Z",
-          "instanceId": "17320605298"
-        },
-        {
-          "name": "Campi di battaglia: Discesa: Personalizzata",
-          "period": "2026-12-22T16:11:51Z",
-          "instanceId": "17320590266"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-22T16:02:49Z",
-          "instanceId": "17320581425"
-        },
-        {
-          "name": "La Tana dei Diavoli: Con matchmaking",
-          "period": "2026-12-21T18:53:43Z",
-          "instanceId": "17319736615"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-12-21T18:32:03Z",
-          "instanceId": "17319719084"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-12-21T18:27:54Z",
-          "instanceId": "17319701761"
-        }
-      ]
-    },
-    {
-      "displayName": "Chimeras6w6#8598",
-      "membershipId": "4611686018450626006",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Signore del Ferro",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a4437899b5ee912806968c88d8274fbc.jpg",
-      "powerLevel": 533,
-      "lastPlayedTimestamp": 1797956348000,
-      "lastActivityTimestamp": 1797955649000,
-      "lastActivityText": "Controllo: Con matchmaking il 22/12/2026 16:07",
-      "activities": [
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-22T16:07:29Z",
-          "instanceId": "17320586858"
-        },
-        {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-22T15:28:38Z",
-          "instanceId": "17320567429"
-        },
-        {
-          "name": "Nessus, Centauro Instabile",
-          "period": "2026-12-22T15:08:09Z",
-          "instanceId": "17320552294"
-        },
-        {
-          "name": "Europa",
-          "period": "2026-12-22T14:52:09Z",
-          "instanceId": "17320545335"
-        },
-        {
-          "name": "Deserto perpetuo: Standard",
-          "period": "2026-12-22T14:47:08Z",
-          "instanceId": "17320536100"
-        },
-        {
-          "name": "Soglia dell'Oscurità",
-          "period": "2026-12-22T14:41:50Z",
-          "instanceId": "17320532509"
-        },
-        {
-          "name": "Europa",
-          "period": "2026-12-22T14:34:10Z",
-          "instanceId": "17320531619"
-        },
-        {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-19T12:28:34Z",
-          "instanceId": "17317269199"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-19T12:13:00Z",
-          "instanceId": "17317262117"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-19T11:26:30Z",
-          "instanceId": "17317238937"
         }
       ]
     },
@@ -338,7 +403,7 @@
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797961153000,
+      "lastPlayedTimestamp": 1798047282000,
       "lastActivityTimestamp": 1797871642000,
       "lastActivityText": "Neomuna il 21/12/2026 16:47",
       "activities": [
@@ -391,71 +456,6 @@
           "name": "Luna",
           "period": "2026-12-21T14:35:28Z",
           "instanceId": "17319538775"
-        }
-      ]
-    },
-    {
-      "displayName": "UplandArtist602#4553",
-      "membershipId": "4611686018500645642",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Titani",
-      "title": "Aruspice",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/b5acad0407969f5d42dcfe0fa28778d9.jpg",
-      "powerLevel": 523,
-      "lastPlayedTimestamp": 1797803560000,
-      "lastActivityTimestamp": 1797801947000,
-      "lastActivityText": "Lago di ombre: Personalizzata il 20/12/2026 21:25",
-      "activities": [
-        {
-          "name": "Lago di ombre: Personalizzata",
-          "period": "2026-12-20T21:25:47Z",
-          "instanceId": "17318856532"
-        },
-        {
-          "name": "Sfida degli Anziani: Personalizzata",
-          "period": "2026-12-20T14:40:31Z",
-          "instanceId": "17318490058"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-20T14:16:14Z",
-          "instanceId": "17318445891"
-        },
-        {
-          "name": "Terminale Intuitivo: Personalizzata",
-          "period": "2026-12-20T13:25:44Z",
-          "instanceId": "17318417918"
-        },
-        {
-          "name": "La caduta di un Kell: Personalizzata",
-          "period": "2026-12-20T12:19:41Z",
-          "instanceId": "17318363772"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-20T12:03:06Z",
-          "instanceId": "17318359578"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-19T20:51:25Z",
-          "instanceId": "17317669719"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-16T20:36:57Z",
-          "instanceId": "17314829010"
-        },
-        {
-          "name": "Partita veloce: Normale",
-          "period": "2026-12-14T21:16:22Z",
-          "instanceId": "17313043094"
-        },
-        {
-          "name": "Centro Città: Con matchmaking",
-          "period": "2026-12-12T21:46:06Z",
-          "instanceId": "17310894988"
         }
       ]
     },
