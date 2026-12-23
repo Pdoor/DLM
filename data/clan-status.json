@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:43:49.259Z",
+  "generatedAt": "2026-12-23T17:08:32.018Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -9,63 +9,63 @@
       "membershipId": "4611686018504659403",
       "bungieNetMembershipId": "",
       "isOnline": false,
-      "className": "Titani",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a89be02f9d262cfb0bb70ea71febf509.jpg",
+      "className": "Stregoni",
+      "title": "MMXXIII",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1798012394000,
-      "lastActivityTimestamp": 1798011341000,
-      "lastActivityText": "Campi di battaglia: Discesa: Con matchmaking il 23/12/2026 07:35",
+      "lastPlayedTimestamp": 1798042482000,
+      "lastActivityTimestamp": 1798040193000,
+      "lastActivityText": "Profezia il 23/12/2026 15:36",
       "activities": [
         {
-          "name": "Campi di battaglia: Discesa: Con matchmaking",
-          "period": "2026-12-23T07:35:41Z",
-          "instanceId": "17321376085"
+          "name": "Profezia",
+          "period": "2026-12-23T15:36:33Z",
+          "instanceId": "17321650117"
+        },
+        {
+          "name": "Morsa della cupidigia: Standard",
+          "period": "2026-12-23T13:57:35Z",
+          "instanceId": "17321613179"
+        },
+        {
+          "name": "La Tana dei Diavoli: Personalizzata",
+          "period": "2026-12-22T18:59:50Z",
+          "instanceId": "17320736612"
         },
         {
           "name": "Il Ponte di Vetro: Con matchmaking",
-          "period": "2026-12-23T07:21:59Z",
-          "instanceId": "17321367483"
+          "period": "2026-12-22T18:43:39Z",
+          "instanceId": "17320712099"
         },
         {
-          "name": "Promessa del Discepolo: Standard",
-          "period": "2026-12-20T09:23:27Z",
-          "instanceId": "17318277754"
+          "name": "La Tana dei Diavoli: Con matchmaking",
+          "period": "2026-12-22T07:54:52Z",
+          "instanceId": "17320358848"
         },
         {
-          "name": "La fine di Crota: Standard",
-          "period": "2026-12-20T09:02:03Z",
-          "instanceId": "17318269053"
+          "name": "La lama di Luce: Con matchmaking",
+          "period": "2026-12-22T07:40:34Z",
+          "instanceId": "17320351155"
         },
         {
-          "name": "Cripta di Pietrafonda",
-          "period": "2026-12-20T08:42:00Z",
-          "instanceId": "17318257636"
+          "name": "La Tana dei Diavoli: Con matchmaking",
+          "period": "2026-12-21T18:53:43Z",
+          "instanceId": "17319736615"
         },
         {
-          "name": "Europa",
-          "period": "2026-12-20T08:41:05Z",
-          "instanceId": "17318246899"
+          "name": "Ultimo desiderio: Standard",
+          "period": "2026-12-21T18:32:03Z",
+          "instanceId": "17319719084"
         },
         {
-          "name": "Vuoto Nascosto: Maestro",
-          "period": "2026-12-20T08:32:00Z",
-          "instanceId": "17318246531"
+          "name": "Ultimo desiderio: Standard",
+          "period": "2026-12-21T18:27:54Z",
+          "instanceId": "17319701761"
         },
         {
-          "name": "Europa",
-          "period": "2026-12-20T08:29:33Z",
-          "instanceId": "17318241574"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-20T08:14:08Z",
-          "instanceId": "17318240110"
-        },
-        {
-          "name": "Terminale Intuitivo: Con matchmaking",
-          "period": "2026-12-20T06:48:57Z",
-          "instanceId": "17318319868"
+          "name": "La Tana dei Diavoli: Con matchmaking",
+          "period": "2026-12-21T18:09:01Z",
+          "instanceId": "17319697398"
         }
       ]
     },
@@ -73,15 +73,20 @@
       "displayName": "fabfio60#3756",
       "membershipId": "4611686018511254779",
       "bungieNetMembershipId": "",
-      "isOnline": false,
+      "isOnline": true,
       "className": "Stregoni",
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1797963735000,
-      "lastActivityTimestamp": 1797961814000,
-      "lastActivityText": "Equilibrio: Standard il 22/12/2026 17:50",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1798045683000,
+      "lastActivityTimestamp": 1798034255000,
+      "lastActivityText": "Morsa della cupidigia: Standard il 23/12/2026 13:57",
       "activities": [
+        {
+          "name": "Morsa della cupidigia: Standard",
+          "period": "2026-12-23T13:57:35Z",
+          "instanceId": "17321613179"
+        },
         {
           "name": "Equilibrio: Standard",
           "period": "2026-12-22T17:50:14Z",
@@ -126,11 +131,6 @@
           "name": "Ultimo desiderio: Standard",
           "period": "2026-12-21T18:27:54Z",
           "instanceId": "17319701761"
-        },
-        {
-          "name": "La culla del male: Personalizzata",
-          "period": "2026-12-21T17:29:50Z",
-          "instanceId": "17319666564"
         }
       ]
     },
