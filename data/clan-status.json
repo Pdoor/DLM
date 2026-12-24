@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-24T02:53:28.321Z",
+  "generatedAt": "2026-12-24T09:59:26.640Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "Ghost of Warlock#5159",
+      "membershipId": "4611686018513286564",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1798104449000,
+      "lastActivityTimestamp": 1798103512000,
+      "lastActivityText": "Pinnacolo di Savathûn: Con matchmaking il 24/12/2026 09:11",
+      "activities": [
+        {
+          "name": "Pinnacolo di Savathûn: Con matchmaking",
+          "period": "2026-12-24T09:11:52Z",
+          "instanceId": "17322488582"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-21T16:47:22Z",
+          "instanceId": "17319625973"
+        },
+        {
+          "name": "Idroponica Delta: Maestro",
+          "period": "2026-12-21T16:38:19Z",
+          "instanceId": "17319623832"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-21T16:36:18Z",
+          "instanceId": "17319617797"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-21T16:31:10Z",
+          "instanceId": "17319613304"
+        },
+        {
+          "name": "Caverna: Maestro",
+          "period": "2026-12-21T16:24:10Z",
+          "instanceId": "17319612779"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-21T16:22:24Z",
+          "instanceId": "17319607674"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-21T16:20:49Z",
+          "instanceId": "17319606521"
+        },
+        {
+          "name": "Giardini Exodus 2A: Maestro",
+          "period": "2026-12-21T16:14:51Z",
+          "instanceId": "17319605336"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-21T16:11:16Z",
+          "instanceId": "17319601503"
+        }
+      ]
+    },
     {
       "displayName": "UplandArtist602#4553",
       "membershipId": "4611686018500645642",
@@ -391,71 +456,6 @@
           "name": "Conservazione",
           "period": "2026-11-03T17:24:46Z",
           "instanceId": "17263488286"
-        }
-      ]
-    },
-    {
-      "displayName": "Ghost of Warlock#5159",
-      "membershipId": "4611686018513286564",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1798047282000,
-      "lastActivityTimestamp": 1797871642000,
-      "lastActivityText": "Neomuna il 21/12/2026 16:47",
-      "activities": [
-        {
-          "name": "Neomuna",
-          "period": "2026-12-21T16:47:22Z",
-          "instanceId": "17319625973"
-        },
-        {
-          "name": "Idroponica Delta: Maestro",
-          "period": "2026-12-21T16:38:19Z",
-          "instanceId": "17319623832"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-21T16:36:18Z",
-          "instanceId": "17319617797"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-21T16:31:10Z",
-          "instanceId": "17319613304"
-        },
-        {
-          "name": "Caverna: Maestro",
-          "period": "2026-12-21T16:24:10Z",
-          "instanceId": "17319612779"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-21T16:22:24Z",
-          "instanceId": "17319607674"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-21T16:20:49Z",
-          "instanceId": "17319606521"
-        },
-        {
-          "name": "Giardini Exodus 2A: Maestro",
-          "period": "2026-12-21T16:14:51Z",
-          "instanceId": "17319605336"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-21T16:11:16Z",
-          "instanceId": "17319601503"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-12-21T14:35:28Z",
-          "instanceId": "17319538775"
         }
       ]
     },
