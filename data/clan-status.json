@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-24T17:11:26.391Z",
+  "generatedAt": "2026-12-24T22:08:50.012Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "Jhonny#3878",
+      "membershipId": "4611686018489632599",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/415756ba775da748e7045deb076ebc6b.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1798135487000,
+      "lastActivityTimestamp": 1798134447000,
+      "lastActivityText": "Schianto dell'Esodo: Personalizzata il 24/12/2026 17:47",
+      "activities": [
+        {
+          "name": "Schianto dell'Esodo: Personalizzata",
+          "period": "2026-12-24T17:47:27Z",
+          "instanceId": "17322813964"
+        },
+        {
+          "name": "Schianto dell'Esodo: Personalizzata",
+          "period": "2026-12-24T17:42:35Z",
+          "instanceId": "17322799448"
+        },
+        {
+          "name": "Campi di battaglia: Condotto: Con matchmaking",
+          "period": "2026-12-20T10:18:19Z",
+          "instanceId": "17318303998"
+        },
+        {
+          "name": "Cella Senza Sole: Personalizzata",
+          "period": "2026-12-20T09:28:42Z",
+          "instanceId": "17318280732"
+        },
+        {
+          "name": "Poligono di Tiro",
+          "period": "2026-12-20T09:18:08Z",
+          "instanceId": "17318271844"
+        },
+        {
+          "name": "Cella Senza Sole: Personalizzata",
+          "period": "2026-12-20T09:15:32Z",
+          "instanceId": "17318270059"
+        },
+        {
+          "name": "Ultimo desiderio: Standard",
+          "period": "2026-11-29T16:43:22Z",
+          "instanceId": "17296719142"
+        },
+        {
+          "name": "Pandemonio: Con matchmaking",
+          "period": "2026-11-29T16:41:03Z",
+          "instanceId": "17296606020"
+        },
+        {
+          "name": "Pandemonio: Con matchmaking",
+          "period": "2026-11-29T16:27:14Z",
+          "instanceId": "17296591717"
+        },
+        {
+          "name": "Pandemonio: Con matchmaking",
+          "period": "2026-11-29T16:13:25Z",
+          "instanceId": "17296578647"
+        }
+      ]
+    },
     {
       "displayName": "fabfio60#3756",
       "membershipId": "4611686018511254779",
@@ -203,7 +268,7 @@
       "displayName": "Chimeras6w6#8598",
       "membershipId": "4611686018450626006",
       "bungieNetMembershipId": "",
-      "isOnline": true,
+      "isOnline": false,
       "className": "Stregoni",
       "title": "Signore del Ferro",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a4437899b5ee912806968c88d8274fbc.jpg",
@@ -521,71 +586,6 @@
           "name": "Trasmigrazione: Normale",
           "period": "2026-12-19T13:36:10Z",
           "instanceId": "17317319907"
-        }
-      ]
-    },
-    {
-      "displayName": "Jhonny#3878",
-      "membershipId": "4611686018489632599",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/415756ba775da748e7045deb076ebc6b.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1797762690000,
-      "lastActivityTimestamp": 1797761899000,
-      "lastActivityText": "Campi di battaglia: Condotto: Con matchmaking il 20/12/2026 10:18",
-      "activities": [
-        {
-          "name": "Campi di battaglia: Condotto: Con matchmaking",
-          "period": "2026-12-20T10:18:19Z",
-          "instanceId": "17318303998"
-        },
-        {
-          "name": "Cella Senza Sole: Personalizzata",
-          "period": "2026-12-20T09:28:42Z",
-          "instanceId": "17318280732"
-        },
-        {
-          "name": "Poligono di Tiro",
-          "period": "2026-12-20T09:18:08Z",
-          "instanceId": "17318271844"
-        },
-        {
-          "name": "Cella Senza Sole: Personalizzata",
-          "period": "2026-12-20T09:15:32Z",
-          "instanceId": "17318270059"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-29T16:43:22Z",
-          "instanceId": "17296719142"
-        },
-        {
-          "name": "Pandemonio: Con matchmaking",
-          "period": "2026-11-29T16:41:03Z",
-          "instanceId": "17296606020"
-        },
-        {
-          "name": "Pandemonio: Con matchmaking",
-          "period": "2026-11-29T16:27:14Z",
-          "instanceId": "17296591717"
-        },
-        {
-          "name": "Pandemonio: Con matchmaking",
-          "period": "2026-11-29T16:13:25Z",
-          "instanceId": "17296578647"
-        },
-        {
-          "name": "Vegliante del niente: Personalizzata",
-          "period": "2026-11-26T17:29:47Z",
-          "instanceId": "17292857552"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-08T16:05:52Z",
-          "instanceId": "17270659426"
         }
       ]
     },
