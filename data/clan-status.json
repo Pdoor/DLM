@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-24T09:59:26.640Z",
+  "generatedAt": "2026-12-24T17:11:26.391Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "fabfio60#3756",
+      "membershipId": "4611686018511254779",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1798128148000,
+      "lastActivityTimestamp": 1798127291000,
+      "lastActivityText": "Trafficante d'armi il 24/12/2026 15:48",
+      "activities": [
+        {
+          "name": "Trafficante d'armi",
+          "period": "2026-12-24T15:48:11Z",
+          "instanceId": "17322718222"
+        },
+        {
+          "name": "Terminale Intuitivo",
+          "period": "2026-12-24T15:23:53Z",
+          "instanceId": "17322696876"
+        },
+        {
+          "name": "Schianto dell'Esodo: Personalizzata",
+          "period": "2026-12-24T15:21:07Z",
+          "instanceId": "17322687810"
+        },
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-24T15:03:10Z",
+          "instanceId": "17322685160"
+        },
+        {
+          "name": "Centro Città: Con matchmaking",
+          "period": "2026-12-24T14:47:44Z",
+          "instanceId": "17322668657"
+        },
+        {
+          "name": "Trasmigrazione: Leggendaria",
+          "period": "2026-12-24T14:24:38Z",
+          "instanceId": "17322661882"
+        },
+        {
+          "name": "Primo contatto: Leggendaria",
+          "period": "2026-12-24T14:17:17Z",
+          "instanceId": "17322646899"
+        },
+        {
+          "name": "Primo contatto: Leggendaria",
+          "period": "2026-12-24T13:52:31Z",
+          "instanceId": "17322642434"
+        },
+        {
+          "name": "Campo di battaglia Colpo: Marte: Personalizzata",
+          "period": "2026-12-23T16:52:40Z",
+          "instanceId": "17321693064"
+        },
+        {
+          "name": "Morsa della cupidigia: Standard",
+          "period": "2026-12-23T13:57:35Z",
+          "instanceId": "17321613179"
+        }
+      ]
+    },
     {
       "displayName": "Ghost of Warlock#5159",
       "membershipId": "4611686018513286564",
@@ -13,10 +78,20 @@
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1798104449000,
-      "lastActivityTimestamp": 1798103512000,
-      "lastActivityText": "Pinnacolo di Savathûn: Con matchmaking il 24/12/2026 09:11",
+      "lastPlayedTimestamp": 1798127165000,
+      "lastActivityTimestamp": 1798125727000,
+      "lastActivityText": "Campo di battaglia Colpo: Marte: Con matchmaking il 24/12/2026 15:22",
       "activities": [
+        {
+          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
+          "period": "2026-12-24T15:22:07Z",
+          "instanceId": "17322701442"
+        },
+        {
+          "name": "La lama di Luce: Con matchmaking",
+          "period": "2026-12-24T11:46:07Z",
+          "instanceId": "17322562967"
+        },
         {
           "name": "Pinnacolo di Savathûn: Con matchmaking",
           "period": "2026-12-24T09:11:52Z",
@@ -56,16 +131,6 @@
           "name": "Cosmodromo",
           "period": "2026-12-21T16:20:49Z",
           "instanceId": "17319606521"
-        },
-        {
-          "name": "Giardini Exodus 2A: Maestro",
-          "period": "2026-12-21T16:14:51Z",
-          "instanceId": "17319605336"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-21T16:11:16Z",
-          "instanceId": "17319601503"
         }
       ]
     },
@@ -138,12 +203,12 @@
       "displayName": "Chimeras6w6#8598",
       "membershipId": "4611686018450626006",
       "bungieNetMembershipId": "",
-      "isOnline": false,
+      "isOnline": true,
       "className": "Stregoni",
       "title": "Signore del Ferro",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a4437899b5ee912806968c88d8274fbc.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1798050842000,
+      "lastPlayedTimestamp": 1798132190000,
       "lastActivityTimestamp": 1798050579000,
       "lastActivityText": "Schianto dell'Esodo: Personalizzata il 23/12/2026 18:29",
       "activities": [
@@ -196,71 +261,6 @@
           "name": "Zona Morta Europea",
           "period": "2026-12-19T12:13:00Z",
           "instanceId": "17317262117"
-        }
-      ]
-    },
-    {
-      "displayName": "fabfio60#3756",
-      "membershipId": "4611686018511254779",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
-      "powerLevel": 548,
-      "lastPlayedTimestamp": 1798046227000,
-      "lastActivityTimestamp": 1798044760000,
-      "lastActivityText": "Campo di battaglia Colpo: Marte: Personalizzata il 23/12/2026 16:52",
-      "activities": [
-        {
-          "name": "Campo di battaglia Colpo: Marte: Personalizzata",
-          "period": "2026-12-23T16:52:40Z",
-          "instanceId": "17321693064"
-        },
-        {
-          "name": "Morsa della cupidigia: Standard",
-          "period": "2026-12-23T13:57:35Z",
-          "instanceId": "17321613179"
-        },
-        {
-          "name": "Equilibrio: Standard",
-          "period": "2026-12-22T17:50:14Z",
-          "instanceId": "17320777266"
-        },
-        {
-          "name": "Trafficante d'armi",
-          "period": "2026-12-22T17:21:22Z",
-          "instanceId": "17320646459"
-        },
-        {
-          "name": "Conquista modalità estrema: La lama di Luce: Personalizzata",
-          "period": "2026-12-22T16:49:14Z",
-          "instanceId": "17320625527"
-        },
-        {
-          "name": "Terreni di Prova",
-          "period": "2026-12-22T16:25:55Z",
-          "instanceId": "17320605298"
-        },
-        {
-          "name": "Campi di battaglia: Discesa: Personalizzata",
-          "period": "2026-12-22T16:11:51Z",
-          "instanceId": "17320590266"
-        },
-        {
-          "name": "Oblazione",
-          "period": "2026-12-22T16:02:49Z",
-          "instanceId": "17320581425"
-        },
-        {
-          "name": "La Tana dei Diavoli: Con matchmaking",
-          "period": "2026-12-21T18:53:43Z",
-          "instanceId": "17319736615"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-12-21T18:32:03Z",
-          "instanceId": "17319719084"
         }
       ]
     },
@@ -663,7 +663,7 @@
       "title": "Pasticcera stellare",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/a89be02f9d262cfb0bb70ea71febf509.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1797969081000,
+      "lastPlayedTimestamp": 1798111890000,
       "lastActivityTimestamp": 1797159261000,
       "lastActivityText": "Partita veloce: maestro: Maestro il 13/12/2026 10:54",
       "activities": [
