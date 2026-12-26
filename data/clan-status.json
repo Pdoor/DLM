@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2026-12-26T02:32:39.259Z",
+  "generatedAt": "2026-12-26T09:37:17.268Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "Ghost of Warlock#5159",
+      "membershipId": "4611686018513286564",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1798269850000,
+      "lastActivityTimestamp": 1798269158000,
+      "lastActivityText": "La disonorata: Con matchmaking il 26/12/2026 07:12",
+      "activities": [
+        {
+          "name": "La disonorata: Con matchmaking",
+          "period": "2026-12-26T07:12:38Z",
+          "instanceId": "17324512337"
+        },
+        {
+          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
+          "period": "2026-12-24T15:22:07Z",
+          "instanceId": "17322701442"
+        },
+        {
+          "name": "La lama di Luce: Con matchmaking",
+          "period": "2026-12-24T11:46:07Z",
+          "instanceId": "17322562967"
+        },
+        {
+          "name": "Pinnacolo di Savathûn: Con matchmaking",
+          "period": "2026-12-24T09:11:52Z",
+          "instanceId": "17322488582"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-21T16:47:22Z",
+          "instanceId": "17319625973"
+        },
+        {
+          "name": "Idroponica Delta: Maestro",
+          "period": "2026-12-21T16:38:19Z",
+          "instanceId": "17319623832"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-21T16:36:18Z",
+          "instanceId": "17319617797"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-21T16:31:10Z",
+          "instanceId": "17319613304"
+        },
+        {
+          "name": "Caverna: Maestro",
+          "period": "2026-12-21T16:24:10Z",
+          "instanceId": "17319612779"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-12-21T16:22:24Z",
+          "instanceId": "17319607674"
+        }
+      ]
+    },
     {
       "displayName": "Jhonny#3878",
       "membershipId": "4611686018489632599",
@@ -131,71 +196,6 @@
           "name": "Morsa della cupidigia: Standard",
           "period": "2026-12-23T13:57:35Z",
           "instanceId": "17321613179"
-        }
-      ]
-    },
-    {
-      "displayName": "Ghost of Warlock#5159",
-      "membershipId": "4611686018513286564",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1798220177000,
-      "lastActivityTimestamp": 1798125727000,
-      "lastActivityText": "Campo di battaglia Colpo: Marte: Con matchmaking il 24/12/2026 15:22",
-      "activities": [
-        {
-          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
-          "period": "2026-12-24T15:22:07Z",
-          "instanceId": "17322701442"
-        },
-        {
-          "name": "La lama di Luce: Con matchmaking",
-          "period": "2026-12-24T11:46:07Z",
-          "instanceId": "17322562967"
-        },
-        {
-          "name": "Pinnacolo di Savathûn: Con matchmaking",
-          "period": "2026-12-24T09:11:52Z",
-          "instanceId": "17322488582"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-21T16:47:22Z",
-          "instanceId": "17319625973"
-        },
-        {
-          "name": "Idroponica Delta: Maestro",
-          "period": "2026-12-21T16:38:19Z",
-          "instanceId": "17319623832"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-21T16:36:18Z",
-          "instanceId": "17319617797"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-21T16:31:10Z",
-          "instanceId": "17319613304"
-        },
-        {
-          "name": "Caverna: Maestro",
-          "period": "2026-12-21T16:24:10Z",
-          "instanceId": "17319612779"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-21T16:22:24Z",
-          "instanceId": "17319607674"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-21T16:20:49Z",
-          "instanceId": "17319606521"
         }
       ]
     },
