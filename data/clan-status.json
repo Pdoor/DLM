@@ -1,22 +1,97 @@
 {
-  "generatedAt": "2026-12-27T17:58:51.649Z",
+  "generatedAt": "2026-12-27T22:05:03.304Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
     {
+      "displayName": "Jhonny#3878",
+      "membershipId": "4611686018489632599",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Cacciatori",
+      "title": "Signora del Ferro",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7005a7ab5f9a038c8de4da69187bb16f.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1798398413000,
+      "lastActivityTimestamp": 1798397737000,
+      "lastActivityText": "Partita veloce: Normale il 27/12/2026 18:55",
+      "activities": [
+        {
+          "name": "Partita veloce: Normale",
+          "period": "2026-12-27T18:55:37Z",
+          "instanceId": "17326281027"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-27T18:23:47Z",
+          "instanceId": "17326245594"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-27T18:09:36Z",
+          "instanceId": "17326233921"
+        },
+        {
+          "name": "Poligono di Tiro",
+          "period": "2026-12-27T18:02:54Z",
+          "instanceId": "17326216482"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-25T16:28:24Z",
+          "instanceId": "17323752750"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-25T16:14:43Z",
+          "instanceId": "17323746253"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-25T15:56:34Z",
+          "instanceId": "17323732801"
+        },
+        {
+          "name": "Ultimo desiderio: Standard",
+          "period": "2026-11-29T20:21:20Z",
+          "instanceId": "17296894441"
+        },
+        {
+          "name": "Ultimo desiderio: Standard",
+          "period": "2026-11-29T16:43:22Z",
+          "instanceId": "17296719142"
+        },
+        {
+          "name": "Pandemonio: Con matchmaking",
+          "period": "2026-11-29T16:05:32Z",
+          "instanceId": "17296569024"
+        }
+      ]
+    },
+    {
       "displayName": "Ghost of Warlock#5159",
       "membershipId": "4611686018513286564",
       "bungieNetMembershipId": "",
-      "isOnline": true,
+      "isOnline": false,
       "className": "Stregoni",
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1798394253000,
-      "lastActivityTimestamp": 1798393361000,
-      "lastActivityText": "Pallido Cuore il 27/12/2026 17:42",
+      "lastPlayedTimestamp": 1798394409000,
+      "lastActivityTimestamp": 1798394387000,
+      "lastActivityText": "Pallido Cuore il 27/12/2026 17:59",
       "activities": [
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-27T17:59:47Z",
+          "instanceId": "17326211251"
+        },
+        {
+          "name": "Profondo Dimenticato: Maestro",
+          "period": "2026-12-27T17:46:12Z",
+          "instanceId": "17326210022"
+        },
         {
           "name": "Pallido Cuore",
           "period": "2026-12-27T17:42:41Z",
@@ -56,16 +131,6 @@
           "name": "Neomuna",
           "period": "2026-12-21T16:47:22Z",
           "instanceId": "17319625973"
-        },
-        {
-          "name": "Idroponica Delta: Maestro",
-          "period": "2026-12-21T16:38:19Z",
-          "instanceId": "17319623832"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-21T16:36:18Z",
-          "instanceId": "17319617797"
         }
       ]
     },
@@ -73,15 +138,20 @@
       "displayName": "fabfio60#3756",
       "membershipId": "4611686018511254779",
       "bungieNetMembershipId": "",
-      "isOnline": true,
+      "isOnline": false,
       "className": "Stregoni",
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1798394130000,
-      "lastActivityTimestamp": 1798393089000,
-      "lastActivityText": "Tifone Imperatore: Personalizzata il 27/12/2026 17:38",
+      "lastPlayedTimestamp": 1798394972000,
+      "lastActivityTimestamp": 1798393656000,
+      "lastActivityText": "Tifone Imperatore: Personalizzata il 27/12/2026 17:47",
       "activities": [
+        {
+          "name": "Tifone Imperatore: Personalizzata",
+          "period": "2026-12-27T17:47:36Z",
+          "instanceId": "17326220025"
+        },
         {
           "name": "Tifone Imperatore: Personalizzata",
           "period": "2026-12-27T17:38:09Z",
@@ -121,11 +191,6 @@
           "name": "Europa",
           "period": "2026-12-27T17:02:43Z",
           "instanceId": "17326154118"
-        },
-        {
-          "name": "Soglia dell'Oscurità",
-          "period": "2026-12-27T16:54:48Z",
-          "instanceId": "17326153441"
         },
         {
           "name": "Iconoclastia: Campagna cooperativa",
@@ -391,71 +456,6 @@
           "name": "Deserto perpetuo: Standard",
           "period": "2026-12-22T14:47:08Z",
           "instanceId": "17320536100"
-        }
-      ]
-    },
-    {
-      "displayName": "Jhonny#3878",
-      "membershipId": "4611686018489632599",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Cacciatori",
-      "title": "Signora del Ferro",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7005a7ab5f9a038c8de4da69187bb16f.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1798306820000,
-      "lastActivityTimestamp": 1798216104000,
-      "lastActivityText": "Controllo: Con matchmaking il 25/12/2026 16:28",
-      "activities": [
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-25T16:28:24Z",
-          "instanceId": "17323752750"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-25T16:14:43Z",
-          "instanceId": "17323746253"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-25T15:56:34Z",
-          "instanceId": "17323732801"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-29T20:21:20Z",
-          "instanceId": "17296894441"
-        },
-        {
-          "name": "Ultimo desiderio: Standard",
-          "period": "2026-11-29T16:43:22Z",
-          "instanceId": "17296719142"
-        },
-        {
-          "name": "Pandemonio: Con matchmaking",
-          "period": "2026-11-29T16:05:32Z",
-          "instanceId": "17296569024"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T21:13:18Z",
-          "instanceId": "17287271419"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T20:58:49Z",
-          "instanceId": "17287257391"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T20:54:50Z",
-          "instanceId": "17287252258"
-        },
-        {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-11-21T20:40:16Z",
-          "instanceId": "17287236931"
         }
       ]
     },
