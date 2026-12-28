@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:05:03.304Z",
+  "generatedAt": "2026-12-28T02:18:35.144Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -21,6 +21,11 @@
           "name": "Partita veloce: Normale",
           "period": "2026-12-27T18:55:37Z",
           "instanceId": "17326281027"
+        },
+        {
+          "name": "Controllo: Con matchmaking",
+          "period": "2026-12-27T18:34:57Z",
+          "instanceId": "17326533166"
         },
         {
           "name": "Controllo: Con matchmaking",
@@ -61,11 +66,6 @@
           "name": "Ultimo desiderio: Standard",
           "period": "2026-11-29T16:43:22Z",
           "instanceId": "17296719142"
-        },
-        {
-          "name": "Pandemonio: Con matchmaking",
-          "period": "2026-11-29T16:05:32Z",
-          "instanceId": "17296569024"
         }
       ]
     },
