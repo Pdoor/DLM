@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:56:13.555Z",
+  "generatedAt": "2026-12-29T12:10:29.527Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -12,11 +12,26 @@
       "className": "Stregoni",
       "title": "Signore del Ferro",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/19c19292462c171c82216996684fea0d.jpg",
-      "powerLevel": 542,
-      "lastPlayedTimestamp": 1798482192000,
-      "lastActivityTimestamp": 1798481278000,
-      "lastActivityText": "Nessus, Centauro Instabile il 28/12/2026 18:07",
+      "powerLevel": 545,
+      "lastPlayedTimestamp": 1798541603000,
+      "lastActivityTimestamp": 1798539763000,
+      "lastActivityText": "Giardino della Salvezza il 29/12/2026 10:22",
       "activities": [
+        {
+          "name": "Giardino della Salvezza",
+          "period": "2026-12-29T10:22:43Z",
+          "instanceId": "17328345707"
+        },
+        {
+          "name": "Giardino della Salvezza",
+          "period": "2026-12-29T09:53:25Z",
+          "instanceId": "17328329597"
+        },
+        {
+          "name": "Giardino della Salvezza",
+          "period": "2026-12-29T09:42:53Z",
+          "instanceId": "17328314956"
+        },
         {
           "name": "Nessus, Centauro Instabile",
           "period": "2026-12-28T18:07:58Z",
@@ -51,21 +66,71 @@
           "name": "Schianto dell'Esodo: Personalizzata",
           "period": "2026-12-23T18:29:39Z",
           "instanceId": "17321754900"
+        }
+      ]
+    },
+    {
+      "displayName": "KIT HAMWORTH#5503",
+      "membershipId": "4611686018513251845",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2660c7e16c0824a9e2ab167cede1fcab.jpg",
+      "powerLevel": 350,
+      "lastPlayedTimestamp": 1798535681000,
+      "lastActivityTimestamp": 1798530929000,
+      "lastActivityText": "Fuoco e ghiaccio: Audace il 29/12/2026 07:55",
+      "activities": [
+        {
+          "name": "Fuoco e ghiaccio: Audace",
+          "period": "2026-12-29T07:55:29Z",
+          "instanceId": "17328295525"
         },
         {
-          "name": "Controllo: Con matchmaking",
-          "period": "2026-12-22T16:07:29Z",
-          "instanceId": "17320586858"
+          "name": "La caduta di un Re: Standard",
+          "period": "2026-11-07T20:52:06Z",
+          "instanceId": "17269456205"
         },
         {
-          "name": "Partita veloce: maestro: Maestro",
-          "period": "2026-12-22T15:28:38Z",
-          "instanceId": "17320567429"
+          "name": "Luna",
+          "period": "2026-08-24T16:15:39Z",
+          "instanceId": "17151658737"
         },
         {
-          "name": "Nessus, Centauro Instabile",
-          "period": "2026-12-22T15:08:09Z",
-          "instanceId": "17320552294"
+          "name": "Cosmodromo",
+          "period": "2026-08-24T16:14:21Z",
+          "instanceId": "17151574317"
+        },
+        {
+          "name": "Labirinto di Veles: Esperto",
+          "period": "2026-08-24T15:58:31Z",
+          "instanceId": "17151572931"
+        },
+        {
+          "name": "Cosmodromo",
+          "period": "2026-08-24T15:34:06Z",
+          "instanceId": "17151556893"
+        },
+        {
+          "name": "Zona Morta Europea",
+          "period": "2026-08-24T15:27:45Z",
+          "instanceId": "17151531171"
+        },
+        {
+          "name": "Modalità del mondo: audace: Audace",
+          "period": "2026-08-24T15:26:45Z",
+          "instanceId": "17151524777"
+        },
+        {
+          "name": "Missione: Maggese: Normale",
+          "period": "2026-08-24T15:11:36Z",
+          "instanceId": "17151523605"
+        },
+        {
+          "name": "Modalità del mondo: audace: Audace",
+          "period": "2026-08-24T14:52:19Z",
+          "instanceId": "17151507780"
         }
       ]
     },
@@ -1431,71 +1496,6 @@
           "name": "La fine di Crota: Standard",
           "period": "2026-08-29T13:25:30Z",
           "instanceId": "17158278622"
-        }
-      ]
-    },
-    {
-      "displayName": "KIT HAMWORTH#5503",
-      "membershipId": "4611686018513251845",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2660c7e16c0824a9e2ab167cede1fcab.jpg",
-      "powerLevel": 359,
-      "lastPlayedTimestamp": 1794091663000,
-      "lastActivityTimestamp": 1794084726000,
-      "lastActivityText": "La caduta di un Re: Standard il 07/11/2026 20:52",
-      "activities": [
-        {
-          "name": "La caduta di un Re: Standard",
-          "period": "2026-11-07T20:52:06Z",
-          "instanceId": "17269456205"
-        },
-        {
-          "name": "Luna",
-          "period": "2026-08-24T16:15:39Z",
-          "instanceId": "17151658737"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-08-24T16:14:21Z",
-          "instanceId": "17151574317"
-        },
-        {
-          "name": "Labirinto di Veles: Esperto",
-          "period": "2026-08-24T15:58:31Z",
-          "instanceId": "17151572931"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-08-24T15:34:06Z",
-          "instanceId": "17151556893"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-08-24T15:27:45Z",
-          "instanceId": "17151531171"
-        },
-        {
-          "name": "Modalità del mondo: audace: Audace",
-          "period": "2026-08-24T15:26:45Z",
-          "instanceId": "17151524777"
-        },
-        {
-          "name": "Missione: Maggese: Normale",
-          "period": "2026-08-24T15:11:36Z",
-          "instanceId": "17151523605"
-        },
-        {
-          "name": "Modalità del mondo: audace: Audace",
-          "period": "2026-08-24T14:52:19Z",
-          "instanceId": "17151507780"
-        },
-        {
-          "name": "Ultima occasione: Normale",
-          "period": "2026-08-23T17:50:25Z",
-          "instanceId": "17150520061"
         }
       ]
     },
