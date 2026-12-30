@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:28:43.596Z",
+  "generatedAt": "2026-12-30T22:24:21.002Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -8,15 +8,40 @@
       "displayName": "TheEnrageGamer#2674",
       "membershipId": "4611686018511383140",
       "bungieNetMembershipId": "",
-      "isOnline": false,
+      "isOnline": true,
       "className": "Cacciatori",
       "title": "Custode della fiamma",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e1c407e098c9493ae8e0e9e7b215fa09.jpg",
-      "powerLevel": 539,
-      "lastPlayedTimestamp": 1798644400000,
-      "lastActivityTimestamp": 1798643648000,
-      "lastActivityText": "Cripta di Pietrafonda il 30/12/2026 15:14",
+      "powerLevel": 549,
+      "lastPlayedTimestamp": 1798669432000,
+      "lastActivityTimestamp": 1798663015000,
+      "lastActivityText": "Partita veloce: maestro: Maestro il 30/12/2026 20:36",
       "activities": [
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-30T20:36:55Z",
+          "instanceId": "17330019890"
+        },
+        {
+          "name": "Pantheon: Morgeth soverchiante: Personalizzata",
+          "period": "2026-12-30T19:17:39Z",
+          "instanceId": "17329961143"
+        },
+        {
+          "name": "Riproposta in evidenza: Calus: Pantheon",
+          "period": "2026-12-30T19:15:18Z",
+          "instanceId": "17330008815"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-30T17:07:56Z",
+          "instanceId": "17329809250"
+        },
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-30T17:02:00Z",
+          "instanceId": "17329806223"
+        },
         {
           "name": "Cripta di Pietrafonda",
           "period": "2026-12-30T15:14:08Z",
@@ -41,31 +66,6 @@
           "name": "La caduta di un Re: Standard",
           "period": "2026-12-29T14:39:57Z",
           "instanceId": "17328550456"
-        },
-        {
-          "name": "Profezia",
-          "period": "2026-12-29T13:41:43Z",
-          "instanceId": "17328456908"
-        },
-        {
-          "name": "Volta di Vetro: Standard",
-          "period": "2026-07-08T19:52:29Z",
-          "instanceId": "17029485531"
-        },
-        {
-          "name": "Conquista modalità estrema: Operazione: Scudo del Serafino: Personalizzata",
-          "period": "2026-07-03T19:15:19Z",
-          "instanceId": "17008382193"
-        },
-        {
-          "name": "Conquista modalità estrema: Operazione: Scudo del Serafino: Personalizzata",
-          "period": "2026-07-03T19:09:44Z",
-          "instanceId": "17008333174"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-06-30T07:39:43Z",
-          "instanceId": "16994814468"
         }
       ]
     },
@@ -77,11 +77,31 @@
       "className": "Stregoni",
       "title": "Conquistatore",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7e046099af783c573a033d025ef8e63f.jpg",
-      "powerLevel": 547,
-      "lastPlayedTimestamp": 1798640167000,
-      "lastActivityTimestamp": 1798639444000,
-      "lastActivityText": "Trafficante d'armi il 30/12/2026 14:04",
+      "powerLevel": 548,
+      "lastPlayedTimestamp": 1798653508000,
+      "lastActivityTimestamp": 1798652674000,
+      "lastActivityText": "La corrotta: Personalizzata il 30/12/2026 17:44",
       "activities": [
+        {
+          "name": "La corrotta: Personalizzata",
+          "period": "2026-12-30T17:44:34Z",
+          "instanceId": "17329852086"
+        },
+        {
+          "name": "Soli e al freddo: Leggendaria",
+          "period": "2026-12-30T17:15:05Z",
+          "instanceId": "17329834288"
+        },
+        {
+          "name": "Trafficante d'armi",
+          "period": "2026-12-30T16:58:33Z",
+          "instanceId": "17329811106"
+        },
+        {
+          "name": "Trafficante d'armi",
+          "period": "2026-12-30T16:48:54Z",
+          "instanceId": "17329807717"
+        },
         {
           "name": "Trafficante d'armi",
           "period": "2026-12-30T14:04:04Z",
@@ -111,26 +131,6 @@
           "name": "Trasmigrazione: Leggendaria",
           "period": "2026-12-29T17:59:19Z",
           "instanceId": "17328673304"
-        },
-        {
-          "name": "Gloria futura: Leggendaria",
-          "period": "2026-12-29T17:33:42Z",
-          "instanceId": "17328640306"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-29T16:28:50Z",
-          "instanceId": "17328588058"
-        },
-        {
-          "name": "La culla del male: Personalizzata",
-          "period": "2026-12-29T16:09:24Z",
-          "instanceId": "17328566339"
-        },
-        {
-          "name": "Schianto dell'Esodo: Personalizzata",
-          "period": "2026-12-29T15:51:30Z",
-          "instanceId": "17328552055"
         }
       ]
     },
@@ -138,15 +138,25 @@
       "displayName": "Chimeras6w6#8598",
       "membershipId": "4611686018450626006",
       "bungieNetMembershipId": "",
-      "isOnline": true,
+      "isOnline": false,
       "className": "Stregoni",
       "title": "Signore del Ferro",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/19c19292462c171c82216996684fea0d.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1798647781000,
-      "lastActivityTimestamp": 1798635963000,
-      "lastActivityText": "Tifone Imperatore: Personalizzata il 30/12/2026 13:06",
+      "lastPlayedTimestamp": 1798653307000,
+      "lastActivityTimestamp": 1798650509000,
+      "lastActivityText": "La caduta di un Kell: Personalizzata il 30/12/2026 17:08",
       "activities": [
+        {
+          "name": "La caduta di un Kell: Personalizzata",
+          "period": "2026-12-30T17:08:29Z",
+          "instanceId": "17329848009"
+        },
+        {
+          "name": "La caduta di un Kell: Personalizzata",
+          "period": "2026-12-30T16:02:42Z",
+          "instanceId": "17329802820"
+        },
         {
           "name": "Tifone Imperatore: Personalizzata",
           "period": "2026-12-30T13:06:03Z",
@@ -183,19 +193,9 @@
           "instanceId": "17324815860"
         },
         {
-          "name": "Luna",
-          "period": "2026-12-26T15:01:27Z",
-          "instanceId": "17324789958"
-        },
-        {
           "name": "La fine di Crota: Maestro",
           "period": "2026-12-26T14:54:51Z",
           "instanceId": "17324958804"
-        },
-        {
-          "name": "Tronomondo di Savathûn",
-          "period": "2026-12-26T14:33:20Z",
-          "instanceId": "17324783067"
         }
       ]
     },
