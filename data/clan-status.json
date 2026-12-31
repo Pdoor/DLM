@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:24:21.002Z",
+  "generatedAt": "2026-12-31T02:58:20.917Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -8,15 +8,25 @@
       "displayName": "TheEnrageGamer#2674",
       "membershipId": "4611686018511383140",
       "bungieNetMembershipId": "",
-      "isOnline": true,
+      "isOnline": false,
       "className": "Cacciatori",
       "title": "Custode della fiamma",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e1c407e098c9493ae8e0e9e7b215fa09.jpg",
-      "powerLevel": 549,
-      "lastPlayedTimestamp": 1798669432000,
-      "lastActivityTimestamp": 1798663015000,
-      "lastActivityText": "Partita veloce: maestro: Maestro il 30/12/2026 20:36",
+      "powerLevel": 547,
+      "lastPlayedTimestamp": 1798677941000,
+      "lastActivityTimestamp": 1798671262000,
+      "lastActivityText": "Cosmodromo il 30/12/2026 22:54",
       "activities": [
+        {
+          "name": "Cosmodromo",
+          "period": "2026-12-30T22:54:22Z",
+          "instanceId": "17330160374"
+        },
+        {
+          "name": "La caduta di un Kell: Personalizzata",
+          "period": "2026-12-30T22:31:04Z",
+          "instanceId": "17330156288"
+        },
         {
           "name": "Partita veloce: maestro: Maestro",
           "period": "2026-12-30T20:36:55Z",
@@ -56,16 +66,6 @@
           "name": "Pantheon: Morgeth soverchiante: Personalizzata",
           "period": "2026-12-29T16:10:27Z",
           "instanceId": "17328653057"
-        },
-        {
-          "name": "La caduta di un Re: Standard",
-          "period": "2026-12-29T16:05:29Z",
-          "instanceId": "17328560043"
-        },
-        {
-          "name": "La caduta di un Re: Standard",
-          "period": "2026-12-29T14:39:57Z",
-          "instanceId": "17328550456"
         }
       ]
     },
