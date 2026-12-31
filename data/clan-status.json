@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:58:20.917Z",
+  "generatedAt": "2026-12-31T10:32:33.581Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -12,11 +12,16 @@
       "className": "Cacciatori",
       "title": "Custode della fiamma",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e1c407e098c9493ae8e0e9e7b215fa09.jpg",
-      "powerLevel": 547,
-      "lastPlayedTimestamp": 1798677941000,
-      "lastActivityTimestamp": 1798671262000,
-      "lastActivityText": "Cosmodromo il 30/12/2026 22:54",
+      "powerLevel": 516,
+      "lastPlayedTimestamp": 1798712729000,
+      "lastActivityTimestamp": 1798712709000,
+      "lastActivityText": "Partita veloce: maestro: Maestro il 31/12/2026 10:25",
       "activities": [
+        {
+          "name": "Partita veloce: maestro: Maestro",
+          "period": "2026-12-31T10:25:09Z",
+          "instanceId": "17330763188"
+        },
         {
           "name": "Cosmodromo",
           "period": "2026-12-30T22:54:22Z",
@@ -61,11 +66,71 @@
           "name": "Volta di Vetro: Standard",
           "period": "2026-12-30T12:23:12Z",
           "instanceId": "17329644138"
+        }
+      ]
+    },
+    {
+      "displayName": "Ghost of Warlock#5159",
+      "membershipId": "4611686018513286564",
+      "bungieNetMembershipId": "",
+      "isOnline": true,
+      "className": "Stregoni",
+      "title": "Conquistatore",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1798713117000,
+      "lastActivityTimestamp": 1798710193000,
+      "lastActivityText": "Il Ponte di Vetro: Con matchmaking il 31/12/2026 09:43",
+      "activities": [
+        {
+          "name": "Il Ponte di Vetro: Con matchmaking",
+          "period": "2026-12-31T09:43:13Z",
+          "instanceId": "17330751298"
         },
         {
-          "name": "Pantheon: Morgeth soverchiante: Personalizzata",
-          "period": "2026-12-29T16:10:27Z",
-          "instanceId": "17328653057"
+          "name": "Tifone Imperatore: Personalizzata",
+          "period": "2026-12-29T15:22:31Z",
+          "instanceId": "17328532764"
+        },
+        {
+          "name": "Miniere di Sale: Personalizzata",
+          "period": "2026-12-29T15:10:38Z",
+          "instanceId": "17328514323"
+        },
+        {
+          "name": "Osservatorio Celeste: Personalizzata",
+          "period": "2026-12-28T17:07:12Z",
+          "instanceId": "17327401273"
+        },
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-27T17:59:47Z",
+          "instanceId": "17326211251"
+        },
+        {
+          "name": "Profondo Dimenticato: Maestro",
+          "period": "2026-12-27T17:46:12Z",
+          "instanceId": "17326210022"
+        },
+        {
+          "name": "Pallido Cuore",
+          "period": "2026-12-27T17:42:41Z",
+          "instanceId": "17326196451"
+        },
+        {
+          "name": "Campi di battaglia: Appiglio: Con matchmaking",
+          "period": "2026-12-27T17:29:15Z",
+          "instanceId": "17326190800"
+        },
+        {
+          "name": "La Fortezza Scarlatta: Con matchmaking",
+          "period": "2026-12-27T14:38:25Z",
+          "instanceId": "17326039876"
+        },
+        {
+          "name": "La disonorata: Con matchmaking",
+          "period": "2026-12-26T07:12:38Z",
+          "instanceId": "17324512337"
         }
       ]
     },
@@ -456,71 +521,6 @@
           "name": "Volta di Vetro: Maestro",
           "period": "2026-12-12T09:23:43Z",
           "instanceId": "17310316215"
-        }
-      ]
-    },
-    {
-      "displayName": "Ghost of Warlock#5159",
-      "membershipId": "4611686018513286564",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Conquistatore",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2c1aab6427ad3f56fd7504d1b9d04a3c.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1798646226000,
-      "lastActivityTimestamp": 1798557751000,
-      "lastActivityText": "Tifone Imperatore: Personalizzata il 29/12/2026 15:22",
-      "activities": [
-        {
-          "name": "Tifone Imperatore: Personalizzata",
-          "period": "2026-12-29T15:22:31Z",
-          "instanceId": "17328532764"
-        },
-        {
-          "name": "Miniere di Sale: Personalizzata",
-          "period": "2026-12-29T15:10:38Z",
-          "instanceId": "17328514323"
-        },
-        {
-          "name": "Osservatorio Celeste: Personalizzata",
-          "period": "2026-12-28T17:07:12Z",
-          "instanceId": "17327401273"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-27T17:59:47Z",
-          "instanceId": "17326211251"
-        },
-        {
-          "name": "Profondo Dimenticato: Maestro",
-          "period": "2026-12-27T17:46:12Z",
-          "instanceId": "17326210022"
-        },
-        {
-          "name": "Pallido Cuore",
-          "period": "2026-12-27T17:42:41Z",
-          "instanceId": "17326196451"
-        },
-        {
-          "name": "Campi di battaglia: Appiglio: Con matchmaking",
-          "period": "2026-12-27T17:29:15Z",
-          "instanceId": "17326190800"
-        },
-        {
-          "name": "La Fortezza Scarlatta: Con matchmaking",
-          "period": "2026-12-27T14:38:25Z",
-          "instanceId": "17326039876"
-        },
-        {
-          "name": "La disonorata: Con matchmaking",
-          "period": "2026-12-26T07:12:38Z",
-          "instanceId": "17324512337"
-        },
-        {
-          "name": "Campo di battaglia Colpo: Marte: Con matchmaking",
-          "period": "2026-12-24T15:22:07Z",
-          "instanceId": "17322701442"
         }
       ]
     },
