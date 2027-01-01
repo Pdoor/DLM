@@ -1,9 +1,74 @@
 {
-  "generatedAt": "2027-01-01T00:09:50.989Z",
+  "generatedAt": "2027-01-01T07:30:14.552Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
   "members": [
+    {
+      "displayName": "alexcecenko#951",
+      "membershipId": "4611686018463713971",
+      "bungieNetMembershipId": "",
+      "isOnline": false,
+      "className": "Stregoni",
+      "title": "Leggenda",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/3af421a09f12b3515fbc785db556c45b.jpg",
+      "powerLevel": 545,
+      "lastPlayedTimestamp": 1798776714000,
+      "lastActivityTimestamp": 1798775254000,
+      "lastActivityText": "Confluenza: Personalizzata il 01/01/2027 03:47",
+      "activities": [
+        {
+          "name": "Confluenza: Personalizzata",
+          "period": "2027-01-01T03:47:34Z",
+          "instanceId": "17331624601"
+        },
+        {
+          "name": "Confluenza: Personalizzata",
+          "period": "2027-01-01T03:31:21Z",
+          "instanceId": "17331611047"
+        },
+        {
+          "name": "Confluenza: Personalizzata",
+          "period": "2027-01-01T03:11:32Z",
+          "instanceId": "17331592209"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-31T17:35:42Z",
+          "instanceId": "17331073489"
+        },
+        {
+          "name": "Adrenalodromo: Maestro",
+          "period": "2026-12-31T17:25:38Z",
+          "instanceId": "17331061977"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-31T17:24:18Z",
+          "instanceId": "17331053258"
+        },
+        {
+          "name": "Confluenza: Personalizzata",
+          "period": "2026-12-31T17:12:49Z",
+          "instanceId": "17331049263"
+        },
+        {
+          "name": "Logistica R1: Personalizzata",
+          "period": "2026-12-31T16:55:05Z",
+          "instanceId": "17331034597"
+        },
+        {
+          "name": "Osservatorio Celeste: Personalizzata",
+          "period": "2026-12-31T16:17:28Z",
+          "instanceId": "17331001664"
+        },
+        {
+          "name": "Confluenza: Personalizzata",
+          "period": "2026-12-31T15:47:12Z",
+          "instanceId": "17330975043"
+        }
+      ]
+    },
     {
       "displayName": "Jhonny#3878",
       "membershipId": "4611686018489632599",
@@ -66,71 +131,6 @@
           "name": "Schianto dell'Esodo: Personalizzata",
           "period": "2026-11-13T19:54:46Z",
           "instanceId": "17277422424"
-        }
-      ]
-    },
-    {
-      "displayName": "alexcecenko#951",
-      "membershipId": "4611686018463713971",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Leggenda",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/7992732ea70d0e37e2347623ec021a30.jpg",
-      "powerLevel": 545,
-      "lastPlayedTimestamp": 1798739312000,
-      "lastActivityTimestamp": 1798738542000,
-      "lastActivityText": "Neomuna il 31/12/2026 17:35",
-      "activities": [
-        {
-          "name": "Neomuna",
-          "period": "2026-12-31T17:35:42Z",
-          "instanceId": "17331073489"
-        },
-        {
-          "name": "Adrenalodromo: Maestro",
-          "period": "2026-12-31T17:25:38Z",
-          "instanceId": "17331061977"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-31T17:24:18Z",
-          "instanceId": "17331053258"
-        },
-        {
-          "name": "Confluenza: Personalizzata",
-          "period": "2026-12-31T17:12:49Z",
-          "instanceId": "17331049263"
-        },
-        {
-          "name": "Logistica R1: Personalizzata",
-          "period": "2026-12-31T16:55:05Z",
-          "instanceId": "17331034597"
-        },
-        {
-          "name": "Osservatorio Celeste: Personalizzata",
-          "period": "2026-12-31T16:17:28Z",
-          "instanceId": "17331001664"
-        },
-        {
-          "name": "Confluenza: Personalizzata",
-          "period": "2026-12-31T15:47:12Z",
-          "instanceId": "17330975043"
-        },
-        {
-          "name": "Morsa della cupidigia: Standard",
-          "period": "2026-12-29T22:44:56Z",
-          "instanceId": "17328992943"
-        },
-        {
-          "name": "Cosmodromo",
-          "period": "2026-12-01T22:08:13Z",
-          "instanceId": "17299211461"
-        },
-        {
-          "name": "Zona Morta Europea",
-          "period": "2026-12-01T22:06:12Z",
-          "instanceId": "17299210122"
         }
       ]
     },
@@ -398,12 +398,12 @@
       "displayName": "TheEnrageGamer#2674",
       "membershipId": "4611686018511383140",
       "bungieNetMembershipId": "",
-      "isOnline": false,
+      "isOnline": true,
       "className": "Stregoni",
       "title": "Custode della fiamma",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e1c407e098c9493ae8e0e9e7b215fa09.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1798722118000,
+      "lastPlayedTimestamp": 1798788323000,
       "lastActivityTimestamp": 1798721921000,
       "lastActivityText": "Neomuna il 31/12/2026 12:58",
       "activities": [
