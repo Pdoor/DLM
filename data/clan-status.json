@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:52:15.594Z",
+  "generatedAt": "2027-01-02T10:03:22.062Z",
   "clanName": "Destiny Lore Masters",
   "groupId": "5420062",
   "remoteGroupId": "6761737",
@@ -8,15 +8,35 @@
       "displayName": "KIT HAMWORTH#5503",
       "membershipId": "4611686018513251845",
       "bungieNetMembershipId": "",
-      "isOnline": false,
+      "isOnline": true,
       "className": "Stregoni",
       "title": "",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/2660c7e16c0824a9e2ab167cede1fcab.jpg",
       "powerLevel": 360,
-      "lastPlayedTimestamp": 1798839695000,
-      "lastActivityTimestamp": 1798839605000,
-      "lastActivityText": "Luna il 01/01/2027 21:40",
+      "lastPlayedTimestamp": 1798884179000,
+      "lastActivityTimestamp": 1798882544000,
+      "lastActivityText": "La Fortezza Scarlatta il 02/01/2027 09:35",
       "activities": [
+        {
+          "name": "La Fortezza Scarlatta",
+          "period": "2027-01-02T09:35:44Z",
+          "instanceId": "17333272809"
+        },
+        {
+          "name": "La Fortezza Scarlatta",
+          "period": "2027-01-02T09:18:14Z",
+          "instanceId": "17333263499"
+        },
+        {
+          "name": "La Fortezza Scarlatta",
+          "period": "2027-01-02T09:04:34Z",
+          "instanceId": "17333256060"
+        },
+        {
+          "name": "Luna",
+          "period": "2027-01-02T08:50:19Z",
+          "instanceId": "17333247601"
+        },
         {
           "name": "Luna",
           "period": "2027-01-01T21:40:05Z",
@@ -46,26 +66,71 @@
           "name": "Caccia all'incubo: tormento: Avanzata",
           "period": "2027-01-01T20:13:46Z",
           "instanceId": "17332398148"
+        }
+      ]
+    },
+    {
+      "displayName": "TheEnrageGamer#2674",
+      "membershipId": "4611686018511383140",
+      "bungieNetMembershipId": "",
+      "isOnline": true,
+      "className": "Stregoni",
+      "title": "Custode della fiamma",
+      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e1c407e098c9493ae8e0e9e7b215fa09.jpg",
+      "powerLevel": 550,
+      "lastPlayedTimestamp": 1798884132000,
+      "lastActivityTimestamp": 1798882127000,
+      "lastActivityText": "Pantheon: Calus risplendente: Personalizzata il 02/01/2027 09:28",
+      "activities": [
+        {
+          "name": "Pantheon: Calus risplendente: Personalizzata",
+          "period": "2027-01-02T09:28:47Z",
+          "instanceId": "17333269287"
         },
         {
-          "name": "Azzardo: Con matchmaking",
-          "period": "2027-01-01T20:06:38Z",
-          "instanceId": "17332384994"
+          "name": "Spettri del Profondo: Standard",
+          "period": "2027-01-01T15:54:13Z",
+          "instanceId": "17332106725"
         },
         {
-          "name": "Modalità del mondo: audace: Audace",
-          "period": "2027-01-01T18:47:38Z",
-          "instanceId": "17332299133"
+          "name": "Pantheon: Calus risplendente: Personalizzata",
+          "period": "2027-01-01T15:45:01Z",
+          "instanceId": "17332102669"
         },
         {
-          "name": "Il setaccio",
-          "period": "2027-01-01T18:10:49Z",
-          "instanceId": "17332280838"
+          "name": "Pantheon: Calus risplendente: Personalizzata",
+          "period": "2027-01-01T14:44:21Z",
+          "instanceId": "17332084602"
         },
         {
-          "name": "Modalità del mondo: audace: Audace",
-          "period": "2027-01-01T16:37:43Z",
-          "instanceId": "17332198727"
+          "name": "Spettri del Profondo: Standard",
+          "period": "2027-01-01T11:56:00Z",
+          "instanceId": "17331968858"
+        },
+        {
+          "name": "Comando del Vespro: Normale",
+          "period": "2027-01-01T11:54:44Z",
+          "instanceId": "17331933696"
+        },
+        {
+          "name": "Comando del Vespro: Normale",
+          "period": "2027-01-01T10:23:39Z",
+          "instanceId": "17331893301"
+        },
+        {
+          "name": "Profezia",
+          "period": "2027-01-01T09:26:40Z",
+          "instanceId": "17331880807"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2027-01-01T07:19:45Z",
+          "instanceId": "17331789021"
+        },
+        {
+          "name": "Neomuna",
+          "period": "2026-12-31T12:58:41Z",
+          "instanceId": "17330848758"
         }
       ]
     },
@@ -78,10 +143,20 @@
       "title": "MMXXIII",
       "classIcon": "https://www.bungie.net/common/destiny2_content/icons/970a0fbc2d1c0108907c3dedd0d4a3a1.jpg",
       "powerLevel": 550,
-      "lastPlayedTimestamp": 1798830765000,
-      "lastActivityTimestamp": 1798829944000,
-      "lastActivityText": "Il Tecnocrate: Con matchmaking il 01/01/2027 18:59",
+      "lastPlayedTimestamp": 1798875834000,
+      "lastActivityTimestamp": 1798874668000,
+      "lastActivityText": "Il Tecnocrate: Con matchmaking il 02/01/2027 07:24",
       "activities": [
+        {
+          "name": "Il Tecnocrate: Con matchmaking",
+          "period": "2027-01-02T07:24:28Z",
+          "instanceId": "17333184251"
+        },
+        {
+          "name": "Lago di ombre: Con matchmaking",
+          "period": "2027-01-02T06:50:32Z",
+          "instanceId": "17333157414"
+        },
         {
           "name": "Il Tecnocrate: Con matchmaking",
           "period": "2027-01-01T18:59:04Z",
@@ -121,16 +196,6 @@
           "name": "Il Ponte di Vetro: Con matchmaking",
           "period": "2026-12-31T14:55:33Z",
           "instanceId": "17330940658"
-        },
-        {
-          "name": "Profezia",
-          "period": "2026-12-23T15:36:33Z",
-          "instanceId": "17321650117"
-        },
-        {
-          "name": "Morsa della cupidigia: Standard",
-          "period": "2026-12-23T13:57:35Z",
-          "instanceId": "17321613179"
         }
       ]
     },
@@ -261,71 +326,6 @@
           "name": "Pandemonio: Con matchmaking",
           "period": "2026-11-29T16:41:03Z",
           "instanceId": "17296606020"
-        }
-      ]
-    },
-    {
-      "displayName": "TheEnrageGamer#2674",
-      "membershipId": "4611686018511383140",
-      "bungieNetMembershipId": "",
-      "isOnline": false,
-      "className": "Stregoni",
-      "title": "Custode della fiamma",
-      "classIcon": "https://www.bungie.net/common/destiny2_content/icons/e1c407e098c9493ae8e0e9e7b215fa09.jpg",
-      "powerLevel": 550,
-      "lastPlayedTimestamp": 1798821093000,
-      "lastActivityTimestamp": 1798818853000,
-      "lastActivityText": "Spettri del Profondo: Standard il 01/01/2027 15:54",
-      "activities": [
-        {
-          "name": "Spettri del Profondo: Standard",
-          "period": "2027-01-01T15:54:13Z",
-          "instanceId": "17332106725"
-        },
-        {
-          "name": "Pantheon: Calus risplendente: Personalizzata",
-          "period": "2027-01-01T15:45:01Z",
-          "instanceId": "17332102669"
-        },
-        {
-          "name": "Pantheon: Calus risplendente: Personalizzata",
-          "period": "2027-01-01T14:44:21Z",
-          "instanceId": "17332084602"
-        },
-        {
-          "name": "Spettri del Profondo: Standard",
-          "period": "2027-01-01T11:56:00Z",
-          "instanceId": "17331968858"
-        },
-        {
-          "name": "Comando del Vespro: Normale",
-          "period": "2027-01-01T11:54:44Z",
-          "instanceId": "17331933696"
-        },
-        {
-          "name": "Comando del Vespro: Normale",
-          "period": "2027-01-01T10:23:39Z",
-          "instanceId": "17331893301"
-        },
-        {
-          "name": "Profezia",
-          "period": "2027-01-01T09:26:40Z",
-          "instanceId": "17331880807"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2027-01-01T07:19:45Z",
-          "instanceId": "17331789021"
-        },
-        {
-          "name": "Neomuna",
-          "period": "2026-12-31T12:58:41Z",
-          "instanceId": "17330848758"
-        },
-        {
-          "name": "Primo contatto: Avanzata",
-          "period": "2026-12-31T12:42:40Z",
-          "instanceId": "17330845922"
         }
       ]
     },
